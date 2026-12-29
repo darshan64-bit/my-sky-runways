@@ -32,7 +32,11 @@ https://raw.githubusercontent.com/darshan64-bit/my-sky-runways/main/runways/N48E
 
 The data is from [OurAirports](https://ourairports.com/data/). Every Monday, GitHub runs [update.py](update.py). It
 takes the newest version and keeps only open runways with two exact ends. Many small airfields have no exact ends
-there, so they are missing here.
+there, so they are missing in `runways/`.
+
+For some of these, [`osm/`](osm) has the ends from [OpenStreetMap](https://www.openstreetmap.org/copyright), in files with the
+same names and columns. [osm.py](osm.py) takes them only if length and direction agree with OurAirports. That folder has its
+own licence.
 
 Is something wrong or missing? Please correct it at OurAirports. The correction then arrives here by itself.
 
@@ -40,7 +44,8 @@ Is something wrong or missing? Please correct it at OurAirports. The correction 
 
 ## Licence
 
-- **The list:** public domain, like the original ([CC0 1.0](LICENSE)). It comes without any guarantee.
-- **The script and the workflow:** [MIT](https://opensource.org/license/mit), Copyright (c) 2026 darshan64-bit
+- **The list in `runways/`:** public domain, like the original ([CC0 1.0](LICENSE)). It comes without any guarantee.
+- **The list in `osm/`:** © OpenStreetMap contributors, [ODbL 1.0](osm/LICENSE). It comes without any guarantee.
+- **The scripts and the workflow:** [MIT](https://opensource.org/license/mit), Copyright (c) 2026 darshan64-bit
 
 Made for [My Sky](https://github.com/darshan64-bit/my-sky), a website for your own ADS-B receiver.
