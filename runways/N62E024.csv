@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EFJY,8513,197,hard,1,12,62.4076,25.660101,452,,30,62.391399,25.6964,407,
+EFPY,3358,66,hard,1,15,63.731899,25.9263,,295,33,63.723499,25.9349,,
+EFVT,2402,62,soft,0,08,63.396702,24.023701,,,26,63.398701,24.037701,,

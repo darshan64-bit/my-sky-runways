@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RJAH,8853,148,hard,1,03L,36.170358,140.408258,,,21R,36.193244,140.418458,,
+RJAH,8856,150,hard,1,03R,36.169714,140.410456,105,,21L,36.192608,140.420658,105,
+RJSF,8195,197,hard,1,01,37.216175,140.427433,1200,,19,37.238683,140.428514,1209,

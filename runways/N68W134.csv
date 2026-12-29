@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYEV,5958,150,hard,1,06,68.3032,-133.505005,197,,24,68.304398,-133.460999,224,
+CYUB,5174,100,soft,1,10,69.43732,-133.042374,9,200,28,69.428878,-133.009919,14,200

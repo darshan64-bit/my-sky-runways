@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+11LA,2000,100,water,0,03W,29.253728,-89.356483,,,21W,29.258178,-89.352797,,
+11LA,2001,100,water,0,18W,29.265458,-89.351214,,,36W,29.259958,-89.351322,,
+US-1194,2702,75,soft,0,17,29.335428,-89.477367,,,35,29.328136,-89.475758,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SAZO,2631,59,soft,0,13,-38.4897,-58.814301,,,31,-38.494301,-58.807201,,
+SAZO,3582,98,soft,0,17,-38.4851,-58.8092,,,35,-38.4949,-58.807999,,
+SAZO,4920,98,hard,1,18,-38.482899,-58.815601,,,36,-38.496399,-58.816601,,

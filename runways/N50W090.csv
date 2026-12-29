@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYYW,2650,100,hard,0,18,50.290887,-88.903377,1056,,36,50.283607,-88.903106,1058,
+CYYW,3986,100,hard,1,12,50.296601,-88.917615,1048,,30,50.291329,-88.902638,1056,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VTST,6894,148,hard,1,08,7.50724,99.607201,67,,26,7.51025,99.625999,52,
+WMKL,12534,148,hard,1,03,6.31551,99.718903,21,2000,21,6.34394,99.738403,29,

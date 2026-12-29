@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+9A3,3437,60,soft,1,09,61.580399,-159.225006,244,,27,61.577801,-159.205994,205,
+CJX,3285,60,soft,0,14,61.875204,-158.142018,,,32,61.867033,-158.133896,,
+PANI,6180,100,hard,0,11,61.585795,-159.560518,97,400,29,61.577014,-159.530082,97,400

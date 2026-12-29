@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UAFO,9867,148,hard,1,12,40.615845,72.780655,2851,660,30,40.600056,72.809586,2928,
+UTKA,9743,148,hard,1,04,40.718399,72.281403,,,22,40.737099,72.306602,,

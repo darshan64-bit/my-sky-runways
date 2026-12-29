@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OOMA,8403,148,hard,1,07,20.6714,58.880699,44,,25,20.6805,58.903301,64,
+OOMA,9973,148,hard,1,17,20.6845,58.888199,40,,35,20.657801,58.894798,64,

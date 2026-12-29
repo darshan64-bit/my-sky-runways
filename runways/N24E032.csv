@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HE17,9900,131,hard,0,14,25.005199,33.492001,,,32,24.9834,33.509899,,
+HE23,9491,69,hard,0,16,24.427999,32.950802,,,34,24.403601,32.960899,,
+HELX,9840,148,hard,1,02,25.6586,32.700699,294,,20,25.683599,32.712101,272,

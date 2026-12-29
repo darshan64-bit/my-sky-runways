@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PASK,2719,60,soft,1,09,66.601601,-159.996994,9,,27,66.599503,-159.979004,3,
+PASK,2929,60,soft,0,04,66.597298,-159.992004,17,,22,66.602203,-159.975998,10,

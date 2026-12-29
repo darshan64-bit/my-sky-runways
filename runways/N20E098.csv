@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VYKG,7836,75,hard,0,12,21.3071,99.626099,,,30,21.296101,99.645897,,
+VYMS,5014,102,hard,0,12,20.5205,99.250702,,,30,20.513,99.263,,
+VYTL,7019,102,hard,1,04,20.4762,99.9291,1280,,22,20.491501,99.941597,1272,

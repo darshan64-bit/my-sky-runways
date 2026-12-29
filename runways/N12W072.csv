@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SKPB,5542,148,hard,1,09,12.2205,-71.9925,90,345,27,12.2224,-71.977097,90,
+TNCA,9004,148,hard,1,11,12.5044,-70.027496,12,,29,12.4984,-70.002998,62,

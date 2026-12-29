@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOMD,5987,148,hard,1,09,9.83396,78.085098,459,,27,9.83505,78.1017,426,203
+VOTK,4377,95,hard,0,10,8.72538,78.019897,,,28,8.72309,78.031799,,

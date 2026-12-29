@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+TFFG,3958,98,hard,1,12,18.1015,-63.0527,7,197,30,18.098301,-63.041801,7,525
+TNCM,7544,148,hard,1,10,18.039389,-63.1197,13,310,28,18.042464,-63.098216,9,
+TQPF,5447,98,hard,1,11,18.204901,-63.061699,122,492,29,18.2047,-63.046001,81,492

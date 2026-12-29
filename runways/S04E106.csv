@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIOD,8221,148,hard,1,18,-2.732767,107.753761,164,,36,-2.755311,107.755257,134,
+WIPK,6497,148,hard,1,16,-2.1535,106.137001,109,1148,34,-2.1709,106.140999,92,

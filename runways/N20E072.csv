@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VABV,6263,150,hard,1,07,21.749001,72.1772,38,855,25,21.755501,72.194298,22,
+VADN,3295,80,hard,0,09,20.4349,72.835503,,,27,20.4342,72.8451,,
+VADN,5918,150,hard,1,03,20.423,72.837502,,656,21,20.4377,72.844902,,
+VAOZ,9787,148,hard,1,09,20.1178,73.898697,,,27,20.120399,73.927101,,

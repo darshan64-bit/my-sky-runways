@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ROMD,4925,148,hard,1,02,25.839983,131.261461,167,,20,25.853019,131.2655,149,
+RORK,4924,148,hard,1,03,25.938572,131.323525,70,,21,25.950792,131.329969,80,

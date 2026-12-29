@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBCV,3512,75,hard,0,18,-26.412701,146.261993,996,,36,-26.42235,146.261751,996,
+YBCV,4999,98,hard,1,12,-26.407934,146.257603,986,,30,-26.417999,146.268005,1001,
+YMIT,4687,98,hard,0,11,-26.483633,147.937316,,,29,-26.488796,147.950451,,

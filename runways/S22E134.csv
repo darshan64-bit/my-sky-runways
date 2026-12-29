@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCCK,3945,,,0,16,-20.632119,135.586103,,,34,-20.642388,135.589803,,
+YKUR,3368,289,soft,0,16,-20.505459,134.668839,,,34,-20.514187,134.672119,,

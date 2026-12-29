@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UWOR,1970,160,soft,0,01,51.073002,58.582901,,,19,51.078201,58.5853,,
+UWOR,2020,170,soft,0,16,51.078201,58.5853,,,34,51.072701,58.586498,,
+UWOR,5826,300,soft,0,07R,51.070999,58.5914,,,25L,51.074699,58.6161,,
+UWOR,9524,138,hard,1,07,51.0695,58.575401,909,,25,51.0755,58.615799,869,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WA1B,5068,95,hard,0,14,-6.56771,134.143005,,,32,-6.57913,134.151001,,
+WAPK,4347,59,hard,0,04,-6.07064,134.270004,,,22,-6.06175,134.278,,

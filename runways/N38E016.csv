@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LIBC,6566,148,hard,1,17,39.0061,17.0779,520,525,35,38.9884,17.082399,514,

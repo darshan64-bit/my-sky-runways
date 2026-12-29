@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SKLG,3949,82,hard,0,12,-0.179778,-74.775597,,,30,-0.184778,-74.765999,,
+SPGP,4265,145,hard,0,05,-0.123178,-75.252098,,,23,-0.114933,-75.243797,,

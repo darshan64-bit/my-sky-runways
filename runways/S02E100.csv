@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ID-0340,7005,148,hard,1,16,-0.865847,100.348999,9,,34,-0.884131,100.355003,9,
+WIPT,8977,148,hard,1,15,-0.775647,100.276001,18,,33,-0.798186,100.286003,16,

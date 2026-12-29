@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAEM,4565,100,soft,1,16,62.792428,-164.491535,6,,34,62.7799,-164.490005,6,
+PAUK,3980,75,soft,1,16,62.688519,-164.722133,,,34,62.67758,-164.722273,,

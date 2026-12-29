@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYHK,6328,98,hard,1,12,-5.45786,150.400935,23,200,30,-5.469843,150.41355,96,200
+AYLE,2030,98,,0,02,-5.2216,151.391998,1600,,20,-5.2169,151.395004,1450,

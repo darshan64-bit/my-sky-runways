@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GQNO,11173,197,hard,1,16,18.316339,-15.97358,9,,34,18.28981,-15.95735,9,
+GQNO,7881,148,hard,1,06,18.294792,-15.992394,9,,24,18.308823,-15.97508,9,
+MR-0013,9876,148,hard,1,05,18.087099,-15.9568,6,,23,18.1085,-15.9393,6,

@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VLSN,3857,80,hard,0,08,20.4172,104.060997,,210,26,20.4195,104.071999,,210
+VVGL,6593,100,hard,0,02,21.0322,105.882004,,,20,21.0487,105.889999,,
+VVNB,11050,148,hard,1,11L,21.2255,105.792,40,,29R,21.216499,105.822998,40,
+VVNB,13109,148,hard,1,11R,21.224957,105.785431,38,,29L,21.214323,105.82222,39,

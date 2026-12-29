@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GVSN,4598,98,hard,0,01,16.581927,-24.283702,669,,19,16.594546,-24.284426,669,
+GVSV,6562,98,hard,1,07,16.828363,-25.062161,70,548,25,16.839069,-25.047054,70,

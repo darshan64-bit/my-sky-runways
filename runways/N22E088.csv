@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VECC,11931,150,hard,1,01R,22.6422,88.446297,20,,19L,22.674801,88.450104,19,1390
+VEPI,6159,150,hard,1,02,22.7729,88.356598,,,20,22.789101,88.3619,,
+VGJR,7879,150,hard,1,16,23.1938,89.156303,20,,34,23.1738,89.165298,20,

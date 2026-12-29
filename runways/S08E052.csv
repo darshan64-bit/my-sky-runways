@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FSAL,3987,75,hard,0,15,-7.00029,52.723099,,164,33,-7.00927,52.729401,,164

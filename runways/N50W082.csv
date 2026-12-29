@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYMO,3495,100,soft,1,14,51.294998,-80.619698,30,,32,51.2892,-80.607498,26,
+CYMO,3998,100,hard,1,06,51.288101,-80.608902,26,,24,51.296101,-80.596901,25,

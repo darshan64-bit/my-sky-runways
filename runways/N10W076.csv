@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SKBQ,9850,148,hard,1,05,10.8792,-74.789703,98,,23,10.8999,-74.772003,98,
+SKCG,7871,148,hard,1,01,10.430861,-75.513378,7,98,19,10.452475,-75.512492,7,
+SKSM,5568,131,hard,0,01,11.112,-74.230499,8,,19,11.1273,-74.230797,22,

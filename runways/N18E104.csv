@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VVTX,10504,164,hard,0,13,19.911619,105.457359,52,,31,19.893505,105.481178,52,
+VVVH,6903,148,hard,0,17,18.748339,105.669266,14,,35,18.729525,105.671837,17,

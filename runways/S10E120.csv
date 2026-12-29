@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WADW,5573,98,hard,0,15,-9.66266,120.297997,33,,33,-9.67577,120.306,33,
+WATE,5414,98,hard,0,09,-8.84944,121.653,,,27,-8.84915,121.667999,,
+WATG,3987,100,hard,0,09,-8.59656,120.471001,,,27,-8.59747,120.482002,,

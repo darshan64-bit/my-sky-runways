@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SK-434,2255,59,hard,0,01,3.194186,-75.642718,,,19,3.200217,-75.641296,,
+SKNV,5899,131,hard,1,02,2.9423,-75.295998,1447,395,20,2.95801,-75.292,1450,
+SKSV,4919,85,hard,0,14,2.15665,-74.7714,,,32,2.1477,-74.761299,,

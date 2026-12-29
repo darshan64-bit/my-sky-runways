@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYGT,4076,100,soft,0,15T,69.369278,-81.825447,174,,33T,69.360046,-81.80751,158,
+CYUX,5403,150,soft,1,12T,68.780296,-81.260597,27,,30T,68.772003,-81.2267,18,192

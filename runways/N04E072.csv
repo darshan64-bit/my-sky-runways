@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VRDA,9362,148,hard,1,06,5.809619,73.456635,6,,24,5.824153,73.477898,6,
+VRMM,11175,197,hard,1,18,4.212572,73.531006,6,328,36,4.181859,73.531036,5,952

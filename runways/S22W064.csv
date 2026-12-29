@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SLVM,4929,115,hard,0,18,-21.2479,-63.4062,,,36,-21.2614,-63.404999,,
+SLYA,6909,118,hard,0,02,-21.969801,-63.655201,,,20,-21.952,-63.648102,,

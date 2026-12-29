@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-0782,2794,75,,0,17,-16.221147,-59.756739,,,35,-16.228025,-59.753197,,
+SLTI,6246,98,soft,0,03,-16.347166,-58.403671,400,,21,-16.330421,-58.399738,400,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DN57,9961,148,hard,1,04,12.9964,7.64946,,,22,13.0184,7.66612,,
+DNGU,4817,148,soft,0,05,12.1671,6.69121,,,23,12.1762,6.70101,,
+DRRM,6083,98,hard,0,09,13.5016,7.11824,1214,,27,13.5034,7.13527,1240,

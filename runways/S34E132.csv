@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCDU,3326,98,soft,1,17,-32.126598,133.712997,73,,35,-32.1357,133.714005,71,
+YCDU,5728,98,hard,1,11,-32.1278,133.697998,57,,29,-32.133414,133.715299,74,

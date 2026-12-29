@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YPOD,3866,98,soft,0,17,-38.313702,141.466003,265,,35,-38.324299,141.466995,251,
+YPOD,5238,98,hard,1,08,-38.319511,141.462744,256,,26,-38.318802,141.481003,261,

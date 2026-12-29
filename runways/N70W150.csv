@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAKU,6530,130,soft,0,06,70.328879,-149.624086,60,,24,70.33248,-149.572044,67,
+PASC,6410,150,hard,0,06,70.192497,-148.490005,64,,24,70.197098,-148.440002,58,

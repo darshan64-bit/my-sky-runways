@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MBGT,6348,151,hard,1,11,21.446699,-71.151398,11,797,29,21.4424,-71.133301,9,
+MBNC,4222,75,hard,1,08,21.915501,-71.945396,10,,26,21.9195,-71.933701,10,
+MBSC,6005,98,hard,1,11,21.516917,-71.537347,5,,29,21.514631,-71.519844,7,

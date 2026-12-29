@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FOGM,5907,100,hard,0,17,-1.83722,11.0549,,,35,-1.85307,11.0584,,
+FOGR,7565,148,soft,1,04,-0.712083,10.2388,82,,22,-0.696667,10.2527,66,

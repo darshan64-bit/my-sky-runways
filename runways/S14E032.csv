@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FWKG,3917,57,hard,0,08,-13.0161,33.463299,,,26,-13.0132,33.4739,,
+FWKI,11641,148,hard,1,14,-13.7791,33.768398,4028,,32,-13.7996,33.793598,4022,
+FWLE,4419,98,hard,0,09,-13.967,33.695702,3721,,27,-13.965,33.708,3699,

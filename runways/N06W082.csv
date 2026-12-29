@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MPCE,4862,66,hard,1,01,7.98129,-80.411102,,,19,7.99438,-80.408401,,
+MPNU,3463,36,hard,0,16,7.86186,-80.277702,,,34,7.85289,-80.274498,,
+PA-0042,3343,49,hard,0,15,7.56092,-80.025497,,,33,7.55284,-80.021103,,230

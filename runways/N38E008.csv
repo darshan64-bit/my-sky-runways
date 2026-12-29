@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LIED,8553,98,hard,1,16R,39.365398,8.96778,92,,34L,39.342499,8.97462,81,
+LIED,9777,148,hard,1,16L,39.367001,8.96994,97,494,34R,39.340801,8.97763,84,495
+LIEE,9151,148,hard,1,14,39.260799,9.04347,9,,32,39.2421,9.06511,4,
+LIET,4069,98,hard,1,12,39.9216,9.67673,22,,30,39.915901,9.68923,7,

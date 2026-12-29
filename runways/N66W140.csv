@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYOC,4959,100,soft,1,04,67.566101,-139.854996,813,300,22,67.5728,-139.824005,821,200

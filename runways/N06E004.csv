@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DNAK,9217,148,hard,0,03,7.23523,5.29579,1100,,21,7.25834,5.30621,1100,
+DNBE,7882,148,hard,1,05,6.30901,5.59124,234,,23,6.32415,5.60677,258,

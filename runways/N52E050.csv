@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UWWW,8477,197,hard,1,05,53.498402,50.134899,477,,23,53.509399,50.1693,410,
+UWWW,9837,148,hard,1,15,53.5186,50.168999,421,,33,53.493198,50.184502,389,

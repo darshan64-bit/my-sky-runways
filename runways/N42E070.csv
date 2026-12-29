@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UADD,11000,148,hard,1,13,42.865944,71.287539,2148,,31,42.844002,71.315804,2181,722

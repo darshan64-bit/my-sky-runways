@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FZNA,9721,148,hard,1,17,-1.652858,29.236658,5045,,35,-1.679447,29.239252,4992,
+HRYG,3338,75,hard,0,01,-1.68173,29.258101,5032,,19,-1.67268,29.2596,5081,
+UG-0001,3715,72,hard,0,18,-1.2783,29.718901,6181,,36,-1.2884,29.7204,6250,236

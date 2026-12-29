@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LTAN,10956,148,hard,1,01R,37.9646,32.556301,3352,,19L,37.993401,32.567402,3382,
+LTAN,10979,148,hard,1,01L,37.965115,32.554142,3367,,19R,37.994015,32.565109,3392,

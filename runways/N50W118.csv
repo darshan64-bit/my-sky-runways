@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CAA8,3056,75,hard,0,15,50.520802,-116.000999,,,33,50.512501,-115.999001,,
+CAQ5,2958,75,hard,0,12,50.269402,-117.817001,,,30,50.2631,-117.808998,,
+CYGE,4521,75,hard,0,14,51.304894,-116.98584,2575,,32,51.293385,-116.978373,2575,

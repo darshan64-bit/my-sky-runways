@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCJO,6368,118,hard,1,15,-40.602299,-73.066101,190,,33,-40.618198,-73.056503,188,
+SCTE,8664,148,hard,1,17,-41.426998,-73.093498,264,,35,-41.450802,-73.094398,294,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YROM,2669,98,soft,0,09,-26.5441,148.766006,1030,,27,-26.545601,148.774002,1000,
+YROM,4937,98,hard,1,18,-26.537701,148.776993,999,,36,-26.551001,148.774002,997,

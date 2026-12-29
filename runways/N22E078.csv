@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VA1J,3231,75,hard,0,17,23.757999,78.855103,,,35,23.749201,78.8564,,
+VE96,3788,98,hard,0,10,22.003,78.911797,,,28,22.000299,78.9226,,

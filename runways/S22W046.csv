@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SNDV,5072,98,hard,0,17,-20.174797,-44.874828,2608,297,35,-20.186623,-44.866997,2608,
+SNRZ,3901,82,hard,0,03,-20.719801,-44.866402,3320,,21,-20.709299,-44.864101,3306,
+SWVW,2389,46,hard,0,06,-20.5378,-45.606098,2567,,24,-20.5327,-45.6017,2591,215

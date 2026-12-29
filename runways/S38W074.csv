@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCCH,5744,98,hard,1,04,-36.5881,-72.0383,499,,22,-36.5769,-72.024498,499,
+SCGE,5589,98,hard,1,18,-37.3941,-72.424599,363,,36,-37.409401,-72.4263,370,
+SCIE,8531,148,hard,1,02,-36.782036,-73.068596,26,,20,-36.760807,-73.056213,16,

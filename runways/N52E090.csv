@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UNAA,10605,148,hard,1,02,53.726799,91.374702,831,1614,20,53.753201,91.3955,824,794

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ID-AHI,3468,82,hard,0,13,-7.5377,139.10695,23,,31,-7.5435,139.11455,36,
+KMM,1951,59,soft,0,13,-7.9769,138.850998,21,,31,-7.9805,138.854996,26,
+WAKE,1974,,hard,0,02,-7.178707,139.582245,20,,20,-7.173642,139.584198,28,

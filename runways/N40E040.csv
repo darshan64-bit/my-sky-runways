@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LTFO,9820,148,hard,1,06,41.1755,40.832,16,,24,41.18417,40.86583,16,
+UGSB,8192,148,hard,1,12,41.617033,41.588886,86,,30,41.602297,41.611567,105,

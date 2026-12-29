@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VCCG,3600,151,hard,0,07,7.33499,81.621399,,,25,7.33918,81.630402,,
+VCCS,5940,145,hard,0,04,7.95035,80.723297,,,22,7.96298,80.733704,,
+VCCW,4014,93,hard,0,07,6.25249,81.230003,,,25,6.2565,81.240303,,

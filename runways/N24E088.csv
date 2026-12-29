@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VGIS,4699,80,hard,0,15,24.1583,89.046303,45,,33,24.1467,89.052498,45,
+VGRJ,5984,100,hard,1,17,24.445299,88.614998,55,,35,24.4291,88.618103,55,
+VGSD,6020,100,hard,1,16,25.767,88.905701,125,,34,25.751499,88.912102,125,

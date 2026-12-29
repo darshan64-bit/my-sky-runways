@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FYTF,6561,82,hard,0,10,-20.5429,14.3517,,,28,-20.546,14.3706,,
+NA-0159,6870,82,,0,08,-20.36825,15.048833,,,26,-20.364778,15.068556,,

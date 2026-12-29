@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FQTT,8226,148,hard,1,01,-16.1161,33.6399,,,19,-16.0935,33.640499,,
+FVMT,3643,59,hard,0,09,-17.4324,32.179298,,,27,-17.4314,32.189701,,
+FVOT,3582,56,hard,0,11,-16.983999,32.667599,,,29,-16.985701,32.6777,,

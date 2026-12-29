@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YTNK,3461,59,hard,1,11,-19.633801,134.175936,1211,,29,-19.638451,134.184713,1222,
+YTNK,6420,98,hard,1,07,-19.635857,134.169699,1204,,25,-19.63109,134.187669,1229,

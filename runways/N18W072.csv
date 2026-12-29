@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MDBH,9853,148,hard,1,12,18.2577,-71.133003,10,,30,18.245199,-71.107803,10,
+MDPP,10109,151,hard,1,08,19.753799,-70.584099,17,,26,19.761999,-70.556,15,
+MDST,8631,148,hard,1,11,19.4088,-70.616898,565,,29,19.4034,-70.592499,551,

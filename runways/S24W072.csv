@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CL-0019,3357,52,hard,0,03,-23.5597,-70.399399,,,21,-23.551701,-70.394402,,
+SCBE,5121,95,hard,0,14,-22.1359,-70.068001,,,32,-22.146299,-70.0578,,
+SCFA,9207,164,hard,1,01,-23.457861,-70.446686,352,,19,-23.432716,-70.443611,455,

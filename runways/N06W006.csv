@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DIBK,10847,148,hard,1,03,7.7252,-5.0798,1226,,21,7.7524,-5.06753,1199,
+DIYO,9936,148,hard,1,05,6.89302,-5.37475,651,,23,6.91331,-5.35641,696,

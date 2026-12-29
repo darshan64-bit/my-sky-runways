@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HAAB,12146,148,hard,1,07L,8.97398,38.782398,7617,825,25R,8.98339,38.814701,7604,1235
+HAAB,12484,148,hard,1,07R,8.97226,38.783501,7617,1185,25L,8.98194,38.8167,7594,1170
+HAAL,3833,64,hard,0,12,9.0064,38.7215,,,30,9.00096,38.730598,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENBM,3265,98,hard,0,09,60.6385,6.49238,,,27,60.639198,6.51056,,
+ENSD,2771,98,hard,1,08,61.8298,6.10033,181,,26,61.830502,6.11633,179,
+ENSG,3003,98,hard,1,06,61.1535,7.12833,1619,,24,61.1577,7.143,1634,

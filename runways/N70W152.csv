@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PALP,4984,100,soft,1,04,70.340126,-150.960894,18,,22,70.348418,-150.928597,17,
+PAQT,4345,90,soft,1,05,70.207901,-151.022003,38,,23,70.211998,-150.988998,38,

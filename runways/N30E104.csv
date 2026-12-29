@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZUTF,10501,148,hard,1,02,30.277639,104.438446,1448,,20,30.304361,104.451027,1448,
+ZUTF,12458,148,hard,1,11,30.3151,104.4599,1434,,29,30.3022,104.4965,1434,
+ZUTF,13127,197,hard,1,01,30.290417,104.417526,1441,,19,30.323833,104.43322,1441,

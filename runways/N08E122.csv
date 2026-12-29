@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PH-0683,5819,98,hard,1,17,9.67202,123.851997,,,35,9.65615,123.853996,,380
+RPMG,6269,98,hard,1,02,8.59301,123.332001,,98,20,8.60951,123.336998,,
+RPMO,5817,148,hard,0,03,8.17188,123.836998,13,1400,21,8.18513,123.846001,16,

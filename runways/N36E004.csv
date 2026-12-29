@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DAAE,7837,148,hard,1,08,36.709999,5.05667,20,,26,36.7136,5.08306,10,
+DAAS,9494,148,hard,0,09,36.177773,5.313839,3325,,27,36.179199,5.345994,3325,
+DAAV,7883,148,hard,1,17,36.805801,5.8715,20,,35,36.784401,5.87571,36,

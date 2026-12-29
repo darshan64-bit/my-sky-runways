@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SA22,3610,59,hard,0,18,-22.2808,-62.7141,,,36,-22.290701,-62.713402,,
+SAST,4917,98,hard,0,02,-22.6264,-63.794601,1457,,20,-22.613001,-63.792702,1473,

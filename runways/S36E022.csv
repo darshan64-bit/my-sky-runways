@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FAGG,6940,148,hard,1,11,-34.005917,22.366392,622,,29,-34.005199,22.389299,648,385
+FAMO,3744,52,hard,1,10,-34.1605,22.049889,543,,28,-34.15696,22.06152,544,
+FAPG,3834,66,hard,0,12,-34.087336,23.322506,444,,30,-34.091202,23.334299,465,

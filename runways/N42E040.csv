@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UG0U,9766,164,hard,0,15,43.115799,40.5704,,,33,43.0923,40.5881,,
+UGSS,11973,172,hard,1,12,42.8671,41.109299,20,,30,42.8494,41.146999,53,

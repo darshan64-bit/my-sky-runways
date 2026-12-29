@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+35ME,1642,30,soft,0,18,43.873561,-68.894597,,,36,43.869306,-68.892514,,
+KBXM,8000,200,hard,1,01R,43.881401,-69.936096,62,,19L,43.903301,-69.938797,74,
+KIWI,3392,75,hard,1,07,43.9585,-69.717598,70,,25,43.964298,-69.707497,56,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RJSN,4313,150,hard,1,04,37.948258,139.114672,23,,22,37.958322,139.122586,6,
+RJSN,8193,150,hard,1,10,37.956864,139.094939,29,,28,37.955808,139.123358,12,
+RJTU,5574,150,hard,0,01,36.506942,139.870325,334,,19,36.522202,139.871994,334,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VTPH,6903,115,hard,1,16,12.6451,99.948196,62,,34,12.6273,99.954903,17,492
+VYME,8886,180,hard,1,18,12.452,98.622002,75,,36,12.4276,98.620903,75,

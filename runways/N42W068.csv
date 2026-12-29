@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYQI,5011,150,hard,1,15,43.8372,-66.093102,120,,33,43.827801,-66.079201,103,
+CYQI,5997,150,hard,1,06,43.817501,-66.097504,135,,24,43.8297,-66.082199,110,

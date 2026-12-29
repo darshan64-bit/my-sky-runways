@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EGHE,1643,59,hard,1,09,49.9133,-6.29542,103,,27,49.913502,-6.28844,105,
+EGHE,1967,75,hard,1,14,49.915298,-6.29453,104,,32,49.911201,-6.28907,82,

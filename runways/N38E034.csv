@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LTAU,9820,145,hard,1,07,38.7672,35.478699,3449,,25,38.773602,35.512199,3463,
+LTAZ,9770,148,hard,1,11,38.778,34.519299,3080,,29,38.765701,34.549801,3100,

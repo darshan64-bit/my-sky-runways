@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FMMS,3478,98,hard,0,01,-17.099001,49.8167,,,19,-17.0895,49.815601,,290
+FMNC,4127,82,hard,0,11,-16.1633,49.767899,,,29,-16.164499,49.779598,,

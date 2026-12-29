@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OAMS,9786,147,hard,1,06R,36.700833,67.201,1287,,24L,36.711833,67.2315,1252,
+UT1M,7797,124,hard,0,02,37.614399,67.512604,,,20,37.6343,67.522598,,
+UTST,9529,147,hard,1,07,37.283298,67.293297,1014,,25,37.290001,67.324997,1027,

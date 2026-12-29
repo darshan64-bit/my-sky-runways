@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CD-0042,7887,147,hard,1,05,-5.92639,12.4384,394,,23,-5.91111,12.4538,394,
+FNCA,8224,98,hard,1,36,-5.60829,12.1885,63,,18,-5.58569,12.1882,85,
+FZAG,4868,98,hard,1,04,-5.93676,12.3486,,,22,-5.92495,12.3549,,

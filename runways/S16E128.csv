@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YPKT,4635,59,hard,1,16,-14.243677,129.527356,,,34,-14.255713,129.531649,,
+YPKU,5994,98,hard,1,12,-15.773858,128.701691,141,,30,-15.782009,128.716513,144,
+YWYM,5284,59,hard,1,12,-15.504413,128.148789,13,,30,-15.512597,128.161193,12,

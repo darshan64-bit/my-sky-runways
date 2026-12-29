@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MMTP,6577,148,hard,1,05,14.7892,-92.377701,97,,23,14.7995,-92.362396,97,
+MX-0126,2306,67,soft,0,04,14.8203,-92.335503,144,,22,14.8247,-92.330803,170,

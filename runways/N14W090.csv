@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MG13,3936,48,hard,0,09,15.8042,-89.8563,,,27,15.8042,-89.8451,,
+MGBN,3207,33,hard,0,09,15.4744,-88.841698,,,27,15.4725,-88.832802,,
+MGPB,8850,110,hard,0,12,15.7383,-88.593697,,,30,15.7234,-88.573799,,

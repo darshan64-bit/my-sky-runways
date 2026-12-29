@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIDD,13207,148,hard,1,04,1.10745,104.107002,125,,22,1.13461,104.130997,69,
+WSSS,13147,197,hard,1,02R,1.32239,104,16,,20L,1.35568,104.014,16,

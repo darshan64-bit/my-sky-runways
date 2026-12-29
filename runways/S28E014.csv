@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FYLZ,3934,98,soft,0,12,-26.6873,15.242,421,,30,-26.688778,15.253944,457,
+FYLZ,6048,98,hard,0,04,-26.6917,15.2414,420,,22,-26.6758,15.2468,392,

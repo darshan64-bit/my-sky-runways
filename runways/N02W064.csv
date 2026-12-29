@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SDYT,1641,62,soft,0,15,3.765539,-63.98848,,,33,3.762239,-63.985409,,
+SDZC,1375,52,soft,0,01,2.70617,-62.66877,,,19,2.709942,-62.66901,,
+SJLC,1973,66,soft,0,12,2.7226,-63.5805,2346,,30,2.7218,-63.57515,2339,
+SJMH,1879,98,soft,0,01,3.326633,-62.971272,,,19,3.331795,-62.971085,,

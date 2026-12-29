@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYGP,5476,150,hard,1,10,48.774239,-64.493042,108,,28,48.775799,-64.470413,88,
+CYPN,4852,150,hard,1,11,49.836399,-64.298897,158,,29,49.836399,-64.278297,158,
+CYVB,5972,150,hard,1,13,48.074501,-65.471298,123,,31,48.0676,-65.449097,98,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCKN,5342,98,hard,1,11,-15.440729,145.175559,24,,29,-15.446105,145.189681,13,
+YHPV,3291,,,0,10,-15.291189,145.099013,,,28,-15.293377,145.108078,,
+YLZI,2906,49,hard,1,12,-14.669951,145.451064,,,30,-14.675575,145.456905,,

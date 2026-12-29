@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZSNB,10571,148,hard,1,13,29.8346,121.447998,13,492,31,29.8188,121.475998,13,
+ZSYW,9846,148,hard,1,02,29.329828,120.026711,256,,20,29.35553,120.036392,256,

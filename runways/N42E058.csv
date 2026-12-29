@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UTNM,4955,100,hard,0,04,43.750702,59.0238,,,22,43.759701,59.037899,,
+UTNN,9846,148,hard,1,15,42.501427,59.614883,,,33,42.476994,59.6306,,
+UZ-UT77,4733,100,hard,0,18,43.0895,58.884499,,,36,43.0765,58.8839,,

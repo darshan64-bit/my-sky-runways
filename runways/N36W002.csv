@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LELC,7553,148,hard,1,05R,37.7677,-0.821556,11,,23L,37.7822,-0.802833,5,
+LEMI,10029,147,hard,1,05,37.793499,-1.1371,641,,23,37.812801,-1.11229,640,
+LERI,3099,148,hard,1,07,37.949299,-1.23519,250,,25,37.9529,-1.22544,221,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SSKW,6910,148,hard,0,17,-11.48685,-61.454416,,,35,-11.504517,-61.44733,,
+SWVX,3352,66,soft,0,17,-10.2372,-60.1427,493,,35,-10.2457,-60.1391,506,

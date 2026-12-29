@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OETB,10144,148,hard,1,13,28.381201,36.594002,2530,,31,28.3622,36.6171,2539,
+OETB,10997,148,hard,1,06,28.3692,36.6199,2545,,24,28.382,36.650902,2551,

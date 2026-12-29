@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIBB,7358,98,hard,1,18,0.470883,101.445,90,,36,0.450686,101.444,87,
+WIBD,5913,98,hard,1,03,1.60213,101.43,,,21,1.61626,101.438004,,
+WIDE,4252,98,hard,0,18,0.851367,100.370003,,,36,0.839681,100.370003,,

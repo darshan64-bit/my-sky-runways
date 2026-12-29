@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PHSF,3682,90,hard,1,09,19.761,-155.559006,6081,,27,19.759061,-155.548492,6190,
+PHTO,5606,150,hard,1,03,19.712487,-155.062441,34,349,21,19.724164,-155.051802,25,
+PHTO,9799,150,hard,1,08,19.72137,-155.057778,27,,26,19.721366,-155.029275,37,

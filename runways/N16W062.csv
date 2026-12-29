@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AG-0001,6098,98,hard,1,10,17.620546,-61.806995,20,,28,17.621614,-61.789513,20,
+TAPA,9018,148,hard,1,07,17.130199,-61.803699,58,656,25,17.1432,-61.7817,17,
+TFFR,11498,148,hard,1,12,16.268299,-61.547901,5,1312,30,16.2623,-61.515701,32,820

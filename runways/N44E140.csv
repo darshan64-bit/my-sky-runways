@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RJCR,2620,82,hard,0,14,45.457417,141.035622,98,,32,45.452569,141.043183,79,
+RJCW,7200,150,hard,1,08,45.400902,141.789001,23,,26,45.407992,141.815217,30,
+RJER,5844,148,hard,1,07,45.237598,141.177994,98,,25,45.246399,141.197006,112,

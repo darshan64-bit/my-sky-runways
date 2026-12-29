@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SPUR,8222,148,hard,1,01,-5.21679,-80.618896,120,,19,-5.19473,-80.613998,120,
+SPYL,8091,148,hard,1,17,-4.56568,-81.256104,277,,35,-4.58757,-81.252197,282,

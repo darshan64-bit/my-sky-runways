@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PASL,3063,60,soft,0,15,61.704601,-157.167999,190,,33,61.6964,-157.164001,190,
+RDV,4808,75,soft,0,10,61.791401,-157.361999,173,,28,61.784698,-157.337997,174,
+SRV,2586,40,soft,0,18,61.793098,-156.585998,221,,36,61.7864,-156.591003,220,

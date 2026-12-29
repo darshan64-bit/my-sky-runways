@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RPUV,5289,98,hard,1,06,13.5729,124.198997,,345,24,13.58,124.211998,,
+RPVC,4941,98,hard,1,17,12.0792,124.542999,11,,35,12.0662,124.546997,11,
+RPVF,4534,98,hard,0,04,12.498,124.630997,7,,22,12.5068,124.639999,7,

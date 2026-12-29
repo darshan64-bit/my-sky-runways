@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HUEN,12042,150,hard,1,17,0.055597,32.435902,3780,,35,0.022914,32.441101,3745,
+HUEN,8027,150,hard,0,12,0.051228,32.439098,3778,,30,0.039806,32.457901,3752,
+HUSO,6093,98,hard,0,05,1.72244,33.616299,3679,,23,1.73294,33.629299,3662,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ESPE,7286,115,hard,1,11,65.879799,20.128099,597,,29,65.870796,20.1717,591,
+ESUV,2371,98,soft,0,04,65.643441,21.055141,249,295,22,65.64735,21.067735,259,262

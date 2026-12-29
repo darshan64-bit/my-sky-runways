@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LEMH,7702,148,hard,1,01,39.851257,4.216322,278,,19,39.872166,4.220619,303,
+LESL,5636,75,hard,0,02,39.854102,4.248292,217,,20,39.868703,4.255007,184,

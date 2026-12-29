@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ES-0378,988,66,hard,0,,38.943581,-1.87891,,,,38.941977,-1.876102,,
+LEAB,8848,197,hard,1,09,38.948002,-1.87906,2281,,27,38.9491,-1.84794,2302,
+LEAL,9806,148,hard,1,10,38.2845,-0.574997,142,,28,38.2798,-0.541317,44,

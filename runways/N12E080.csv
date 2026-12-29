@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOMM,11985,148,hard,1,07,12.9841,80.153,43,,25,12.996,80.184402,54,
+VOTX,4967,150,hard,1,05,12.9005,80.115501,,,23,12.9105,80.125,,
+VOTX,5976,150,hard,1,12,12.91,80.116898,,,30,12.9019,80.1315,,

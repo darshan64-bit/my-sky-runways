@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SEMT,9370,148,hard,1,05,-0.953331,-80.6894,37,,23,-0.938825,-80.668198,48,
+SEPV,7490,89,hard,0,12,-1.03533,-80.480301,114,,30,-1.04796,-80.464104,129,427
+SESV,7246,98,hard,0,15,-0.599369,-80.407402,8,,33,-0.616853,-80.397903,10,

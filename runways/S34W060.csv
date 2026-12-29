@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SAAG,4331,98,hard,1,01,-33.0117,-58.6138,75,,19,-32.999802,-58.6134,53,
+SUCM,3478,92,soft,0,17,-33.961464,-58.327087,36,,35,-33.970596,-58.323692,33,
+SUPU,4329,98,hard,1,02,-32.37009,-58.063362,177,,20,-32.358334,-58.061207,141,

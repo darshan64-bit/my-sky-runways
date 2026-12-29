@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIMK,9524,148,hard,1,05,3.54907,98.662201,90,910,23,3.56704,98.681198,84,
+WIMM,12311,197,hard,1,05,3.6259,98.858597,21,,23,3.649844,98.882462,21,
+WIMN,7449,98,hard,0,09,2.26008,98.9786,4735,750,27,2.25939,98.999001,4630,

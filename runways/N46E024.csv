@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LRTM,6546,98,hard,1,07,46.465302,24.4,963,,25,46.470299,24.424999,963,
+RO-0008,2597,131,,0,05,46.531331,24.524964,,,23,46.535214,24.533636,,

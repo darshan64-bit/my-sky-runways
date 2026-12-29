@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYVN,5728,85,hard,1,12,-2.68762,141.296997,11,460,30,-2.69776,141.309006,22,
+WAJJ,9828,148,hard,1,12,-2.571157,140.508636,292,,30,-2.587307,140.530228,268,

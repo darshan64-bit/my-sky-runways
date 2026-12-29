@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YMST,4015,285,soft,0,05,-21.626471,117.075943,,,23,-21.620779,117.086075,,
+YMST,4458,131,soft,0,11,-21.620897,117.074699,,,29,-21.626451,117.086403,,
+YPKA,7469,148,hard,1,08,-20.714025,116.764709,30,,26,-20.711739,116.786438,20,

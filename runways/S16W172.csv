@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NSTU,10005,150,hard,1,05,-14.340509,-170.725235,30,1000,23,-14.326799,-170.700725,9,800
+NSTU,3800,100,hard,1,08,-14.326424,-170.712988,6,,26,-14.32642,-170.702249,5,

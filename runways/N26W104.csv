@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MM64,3944,68,hard,0,08,26.9897,-102.039001,,,26,26.991199,-102.027,,
+MM82,5017,40,hard,0,03,27.018101,-103.379997,,,21,27.029301,-103.371002,,

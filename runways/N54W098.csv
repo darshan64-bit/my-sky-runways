@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYTH,5060,100,soft,1,15,55.812851,-97.866463,729,,33,55.80069,-97.8545,702,
+CYTH,5784,150,hard,1,06,55.79641,-97.874733,716,,24,55.804108,-97.850082,716,

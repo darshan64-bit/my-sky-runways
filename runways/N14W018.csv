@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GOBD,11498,197,hard,1,01,14.6552,-17.072701,272,394,19,14.6868,-17.072969,251,394
+GOOK,5221,98,hard,0,06,14.1423,-16.056999,,,24,14.1514,-16.045601,,
+GOOY,11485,148,hard,1,18,14.7571,-17.4809,64,525,36,14.7258,-17.4767,75,

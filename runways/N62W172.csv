@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAGM,4485,100,hard,1,16,63.772701,-171.735001,27,,34,63.760502,-171.731003,26,
+PASA,4386,100,soft,1,05,63.683222,-170.504853,52,,23,63.689308,-170.481469,50,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EIDL,4887,98,hard,1,02,55.037899,-8.34508,10,656,20,55.050499,-8.33699,30,656
+EISG,3932,98,hard,1,10,54.281184,-8.608271,11,98,28,54.279253,-8.590125,11,98

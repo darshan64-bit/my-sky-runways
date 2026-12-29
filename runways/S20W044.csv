@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBBH,7748,148,hard,1,13,-19.847067,-43.960478,2581,,31,-19.854628,-43.939394,2588,
+SBCF,11827,148,hard,1,16,-19.623501,-43.978199,2712,,34,-19.648001,-43.955601,2712,

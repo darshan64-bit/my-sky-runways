@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FNBC,5962,98,hard,0,16,-6.26246,14.2436,1860,,34,-6.27733,14.2505,1860,
+FNNG,7875,98,hard,0,16,-7.74468,15.2832,,,34,-7.76434,15.2923,,
+FNUG,6528,55,hard,1,01,-7.612,15.027,2723,,19,-7.59413,15.0286,2743,

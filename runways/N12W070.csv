@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+TNCB,9466,148,hard,1,10,12.1314,-68.281799,14,,28,12.1306,-68.255302,20,
+TNCC,11175,197,hard,1,11,12.1921,-68.975098,25,2723,29,12.1856,-68.944504,29,

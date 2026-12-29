@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FLT,4035,90,soft,0,08,62.453219,-157.998653,,,26,62.452342,-157.974842,,1445
+TCT,3285,60,soft,1,04,62.990306,-156.037778,420,,22,62.995556,-156.021667,423,
+Z17,1932,60,soft,0,11,63.147644,-156.533361,,,29,63.144194,-156.524456,,

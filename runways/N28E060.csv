@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OIZH,13116,148,hard,1,17R,29.494642,60.902241,4536,,35L,29.458872,60.907368,4564,919
+OIZH,13224,148,hard,1,17L,29.4949,60.904701,4475,,35R,29.458836,60.909866,4517,781
+OP35,5023,100,hard,0,18,29.0474,61.647598,,,36,29.0336,61.647202,,

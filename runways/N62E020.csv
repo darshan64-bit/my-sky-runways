@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EFVA,8713,157,hard,1,16,63.062099,21.754499,19,,34,63.0392,21.769899,11,525
+ESNU,7510,148,hard,1,14,63.7985,20.2693,24,,32,63.7831,20.300301,17,196

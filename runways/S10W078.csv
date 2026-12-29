@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SPGM,6875,98,,0,01,-9.298778,-76.005974,2146,,19,-9.279972,-76.004112,2146,
+SPHZ,9924,98,hard,0,16,-9.33449,-77.602699,9022,,34,-9.3604,-77.594101,9022,
+SPNC,8254,98,hard,0,07,-9.88314,-76.215401,6070,984,25,-9.87448,-76.194199,6070,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RJKA,6565,150,hard,1,03,28.422501,129.707993,27,,21,28.4387,129.716995,14,
+RJKI,4248,98,hard,1,07,28.318399,129.921005,21,185,25,28.323299,129.932999,18,185

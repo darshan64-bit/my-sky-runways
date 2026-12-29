@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HTDO,6429,98,hard,0,10,-6.1702,35.743698,3670,,28,-6.17067,35.761398,3684,
+HTIR,5442,98,hard,0,02,-7.67592,35.750401,,,20,-7.66135,35.753799,,

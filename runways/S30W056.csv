@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBNM,5327,98,hard,1,12,-28.281116,-54.17775,1031,,30,-28.283873,-54.161484,1031,
+SNN8,2626,59,,0,04,-28.605211,-55.815369,,,22,-28.598872,-55.811453,,
+SS3H,2623,59,,0,10,-29.0098,-55.740308,,,28,-29.008619,-55.732206,,

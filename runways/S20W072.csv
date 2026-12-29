@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCAE,3928,98,hard,0,09,-18.509327,-70.296349,328,,27,-18.50848,-70.285042,328,
+SCAR,9217,148,hard,1,03,-18.363153,-70.344086,123,,21,-18.339233,-70.335335,166,
+SPTN,8221,148,hard,1,02,-18.0639,-70.2798,1375,,20,-18.042601,-70.271896,1538,

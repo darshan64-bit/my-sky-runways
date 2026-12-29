@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBRL,4307,59,hard,1,02,-16.0811,136.300003,52,,20,-16.070295,136.305019,55,
+YPUG,5542,,,0,08,-16.721492,137.416325,,,26,-16.722529,137.432132,,

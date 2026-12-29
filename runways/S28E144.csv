@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YQLP,3551,98,soft,0,18,-26.6015,144.255997,,,36,-26.610923,144.253167,,
+YQLP,4909,98,hard,1,09,-26.6089,144.25,642,,27,-26.6098,144.264999,653,

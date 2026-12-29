@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SAWG,9004,148,hard,1,08,-51.609501,-69.326721,57,243,26,-51.607613,-69.28714,51,
+SAWU,6531,98,hard,1,07,-50.019001,-68.592796,364,,25,-50.015202,-68.565598,364,

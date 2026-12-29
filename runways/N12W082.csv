@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SKPV,3850,50,hard,0,17,13.3621,-81.359398,10,,35,13.3517,-81.357399,10,
+SKSP,7798,148,hard,1,06,12.5782,-81.720596,8,,24,12.589,-81.701698,8,

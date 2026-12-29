@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ESKG,2640,89,,0,17,60.288788,17.428675,,,35,60.281559,17.429909,,
+ESNY,8252,131,hard,1,12,61.2687,17.0809,87,,30,61.254299,17.117201,60,228
+ESUB,2298,98,soft,0,18,61.516498,16.371671,380,,36,61.510234,16.373356,374,

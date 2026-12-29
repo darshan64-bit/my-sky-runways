@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIMA,6060,98,hard,1,06,5.22276,96.943001,,,24,5.2306,96.957703,,
+WITK,3821,100,hard,0,09,4.72086,96.846001,,,27,4.7209,96.856499,,
+WITL,3681,69,hard,1,16,5.07409,97.257004,,656,34,5.06493,97.261299,,209

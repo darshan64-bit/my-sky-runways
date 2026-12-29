@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NWWE,3686,76,hard,1,10,-22.5868,167.451004,315,,28,-22.5909,167.460999,283,
+NWWM,4148,98,hard,1,17,-22.2526,166.473007,9,685,35,-22.264,166.473007,8,500
+NWWW,10664,148,hard,1,11,-22.007,166.199005,30,,29,-22.0221,166.225998,52,

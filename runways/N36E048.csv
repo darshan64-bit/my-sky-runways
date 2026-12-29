@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OIGG,9576,148,hard,1,09,37.326401,49.5891,-53,1973,27,37.324699,49.622002,-40,
+OITZ,9833,148,hard,0,12,36.7817,48.345901,5316,,30,36.765598,48.372898,5382,

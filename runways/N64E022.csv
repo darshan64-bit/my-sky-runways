@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EFKO,3731,98,hard,0,05,64.225204,23.816353,,,23,64.231453,23.83498,,
+ESPA,10955,148,hard,1,14,65.554802,22.097401,65,,32,65.5327,22.146601,21,

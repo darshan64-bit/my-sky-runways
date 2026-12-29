@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HSFS,4995,148,soft,0,18,13.6227,25.335501,,,36,13.609,25.3346,,
+HSFS,9783,148,hard,1,05,13.6067,25.313999,2386,,23,13.6234,25.3356,2404,
+HSNN,9917,148,hard,1,04,12.0432,24.947001,2106,,22,12.0637,24.9653,2100,

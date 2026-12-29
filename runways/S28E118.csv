@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBOY,3545,,,0,01,-27.755316,119.90051,,,19,-27.746012,119.903764,,
+YMEK,3483,98,soft,0,15,-26.609358,118.549024,1713,,33,-26.6166,118.556,1693,
+YMEK,7209,98,hard,1,09,-26.6091,118.535004,1691,,27,-26.607401,118.556999,1681,

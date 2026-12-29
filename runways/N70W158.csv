@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PABR,7079,150,hard,1,08,71.284866,-156.798782,49,,26,71.284882,-156.738373,37,
+PATQ,4324,90,soft,1,07,70.466202,-157.453003,96,,25,70.468002,-157.417999,94,

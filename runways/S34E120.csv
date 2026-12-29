@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YESP,3878,59,soft,0,03,-33.689201,121.820999,449,,21,-33.679798,121.827003,460,
+YNRV,3903,98,soft,0,14,-33.7934,120.207001,200,,32,-33.801504,120.215429,193,
+YNRV,5502,98,hard,1,06,-33.801804,120.200476,193,,24,-33.793999,120.216003,209,

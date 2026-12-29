@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WAOC,5835,98,hard,0,09,-3.41221,115.987,,,27,-3.41261,116.002998,,
+WAON,4618,94,hard,0,06,-2.21969,115.431,197,,24,-2.21342,115.442001,197,
+WAOO,8516,148,hard,1,10,-3.44031,114.750999,66,,28,-3.44439,114.774002,66,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ORMM,13071,148,hard,1,14,30.562201,47.648499,10,,32,30.5355,47.6763,10,
+ORTL,10934,148,hard,0,12L,30.9447,46.075901,19,,30R,30.930401,46.106602,20,
+ORTL,9966,148,hard,0,12R,30.9401,46.074799,19,,30L,30.927099,46.102798,19,

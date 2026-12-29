@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UKLI,8202,144,hard,1,10,48.8867,24.67,919,,28,48.881699,24.7033,904,
+UKLN,7272,138,hard,1,15,48.2682,25.974001,801,,33,48.250401,25.9876,827,
+UKLT,6438,140,hard,1,10,49.526402,25.686899,1072,,28,49.521999,25.7132,1022,

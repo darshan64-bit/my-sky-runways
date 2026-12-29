@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OASG,4567,70,hard,0,06,36.749599,65.908897,,,24,36.754799,65.923103,,
+TM-UT56,4827,130,hard,0,17,37.8125,65.9646,,,35,37.799301,65.966301,,
+UTAE,8852,148,hard,0,16,37.833977,65.13118,797,,34,37.810543,65.13942,797,

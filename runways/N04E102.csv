@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WMGK,6604,150,hard,1,08,5.79831,102.474998,19,,26,5.80083,102.492996,19,
+WMKE,4495,98,hard,1,16,4.54307,103.425003,18,,34,4.53138,103.429001,18,

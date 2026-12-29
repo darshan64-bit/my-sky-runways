@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+2VI2,2391,150,water,0,02W,60.415163,-152.366145,,,20W,60.419665,-152.356481,,
+2VI2,4489,150,water,0,07W,60.418703,-152.380168,,,25W,60.419058,-152.355282,,

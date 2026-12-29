@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-2489,3951,75,soft,0,14,-15.8207,-58.556301,680,,32,-15.8268,-58.547001,654,
+BR-3237,2289,59,soft,0,18,-15.548421,-58.590361,,,36,-15.55418,-58.587743,,
+SNZ7,2466,59,,0,05,-15.424017,-58.196647,,,23,-15.418036,-58.193353,,

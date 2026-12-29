@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+KBRO,6008,150,hard,1,18,25.9151,-97.428802,20,,36,25.8986,-97.429497,22,
+KBRO,7401,150,hard,1,13,25.9128,-97.431297,17,,31,25.8983,-97.415497,20,
+MMMA,7546,151,hard,1,15,25.7794,-97.5299,26,,33,25.760401,-97.520699,26,

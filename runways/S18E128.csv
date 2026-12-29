@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YARG,7564,98,hard,1,01,-16.644773,128.446601,522,,19,-16.625417,128.454484,505,
+YBEB,4310,,,0,10,-17.543251,128.298707,,,28,-17.545873,128.310776,,
+YKIR,4824,,,0,09,-17.778241,129.200319,,,27,-17.779141,129.214158,,

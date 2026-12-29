@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CN-0218,6751,148,hard,1,01,37.602174,117.885706,,410,19,37.620729,117.885687,,197
+ZSJN,11789,148,hard,1,01,36.841,117.216003,76,,19,36.873402,117.216003,73,

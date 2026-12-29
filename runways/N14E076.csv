@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOBI,3612,50,hard,0,12,15.1655,76.878502,,,30,15.1601,76.8871,,
+VOPN,7339,145,hard,1,09,14.1498,77.7808,1541,,27,14.1488,77.801498,1563,

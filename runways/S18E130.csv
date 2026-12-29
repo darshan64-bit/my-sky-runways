@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YKKG,3022,60,soft,1,13,-17.433399,130.807999,646,,31,-17.4394,130.813995,646,
+YKKG,4101,98,hard,1,03,-17.432945,130.80658,646,,21,-17.4235,130.813004,646,

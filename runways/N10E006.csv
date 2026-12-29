@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DN53,8609,102,hard,1,05,10.5907,7.44011,,,23,10.6072,7.4573,,
+DNKA,9847,197,hard,1,05,10.6871,7.30968,2035,,23,10.7046,7.33061,2069,
+DNZA,5479,151,hard,0,05,11.1253,7.67991,2150,,23,11.1351,7.69152,2170,

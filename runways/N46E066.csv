@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+KZ-0008,8515,138,hard,0,04,47.7015,67.725601,1250,,22,47.716,67.7528,1230,
+UAKD,8518,138,hard,1,04,47.701808,67.724761,1250,,22,47.7163,67.751983,1230,

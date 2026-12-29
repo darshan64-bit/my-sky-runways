@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RP16,3653,60,hard,0,12,6.6565,121.974998,859,200,30,6.652,121.984001,1011,300
+RPMJ,4360,98,hard,0,09,6.05354,121.004997,,207,27,6.0538,121.016998,,145

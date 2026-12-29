@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CEL5,3351,75,hard,1,07,55.0322,-117.304001,,,25,55.032501,-117.288002,,
+CZHP,3941,75,hard,1,07,55.393501,-116.485001,1974,,25,55.3937,-116.466003,1972,

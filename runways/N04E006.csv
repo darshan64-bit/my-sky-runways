@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DN55,4283,70,hard,0,01,4.63638,7.94801,,,19,4.64797,7.95007,,
+DNIM,8893,148,hard,0,17,5.43906,7.2033,373,,35,5.41523,7.20874,373,
+DNPO,9869,197,hard,1,03,5.0035,6.94312,82,,21,5.02741,6.95593,87,

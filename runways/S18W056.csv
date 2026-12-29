@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-1526,3437,66,soft,0,11,-16.7341,-55.742599,501,,29,-16.7348,-55.7328,474,
+BR-3019,4380,66,soft,0,03,-17.720624,-54.4123,,,21,-17.70868,-54.410735,,
+SN8W,2959,59,,0,02,-17.567125,-54.975644,,,20,-17.559,-54.975283,,

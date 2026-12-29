@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DAUK,9821,148,hard,1,01,33.060001,6.08722,279,,19,33.0867,6.09194,259,
+DAUO,6578,98,hard,0,02,33.495499,6.77591,203,,20,33.512699,6.78256,200,
+DAUO,9862,148,hard,1,13,33.5275,6.76194,194,,31,33.509998,6.78667,200,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYSM,1796,100,soft,1,03,60.019626,-111.962696,671,,21,60.02328,-111.956076,667,
+CYSM,6000,100,hard,1,12,60.025933,-111.973828,666,,30,60.014734,-111.949699,671,

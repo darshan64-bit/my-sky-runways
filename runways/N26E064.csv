@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OP12,9119,99,hard,0,04,27.8368,65.150902,,,22,27.8564,65.168503,,
+OPPG,4973,75,hard,0,13,26.959101,64.126801,3260,,31,26.950001,64.138199,3289,

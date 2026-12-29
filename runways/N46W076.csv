@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CSD4,4003,75,hard,1,08,46.562267,-75.583377,815,200,26,46.567223,-75.569143,809,
+CYFJ,5590,100,hard,1,02,46.401901,-74.781799,814,,20,46.417,-74.777702,827,
+CYMW,4908,150,hard,1,03,46.266366,-75.993298,613,,21,46.279301,-75.987786,656,

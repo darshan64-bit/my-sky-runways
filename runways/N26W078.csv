@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MYAM,6095,100,hard,1,09,26.509889,-77.094439,6,,27,26.510367,-77.075797,5,
+MYAS,4516,100,hard,0,10,26.0056,-77.402298,,,28,26.0037,-77.388702,,
+MYAT,7020,150,hard,0,14,26.7519,-77.399101,8,,32,26.738701,-77.3834,8,
+MYAX,4429,70,hard,0,14,26.954,-77.549202,,,32,26.9466,-77.538399,,

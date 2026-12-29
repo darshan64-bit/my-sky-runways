@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SA05,3640,55,soft,0,18L,-32.655499,-62.701801,,,36R,-32.665501,-62.702,,
+SA05,5458,79,hard,0,18,-32.651699,-62.702,,59,36,-32.666698,-62.702301,,243
+SAOM,3952,98,hard,1,07,-32.6856,-62.163799,,,25,-32.681702,-62.151798,,

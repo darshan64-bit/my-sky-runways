@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NTAA,11239,148,hard,1,04,-17.562901,-149.619995,5,1120,22,-17.5446,-149.593994,5,390
+NTTM,3903,98,hard,1,12,-17.4862,-149.766006,8,80,30,-17.4937,-149.757996,4,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYYL,2399,80,soft,0,08,56.861,-101.082001,1170,,26,56.861301,-101.07,1162,
+CYYL,4986,150,hard,1,17,56.870602,-101.07,1154,,35,56.856899,-101.07,1161,

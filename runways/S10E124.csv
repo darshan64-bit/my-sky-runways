@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AXO,3017,98,hard,0,03,-8.24839,124.217003,37,,21,-8.24111,124.221001,54,
+WATM,4421,90,hard,0,03,-8.13763,124.594002,,,21,-8.12704,124.599998,,
+WPDL,5934,98,hard,1,08,-8.54841,125.516998,17,201,26,-8.5447,125.532997,25,

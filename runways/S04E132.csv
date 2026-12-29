@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WASF,3675,65,hard,0,10,-2.91962,132.261993,,,28,-2.92077,132.272003,,
+WASK,5289,98,hard,0,01,-3.65163,133.694,,,19,-3.63741,133.697006,,
+WASO,4205,98,hard,0,02,-2.53766,133.436996,,,20,-2.52682,133.440994,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CBX7,3948,100,hard,1,01,55.020802,-120.941002,3075,,19,55.029999,-120.931,3075,
+CYCQ,4540,100,hard,1,05,55.685299,-121.637001,2000,,23,55.689098,-121.615997,2000,
+CYDQ,4989,150,hard,1,07,55.7418,-120.195181,2146,,25,55.74274,-120.170972,2145,

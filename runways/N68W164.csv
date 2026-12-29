@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PADG,6259,100,hard,0,03,68.025597,-162.914001,967,,21,68.038597,-162.884003,969,
+PPIZ,4485,80,soft,1,06,69.730639,-163.021858,24,,24,69.735114,-162.988822,15,

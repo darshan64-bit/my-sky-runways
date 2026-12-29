@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LGMK,6243,98,hard,1,16,37.443298,25.3447,395,,34,37.427101,25.351801,389,
+LGSO,3529,98,hard,1,18,37.427898,24.9501,225,,36,37.418201,24.9498,236,
+LGSR,6954,98,hard,1,15,36.4081,25.4751,123,,33,36.390202,25.4834,53,

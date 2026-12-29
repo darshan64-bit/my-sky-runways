@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EPLY,8186,197,hard,1,10,52.00766,19.126261,390,,28,52.002327,19.161631,390,
+EPPL,2320,131,,0,12,52.563889,19.715556,,,30,52.560278,19.724167,,
+EPTO,3861,187,hard,0,10R,53.030499,18.5378,164,,28L,53.027802,18.5548,164,

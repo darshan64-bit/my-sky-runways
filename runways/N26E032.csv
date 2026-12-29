@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HE20,7854,148,hard,0,14,27.843201,33.5177,,,32,27.827101,33.533901,,2813
+HEGN,13140,197,hard,1,16R,27.193899,33.786499,,,34L,27.159,33.796902,,
+HEGN,13167,148,hard,1,16L,27.1961,33.795799,50,991,34R,27.1611,33.806099,35,
+HEGO,5283,98,hard,1,16,27.3738,33.665798,,,34,27.3599,33.670502,,

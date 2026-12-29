@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYNH,4963,100,hard,0,05,56.03332,-121.990146,,200,23,56.036958,-121.966703,,200
+CYXJ,6646,198,hard,1,03,56.231998,-120.75,2211,,21,56.244999,-120.726997,2279,191
+CYXJ,6723,150,hard,1,12,56.244999,-120.752998,2250,,30,56.231701,-120.730003,2244,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FMCV,4408,92,hard,0,10,-12.131,44.424198,20,,28,-12.132,44.436501,75,
+FMCZ,6100,92,hard,1,16,-12.8022,45.277901,10,250,34,-12.8167,45.286499,23,

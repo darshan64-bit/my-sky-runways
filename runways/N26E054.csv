@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OIBH,4493,100,hard,0,07,27.211,54.311901,,,25,27.214399,54.325199,,
+OIBL,8214,148,hard,0,08,26.530399,54.812401,57,,26,26.5341,54.8372,67,
+OIKQ,13846,148,hard,1,05,26.7423,55.8862,14,,23,26.767,55.918499,45,
+OISL,10320,148,hard,0,09,27.6745,54.367298,2641,,27,27.6749,54.3992,2623,

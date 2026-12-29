@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+URKG,10123,148,hard,1,01,44.568501,38.008301,90,,19,44.595501,38.0177,132,
+URKK,7184,160,hard,1,05L,45.029099,39.141399,107,,23R,45.0411,39.163502,111,
+URKK,9816,145,hard,1,05R,45.026001,39.173401,111,,23L,45.0424,39.203602,118,

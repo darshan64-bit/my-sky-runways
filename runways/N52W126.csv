@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CAJ4,3959,75,hard,0,13,52.457001,-125.307999,3615,,31,52.448002,-125.297997,3635,
+CYPU,6084,250,hard,0,05,52.1096,-124.156998,2985,,23,52.1161,-124.132004,2985,

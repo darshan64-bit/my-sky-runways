@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZSSH,9181,148,hard,1,04,33.782108,119.117538,34,,22,33.802601,119.135185,34,
+ZSYA,10500,148,hard,1,17,32.580959,119.714912,16,,35,32.552856,119.722672,16,

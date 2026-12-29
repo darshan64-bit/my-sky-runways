@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EPKE,3901,164,,0,15,54.051667,21.422222,,,33,54.042222,21.430833,,
+EPRD,1455,98,,0,01,54.131653,21.598301,,,19,54.135639,21.598873,,
+UMKK,10962,148,hard,1,06,54.88546,20.574795,42,,24,54.897793,20.622412,31,

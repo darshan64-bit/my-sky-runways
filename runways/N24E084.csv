@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VE54,3004,100,hard,0,09,24.019199,84.090599,,,27,24.0194,84.099602,,
+VEGY,7478,148,hard,1,10,24.746799,84.940201,355,,28,24.741899,84.962097,378,245
+VEPT,6413,148,hard,1,07,25.5881,85.078903,169,920,25,25.594601,85.097,169,440

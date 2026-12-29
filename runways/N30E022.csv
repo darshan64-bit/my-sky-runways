@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HLTQ,9837,150,hard,0,09,31.854601,23.8904,480,,27,31.855301,23.9221,490,
+HLTQ,9839,150,hard,0,15,31.8736,23.903601,520,,33,31.850401,23.919901,480,
+HLTQ,9909,150,hard,0,02,31.8493,23.893801,,,20,31.874901,23.904699,,

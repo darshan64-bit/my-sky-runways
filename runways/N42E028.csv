@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LB36,1393,75,hard,0,12,43.4767,28.100599,,,30,43.4744,28.104799,,
+LBWB,8097,197,hard,0,16,43.434101,28.175699,,,34,43.413399,28.186899,,
+LRTZ,1367,66,,0,16,43.987751,28.608498,,,34,43.984104,28.609751,,

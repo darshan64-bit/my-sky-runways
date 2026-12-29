@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBGD,7231,,,0,08,-22.541239,117.258878,,,26,-22.539386,117.28022,,
+YPBO,6999,148,hard,1,06,-23.175437,117.737461,1374,,24,-23.167361,117.756379,1405,

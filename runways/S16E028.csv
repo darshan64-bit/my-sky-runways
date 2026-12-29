@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FLLC,6658,83,hard,0,08,-15.4166,28.321699,,2133,26,-15.411,28.339701,,
+FLLS,12944,150,hard,1,10,-15.3292,28.434299,3781,,28,-15.3324,28.4709,3749,
+FLLS,2698,100,soft,0,15,-15.3234,28.459499,3782,,33,-15.3291,28.464399,3782,

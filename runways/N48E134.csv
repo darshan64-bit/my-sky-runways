@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UHHH,11479,148,hard,1,05L,48.516399,135.169998,225,,23R,48.5397,135.201996,223,
+UHHH,13018,197,hard,1,05R,48.514702,135.173004,228,,23L,48.541302,135.209,235,

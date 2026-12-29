@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YAPH,4779,,,0,18,-23.646552,146.583619,,,36,-23.659559,146.581638,,
+YCMT,3554,98,soft,0,01,-22.7747,147.621002,890,,19,-22.7661,147.626007,855,
+YCMT,4294,98,hard,1,15,-22.766855,147.616515,905,,33,-22.777901,147.621002,895,

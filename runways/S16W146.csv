@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NTGT,2877,65,hard,0,07,-14.7103,-145.25,12,,25,-14.7088,-145.242004,9,
+NTKK,4257,75,hard,0,08,-15.4853,-145.470001,7,,26,-15.4839,-145.457993,10,
+NTKR,3191,66,hard,0,07,-14.4561,-145.029007,11,,25,-14.4555,-145.020004,13,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+KP-0059,3338,150,soft,0,09,38.129261,125.843117,,,27,38.131039,125.854515,,
+ZKPY,11501,230,hard,1,17,39.220402,125.664001,96,,35,39.190201,125.676003,86,

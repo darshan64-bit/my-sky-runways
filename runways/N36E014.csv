@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LICC,7987,148,hard,1,08,37.465599,15.0527,37,312,26,37.467899,15.0801,17,279
+LICZ,8006,98,hard,1,10L,37.405102,14.909,81,146,28R,37.401901,14.9363,81,139
+LICZ,8092,148,hard,1,10R,37.403198,14.9085,80,343,28L,37.400002,14.9361,64,349

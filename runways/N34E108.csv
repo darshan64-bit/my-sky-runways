@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZLXY,12458,197,hard,1,06L,34.420982,108.751053,1557,,24R,34.443531,108.782173,1578,
+ZLXY,12459,148,hard,1,05L,34.442154,108.735619,1574,,23R,34.464703,108.766754,1578,
+ZLXY,9835,148,hard,1,06R,34.423126,108.76033,1556,,24L,34.440865,108.784966,1541,

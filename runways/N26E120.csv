@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RCMT,3759,98,hard,1,03,26.2195,120,38,,21,26.2288,120.004997,41,
+ZSWZ,10505,148,hard,1,03,27.895767,120.844498,,,21,27.921217,120.859871,,

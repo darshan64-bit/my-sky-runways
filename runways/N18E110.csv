@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZJHK,11673,148,hard,1,09,19.934799,110.442001,75,,27,19.9349,110.475998,66,
+ZJHK,11807,197,hard,1,10,19.953711,110.448341,49,,28,19.953814,110.482735,49,
+ZJQH,10511,148,hard,1,15,19.153999,110.445221,46,,33,19.128916,110.460335,46,

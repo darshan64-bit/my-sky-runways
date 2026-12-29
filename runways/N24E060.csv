@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OIZC,12501,150,hard,1,09L,25.4457,60.3652,22,,27R,25.445101,60.403099,24,
+OIZC,9829,150,hard,0,09R,25.4415,60.3652,24,,27L,25.441099,60.395,24,

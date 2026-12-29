@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCRG,5538,75,hard,0,03,-34.179901,-70.781097,,295,21,-34.167599,-70.770302,,
+SCTL,3647,80,hard,0,03,-35.381699,-71.605499,,,21,-35.373901,-71.597801,,

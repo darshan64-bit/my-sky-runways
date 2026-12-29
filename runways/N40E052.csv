@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UT1F,6596,120,hard,0,06,40.044998,53.320999,,,24,40.0312,53.3363,,
+UTAK,11431,148,hard,1,16R,40.081506,52.999339,265,,34L,40.050962,53.00891,265,
+UTAK,8092,148,hard,1,16L,40.07429,53.0039,230,,34R,40.052666,53.010671,279,

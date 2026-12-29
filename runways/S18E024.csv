@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FBKE,6551,98,hard,0,08,-17.8358,25.1535,3298,,26,-17.829901,25.171301,3263,
+FLLI,4521,98,soft,0,15,-17.812099,25.8139,3249,,33,-17.821501,25.822399,3246,
+FYKM,7463,128,hard,0,09,-17.635944,24.166056,3144,,27,-17.6325,24.187194,3126,

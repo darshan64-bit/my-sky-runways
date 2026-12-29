@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DN51,4989,148,hard,0,06,7.45349,6.45536,,,24,7.46098,6.4669,,
+DNEN,7879,148,hard,1,08,6.47219,7.55091,466,,26,6.47591,7.5723,415,

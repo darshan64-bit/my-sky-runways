@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+TT-TT01,2658,40,hard,0,10,10.426201,-61.445498,60,140,28,10.426222,-61.438098,60,
+TTCP,8983,159,hard,1,11,11.1506,-60.8447,29,1003,29,11.1488,-60.819698,20,
+TTPP,10518,150,hard,1,10,10.5953,-61.351898,30,,28,10.5954,-61.322601,58,

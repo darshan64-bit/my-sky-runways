@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VYAS,10033,205,hard,0,03,21.9429,96.399803,,,21,21.967899,96.4123,,
+VYCZ,6504,100,hard,1,01,21.9317,96.088203,243,,19,21.9494,96.090897,243,
+VYNS,12009,200,hard,1,03,20.875799,97.727898,,,21,20.905199,97.743896,,

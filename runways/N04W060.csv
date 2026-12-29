@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SDKA,1418,39,soft,0,13,4.165817,-59.836769,,,31,4.164184,-59.833233,,
+SJKX,1758,40,soft,0,11,4.1671,-59.75,,,29,4.1666,-59.7452,,
+SYLD,4978,98,hard,0,11,5.96604,-58.277302,,,29,5.9658,-58.263599,,
