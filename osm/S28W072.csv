@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCHA,5457,92,hard,0,1,09,-27.296012,-70.422127,,,27,-27.297595,-70.405408,,
+SCPS,5140,59,hard,0,1,07,-27.351979,-70.596583,,,25,-27.347121,-70.581705,,

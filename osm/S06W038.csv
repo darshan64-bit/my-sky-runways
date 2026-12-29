@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBMS,6881,98,hard,0,1,05,-5.210082,-37.367922,,,23,-5.19292,-37.359977,,
+SJ2C,2107,59,soft,0,1,10,-4.863912,-37.253957,,,28,-4.862544,-37.24833,,
+SNUC,4917,52,hard,0,1,11,-5.594973,-36.967658,,,29,-5.595185,-36.954133,,

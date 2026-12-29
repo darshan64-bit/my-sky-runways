@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BIFZ,2500,115,soft,0,1,04,63.844864,-20.719531,,,22,63.851135,-20.71318,,
+BISF,3445,98,soft,0,1,15,63.933301,-21.049011,45,,33,63.927217,-21.032568,45,
+BISF,3517,98,soft,0,1,05,63.924417,-21.045139,45,,23,63.932425,-21.032871,45,

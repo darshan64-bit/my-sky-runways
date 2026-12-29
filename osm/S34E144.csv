@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YGGI,3567,,soft,0,1,02,-34.000358,145.713381,,,20,-33.991907,145.719352,,
+YHLS,2564,98,soft,0,1,14,-33.494611,145.52422,,,32,-33.500773,145.528307,,
+YIVO,3259,100,soft,0,1,09,-32.881825,144.306471,,,27,-32.883104,144.316987,,

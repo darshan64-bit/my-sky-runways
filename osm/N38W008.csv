@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LPCB,4769,98,hard,0,1,16,39.850871,-7.443214,,,34,39.838725,-7.436824,,
+PT-0031,1645,39,,0,1,16,38.062459,-7.878642,,,34,38.058297,-7.876407,,

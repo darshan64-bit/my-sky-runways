@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SJH4,3329,59,soft,0,1,05,1.754045,-61.167275,,,23,1.761542,-61.162049,,
+SWQI,8614,262,soft,0,1,04,1.833458,-61.127261,,,22,1.854468,-61.116383,,

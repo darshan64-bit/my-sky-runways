@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CED8,1827,50,soft,0,1,04,48.569185,-88.818541,,,22,48.573255,-88.814114,,
+CKG8,2148,130,soft,0,1,09,48.41856,-89.603365,,,27,48.418585,-89.594505,,

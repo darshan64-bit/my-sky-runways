@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZGMX,8066,,hard,1,1,04,24.255265,116.089991,,,22,24.271931,116.105964,,
+ZSLO,7724,,soft,1,1,03,25.666434,116.74181,,,21,25.686054,116.750773,,

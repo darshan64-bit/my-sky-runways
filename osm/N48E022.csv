@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SK-0051,1377,39,hard,0,1,01,48.790069,22.179403,,,19,48.793824,22.180122,,
+UKLL,10825,148,hard,1,1,13,49.820383,23.942326,1071,,31,49.799098,23.974418,1055,

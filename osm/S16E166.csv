@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NVSQ,2727,59,soft,0,1,13,-14.21645,167.585757,,,31,-14.222409,167.590428,,
+NVSR,2324,75,soft,0,1,11,-15.46965,167.831855,,,29,-15.472933,167.83752,,
+NVSW,2251,115,soft,0,1,16,-15.408861,167.691134,,,34,-15.415044,167.691287,,

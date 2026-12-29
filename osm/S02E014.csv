@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FCOD,10790,150,hard,0,1,04,-1.238759,15.901497,,,22,-1.214547,15.91856,,
+FCOE,6886,95,hard,0,1,14,-0.851259,14.797815,,,32,-0.864819,14.810968,,
+FCOM,5844,,,0,1,07,-0.024691,15.568071,1289,,25,-0.018722,15.582926,1257,

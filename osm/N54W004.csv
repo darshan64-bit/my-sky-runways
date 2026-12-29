@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GB-0287,1959,39,hard,0,1,07,55.704904,-2.386353,,,25,55.707175,-2.37772,,
+GB-1278,1711,50,,0,1,06,54.162976,-2.964551,,,24,54.16563,-2.957946,,

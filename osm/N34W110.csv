@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+61AZ,1547,40,soft,0,1,07U,34.367561,-109.699581,,,25U,34.370455,-109.69582,,
+NM41,3689,100,soft,0,1,09,34.06159,-108.102824,,,27,34.060876,-108.090663,,
+NM80,5271,40,soft,0,1,06,34.334284,-108.527443,,,24,34.339697,-108.51123,,

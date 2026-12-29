@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CN-0154,11176,164,,1,1,12,30.703345,120.646416,,,30,30.692663,120.679782,,
+ZSSS,10771,197,hard,1,1,18R,31.212963,121.331626,10,,36L,31.183393,121.333245,10,

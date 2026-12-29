@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBAL,4729,,soft,0,1,13,-32.343268,123.61087,,,31,-32.352454,123.621712,,
+YORL,5396,,soft,0,1,15,-33.788065,122.941219,,,33,-33.79855,122.953794,,
+YWOX,3398,,soft,0,1,01,-32.400198,123.989172,,,19,-32.390873,123.988535,,

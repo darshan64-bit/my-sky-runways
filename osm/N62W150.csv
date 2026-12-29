@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+3AK9,1617,100,hard,0,1,18,62.008548,-149.969481,,,36,62.004105,-149.96942,,
+PAIN,3026,68,soft,0,1,16,63.736592,-148.910338,,,34,63.728323,-148.91233,,
+PATW,2078,30,soft,0,1,04,63.389902,-148.961693,,,22,63.392324,-148.950192,,

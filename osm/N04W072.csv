@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SKGA,4354,,soft,0,1,06,4.546927,-70.930389,,,24,4.553986,-70.920733,,
+SKTD,3873,,,0,1,05,5.426717,-71.662056,650,,23,5.434246,-71.654524,650,

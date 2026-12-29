@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+49CN,3691,40,hard,0,1,09,40.016236,-122.397401,,,27,40.014017,-122.384524,,604
+CA09,1575,50,soft,0,1,03,41.883311,-122.845722,,,21,41.886516,-122.841831,,

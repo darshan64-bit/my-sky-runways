@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YIMB,5132,,hard,0,1,03,-33.098508,136.460877,760,,21,-33.087753,136.471731,760,
+YKDI,3924,,soft,0,1,05,-33.972223,137.654098,,,23,-33.96713,137.665516,,

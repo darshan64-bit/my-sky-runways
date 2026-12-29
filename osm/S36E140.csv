@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YLOX,3876,,soft,0,1,08,-34.47623,140.664434,,,26,-34.476319,140.677308,,
+YPNN,4461,,soft,0,1,18,-35.251888,140.944743,,,36,-35.264149,140.944798,,

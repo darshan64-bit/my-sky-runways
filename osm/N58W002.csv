@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EGPB,4907,144,hard,1,1,09,59.880717,-1.307132,20,23,27,59.882224,-1.280525,15,105

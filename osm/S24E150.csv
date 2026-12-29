@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YEMP,2341,,soft,0,1,16,-23.251806,150.81382,,,34,-23.258165,150.814877,,
+YGKL,2845,,soft,0,1,12,-23.181971,150.93795,,,30,-23.186726,150.944676,,

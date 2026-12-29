@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YAML,3783,,soft,0,1,09,-17.955969,139.756226,,,27,-17.952674,139.766552,,
+YHEG,4701,,soft,0,1,09,-17.455321,138.342669,,,27,-17.455679,138.356158,,
+YSWE,3814,,soft,0,1,12,-17.120559,139.599478,,,30,-17.127672,139.607506,,

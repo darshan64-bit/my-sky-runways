@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EC-0047,2002,59,hard,0,1,16,-2.717435,-80.250063,,,34,-2.722689,-80.248436,,
+SEAQ,2746,82,soft,0,1,06,-2.498415,-80.555517,,,24,-2.495103,-80.548755,,
+SERL,3402,59,soft,0,1,12,-3.003137,-80.233068,,,30,-3.007572,-80.224856,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBPV,8056,148,hard,1,1,01,-8.720095,-63.901651,,,19,-8.697994,-63.902981,,
+SJOG,4300,59,hard,0,1,03,-9.886104,-63.048969,,,21,-9.874838,-63.045361,,
+SWRO,4231,98,soft,0,1,01,-8.800039,-63.857465,,,19,-8.788411,-63.857321,,

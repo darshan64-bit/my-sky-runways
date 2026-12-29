@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZGLG,8530,157,,1,1,18,26.35056,111.608653,,,36,26.327243,111.611368,,
+ZGSY,8519,148,,0,1,03,26.795843,110.635075,,,21,26.816523,110.647328,,

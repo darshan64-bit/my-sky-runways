@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CRT2,2115,80,soft,0,1,10,51.008659,-72.987504,,500,28,51.009655,-72.978437,,700

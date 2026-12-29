@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCCT,2424,,soft,0,1,09,-10.049467,143.067777,,,27,-10.050717,143.074397,,
+YWBS,2298,,soft,0,1,12,-10.205743,142.820951,,,30,-10.209163,142.826324,,

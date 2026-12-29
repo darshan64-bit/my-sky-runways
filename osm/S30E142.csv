@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YNOO,1615,,soft,0,1,09,-28.042539,143.558184,,,27,-28.041641,143.563092,,
+YNOO,2624,,soft,0,1,18,-28.042421,143.558898,,,36,-28.049586,143.557962,,

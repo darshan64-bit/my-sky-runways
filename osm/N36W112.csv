@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+04UT,3596,50,soft,0,1,04,37.003291,-110.799364,,,22,37.00988,-110.790173,,
+50AZ,2696,45,soft,0,1,03,36.059146,-110.588568,,,21,36.064458,-110.582199,,
+AZ03,3777,40,soft,0,1,04,36.731216,-111.757818,4210,,22,36.73746,-111.747509,,

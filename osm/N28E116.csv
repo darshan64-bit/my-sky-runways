@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZSJD,7875,,hard,1,1,04,29.330709,117.167844,,,22,29.347251,117.183794,,
+ZSSR,7819,148,hard,1,1,06,28.374263,117.95379,,,24,28.385126,117.974783,,

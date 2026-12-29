@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-2236,3012,197,soft,0,1,11,-33.50036,-53.349694,,,29,-33.503518,-53.340553,,
+SUVE,2049,79,soft,0,1,03,-32.963061,-53.93258,,,21,-32.95802,-53.9296,,

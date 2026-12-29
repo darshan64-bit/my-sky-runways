@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YECL,4142,,soft,0,1,08,-31.707738,128.8663,,,26,-31.706915,128.879598,,
+YHGS,3912,,soft,0,1,09,-30.715897,129.501808,,,27,-30.717227,129.514171,,

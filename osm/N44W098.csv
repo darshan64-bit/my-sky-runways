@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SD03,1019,100,soft,0,1,18,44.05131,-97.335607,,,36,44.048511,-97.335712,,
+SD94,2572,50,soft,0,1,09,44.993058,-96.486266,,,27,44.993005,-96.476309,,
+US-0587,1983,100,soft,0,1,09,45.022292,-97.848584,,,27,45.022292,-97.840902,,

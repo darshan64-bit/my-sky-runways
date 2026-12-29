@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BY-9934,8180,138,hard,1,1,11,52.279671,26.757602,,,29,52.271688,26.791821,,
+UMLI,9803,164,hard,1,1,15,53.78618,27.570025,,,33,53.760702,27.584792,,
+UMMA,9745,164,hard,1,1,04,53.085129,26.030914,,,22,53.104323,26.061901,,

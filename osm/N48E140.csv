@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UHKG,11044,256,hard,1,1,12,49.24115,140.172628,,,30,49.229827,140.215596,,
+UHKM,9805,151,hard,1,1,09,48.921456,140.016471,,,27,48.928919,140.055732,,
+UHKP,8005,138,hard,1,1,13,49.035691,140.213203,,,31,49.025965,140.24319,,

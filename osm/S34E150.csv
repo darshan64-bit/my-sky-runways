@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YEES,2224,,soft,0,1,10,-32.59926,151.336352,,,28,-32.600437,151.343446,,
+YKAT,3098,,soft,0,1,06,-33.668805,150.317256,,,24,-33.666908,150.327191,,

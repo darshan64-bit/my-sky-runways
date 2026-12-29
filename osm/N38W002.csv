@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ES-0052,3692,98,hard,0,1,16,39.9587,-0.624437,2440,,34,39.949039,-0.620407,2440,
+ES-0158,1885,49,soft,0,1,15,39.677731,-0.550561,670,,33,39.673181,-0.547353,670,
+LEMU,3233,75,hard,0,1,12,38.44241,-0.47973,475,,30,38.438386,-0.469655,420,

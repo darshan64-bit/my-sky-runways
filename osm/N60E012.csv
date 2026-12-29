@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENTS,2418,98,soft,0,1,15,61.232902,12.263817,,,33,61.226861,12.269557,,
+ESUE,5089,98,hard,1,1,15,61.875881,12.68084,,1937,33,61.86416,12.696962,,

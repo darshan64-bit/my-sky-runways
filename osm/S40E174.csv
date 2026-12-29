@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NZHA,3102,,,0,1,14,-39.550105,174.266187,370,,32,-39.558129,174.269906,363,
+NZTO,2781,,,0,1,13,-38.235517,175.891757,1200,,31,-38.241778,175.897314,1221,

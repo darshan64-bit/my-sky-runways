@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YEH,11149,,,0,1,01,38.463255,106.005013,,,19,38.493407,106.011962,,
+ZBUH,8454,148,hard,1,1,01,39.782028,106.797183,3584,196,19,39.805017,106.801559,3646,196

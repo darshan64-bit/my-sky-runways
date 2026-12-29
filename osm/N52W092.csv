@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CA-0407,5322,70,soft,0,1,10,52.217688,-90.475452,,,28,52.216386,-90.451762,,
+CNE3,3601,100,soft,0,1,07,53.963515,-91.035107,800,,25,53.967624,-91.019862,794,
+CZMD,3611,100,soft,0,1,05,53.438049,-91.769228,896,,23,53.444622,-91.756793,911,

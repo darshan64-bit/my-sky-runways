@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CCD4,2683,75,soft,0,1,06,54.907132,-59.788386,,,24,54.913399,-59.781648,,
+CCZ2,2663,75,soft,0,1,11,54.179368,-58.463163,,,29,54.179657,-58.450713,,

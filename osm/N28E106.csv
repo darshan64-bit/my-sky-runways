@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YGA,3283,98,hard,0,1,03,29.352587,106.008419,,,21,29.360916,106.012383,,
+ZUWL,8906,,hard,1,1,01,29.452874,107.691314,,,19,29.477105,107.695284,,

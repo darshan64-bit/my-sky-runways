@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZHEC,11806,148,hard,0,1,01R,30.322112,115.045463,,,19L,30.354066,115.051971,,
+ZHEC,11811,148,hard,0,1,01L,30.32686,115.026377,,,19R,30.358831,115.032868,,

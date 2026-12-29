@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MYEB,2607,80,,0,1,12,24.090258,-76.401741,,,30,24.088219,-76.394245,,
+MYEN,4693,80,hard,0,1,03,24.590474,-76.821919,,205,21,24.602176,-76.815975,,205
+MYXD,1219,,soft,0,1,09,24.149425,-76.474664,,,27,24.149459,-76.471005,,

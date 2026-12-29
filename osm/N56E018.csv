@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ESVB,2207,90,hard,0,1,16,57.853148,19.032659,,,34,57.847361,19.036057,,
+ESVB,2215,90,hard,0,1,09,57.849415,19.029715,,,27,57.848636,19.041015,,

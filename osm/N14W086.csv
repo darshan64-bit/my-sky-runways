@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MHGE,5066,85,hard,0,1,07,14.873675,-85.779475,,,25,14.878913,-85.766176,,
+MNBZ,4673,,soft,0,1,18,14.039411,-84.624905,,,36,14.026598,-84.623998,,

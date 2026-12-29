@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YATL,3267,,soft,0,1,14,-23.252899,136.384767,,,32,-23.25765,136.393028,,
+YJVS,3413,,soft,0,1,14,-22.910373,136.117987,,,32,-22.918381,136.12327,,
+YMCR,4217,,soft,0,1,18,-22.09315,137.982476,,,36,-22.103589,137.987892,,

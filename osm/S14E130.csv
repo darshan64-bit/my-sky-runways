@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBCR,5144,,soft,0,1,14,-13.051464,131.024212,,,32,-13.062105,131.03373,,
+YMDY,3933,59,hard,0,1,12,-12.887053,131.902429,,,30,-12.893046,131.911624,,
+YMKT,3324,,soft,0,1,07,-12.60751,131.049038,,,25,-12.607458,131.058365,,

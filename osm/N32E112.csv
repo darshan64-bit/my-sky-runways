@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZHNY,9071,,,0,1,05,32.973441,112.607533,,,23,32.99195,112.627367,,
+ZHXF,8535,148,hard,1,1,01,32.139841,112.28863,230,,19,32.162948,112.293386,234,

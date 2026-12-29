@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AR-0009,3681,98,soft,0,1,01,-27.221406,-61.210336,,,19,-27.211299,-61.209834,,
+AR-0014,3619,66,soft,0,1,01,-27.499726,-61.658768,,,19,-27.489779,-61.65874,,
+SARS,5897,108,hard,1,1,03,-26.763169,-60.496552,308,,21,-26.748084,-60.489937,308,

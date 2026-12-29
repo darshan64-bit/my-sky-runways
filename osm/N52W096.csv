@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYHP,3504,100,soft,0,1,13,52.116649,-94.261354,1095,,31,52.110132,-94.249853,1081,
+CYIV,4052,100,soft,0,1,12,53.859861,-94.661161,770,,30,53.853957,-94.645212,770,
+CYST,3533,75,soft,0,1,04,53.841867,-94.857761,773,,22,53.849134,-94.846882,773,

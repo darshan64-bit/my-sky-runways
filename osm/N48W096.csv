@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+58MN,2549,105,soft,0,1,08,49.350001,-95.081587,,,26,49.350127,-95.070875,,
+CA-0238,2859,50,hard,0,1,15,49.975023,-94.703534,,,33,49.96789,-94.698426,,

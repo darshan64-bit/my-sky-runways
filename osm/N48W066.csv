@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CTG3,5120,100,hard,1,1,08,48.380846,-64.571789,63,,26,48.387051,-64.552844,82,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EPKA,2958,656,soft,0,1,11L,50.899642,20.726385,1010,,29R,50.896898,20.738472,1010,
+EPKA,3785,98,hard,1,1,11R,50.898645,20.723672,1010,,29L,50.895059,20.739098,1010,
+EPML,1996,197,soft,0,1,08L,50.323996,21.458145,548,,26R,50.323973,21.466704,548,

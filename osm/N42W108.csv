@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HAD,3885,30,soft,0,1,07,42.923105,-106.317248,,,25,42.924118,-106.302786,,
+WY34,3102,60,soft,0,1,14,43.344192,-107.689248,,,32,43.33669,-107.683703,,
+WY38,3079,50,soft,0,1,04,43.621242,-107.41016,5277,,22,43.627265,-107.401979,,

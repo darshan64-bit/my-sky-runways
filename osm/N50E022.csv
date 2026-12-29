@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EPCD,2616,164,soft,0,1,18R,51.086618,23.438959,,,36L,51.079547,23.436882,,
+EPCD,3341,98,hard,0,1,18L,51.086772,23.439677,,,36R,51.077746,23.437,,
+EPRZ,2945,99,hard,0,1,08R,50.104144,22.040768,,,26L,50.1042,22.053339,,
+EPSW,8417,148,hard,1,1,07,51.237581,22.695601,632,,25,51.242745,22.731484,629,

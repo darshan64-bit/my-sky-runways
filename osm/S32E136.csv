@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YAMK,1955,,soft,0,1,17,-30.433469,137.136894,,,35,-30.438509,137.13905,,
+YPKI,1839,,soft,0,1,14,-30.397869,136.392058,,,32,-30.401975,136.395462,,
+YRXB,2177,,soft,0,1,01,-30.710805,136.709801,,,19,-30.705132,136.712,,
+YRXB,2814,,soft,0,1,09,-30.708093,136.707923,,,27,-30.709108,136.716806,,

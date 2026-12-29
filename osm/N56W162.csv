@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAAL,3531,100,soft,0,1,01,56.001499,-160.565188,,,19,56.009866,-160.55643,,
+Z52,1330,30,soft,0,1,09,56.037382,-160.269145,,,27,56.036171,-160.262992,,

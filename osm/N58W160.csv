@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+4AK7,1383,25,soft,0,1,03,59.279417,-158.598104,,,21,59.282144,-158.592937,,
+4AK7,1620,35,soft,0,1,09,59.281353,-158.602234,,,27,59.279306,-158.594521,,
+Z25,807,40,soft,0,1,18,59.263703,-158.56853,,,36,59.261557,-158.569627,,

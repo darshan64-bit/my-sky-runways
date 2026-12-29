@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CJR5,2673,95,hard,0,1,18,50.168745,-98.944127,,,36,50.161498,-98.946002,,
+CJU3,2315,60,soft,0,1,16,50.100257,-98.502077,,,34,50.09406,-98.499823,,

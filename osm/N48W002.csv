@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LFAJ,3257,,,0,1,04,48.706131,-0.001759,568,,22,48.712826,0.007209,581,
+LFAS,2758,,,0,1,06,48.925233,-0.149746,505,,24,48.928857,-0.13965,476,
+LFOM,4075,262,soft,0,1,06,49.201144,-1.511624,89,,24,49.206106,-1.496314,88,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HTTB,5047,,soft,0,1,08,-5.076945,32.826683,,,26,-5.073353,32.840084,,
+HTTB,6516,,hard,0,1,13,-5.073349,32.826585,,,31,-5.08362,32.841256,,

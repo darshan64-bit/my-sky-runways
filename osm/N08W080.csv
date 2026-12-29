@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PA-MRF,2469,,hard,0,1,15,8.341516,-78.133393,,,33,8.335643,-78.129973,,
+PA-OTD,2295,49,hard,0,1,18,8.631534,-79.035119,37,,36,8.625298,-79.034167,36,
+SIC,4282,,hard,0,1,13,8.265537,-79.082164,,,31,8.258257,-79.072854,,

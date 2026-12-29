@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PH-0005,2339,98,soft,0,1,06,14.013414,120.732652,,,24,14.016519,120.738432,,
+PH-0107,1950,98,soft,0,1,08,15.253623,120.674895,100,100,26,15.254937,120.68026,100,100
+RPUX,2908,30,hard,0,1,17,14.894975,120.852281,,,35,14.887029,120.853165,,

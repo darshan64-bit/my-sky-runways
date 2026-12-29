@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBRU,3221,,soft,0,1,14,-18.630282,135.938604,,,32,-18.637621,135.943811,,
+YBRU,4626,,soft,0,1,09,-18.637177,135.930642,,,27,-18.637627,135.944,,

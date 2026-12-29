@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+IN-0013,2983,75,hard,0,1,10,17.306499,78.556826,,,28,17.305817,78.565352,1811,
+VOHS,12153,148,hard,1,1,09L,17.230644,78.41522,1972,1026,27R,17.231122,78.450057,2028,1120
+VOWA,6107,,,0,1,09,17.918164,79.598655,,,27,17.9167,79.616162,,

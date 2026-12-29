@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NZDV,4012,98,soft,0,1,02,-40.235865,176.074856,601,,20,-40.227418,176.084105,624,361

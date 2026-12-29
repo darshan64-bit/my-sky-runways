@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYZM,3616,,soft,0,1,08,-6.049011,149.331713,,,26,-6.049553,149.341653,,
+PG-0019,1461,98,soft,0,1,16,-6.021517,149.786153,,,34,-6.025529,149.786298,,

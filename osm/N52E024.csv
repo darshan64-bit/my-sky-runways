@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BY-0009,8168,131,hard,1,1,15,53.887337,25.371464,,,33,53.866248,25.384472,,
+UMBK,1605,66,soft,0,1,10,52.164779,24.396168,,,28,52.163433,24.402991,,

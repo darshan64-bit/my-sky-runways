@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+69MT,2833,60,soft,0,1,01,47.775639,-104.529294,,,19,47.783114,-104.526066,,
+US-1094,2654,110,soft,0,1,14,47.98352,-104.710582,,,32,47.976697,-104.706746,,

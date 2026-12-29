@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RK51,1542,65,hard,0,1,10,36.541718,127.28323,,,28,36.541509,127.28848,,
+RKRS,3684,64,hard,0,1,14,37.604236,126.865129,,,32,37.59681,126.873783,,

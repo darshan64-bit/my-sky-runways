@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EERU,1962,65,soft,0,1,13,57.78779,23.259136,10,,31,57.78357,23.265408,10,
+EVTA,8183,131,hard,0,1,13,56.950955,23.210249,,,31,56.934034,23.237307,,
+EVTE,1302,60,hard,0,1,03,57.252955,22.563954,,,21,57.256042,22.567292,,

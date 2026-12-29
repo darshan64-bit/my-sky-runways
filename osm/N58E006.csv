@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENVE,2598,66,hard,0,1,01,59.028137,7.553184,,,19,59.035085,7.556372,,
+NO-0026,1638,33,soft,0,1,11,58.606422,7.805296,,,29,58.604468,7.813051,,

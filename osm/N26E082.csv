@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+IN-0025,7229,148,hard,1,1,11,26.752363,82.152665,329,,29,26.744185,82.172866,328,
+VISV,4912,,hard,1,1,12,27.503869,82.026216,,,30,27.49624,82.038726,,

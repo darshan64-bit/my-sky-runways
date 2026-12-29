@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZMAH,7303,,,0,1,14,46.258688,102.791455,5932,,32,46.243647,102.8106,5771,
+ZMHH,6170,,soft,0,1,01,47.238302,102.824111,,,19,47.25502,102.828286,,

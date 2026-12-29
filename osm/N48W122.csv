@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYHE,3958,250,soft,0,1,07,49.36866,-121.504616,,,25,49.368681,-121.487976,,
+W12,3037,85,soft,0,1,11,48.652439,-120.506523,,,29,48.646797,-120.497245,,

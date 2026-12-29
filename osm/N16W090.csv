@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BZ-PND,2363,98,hard,0,1,07,16.100851,-88.811135,,,25,16.10366,-88.805064,,
+BZ-SVK,2895,,soft,0,1,10,16.728779,-88.373407,,,28,16.728019,-88.365167,,
+MZE,3830,,soft,0,1,09,17.278528,-89.029596,,,27,17.278434,-89.018612,,

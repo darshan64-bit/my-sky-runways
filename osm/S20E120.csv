@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YAPA,5976,,soft,0,1,10,-19.266747,121.503001,,,28,-19.269649,121.520062,,
+YWAL,3077,,soft,0,1,08,-19.774084,120.644793,,,26,-19.77309,120.653685,,
+YWAL,4341,,soft,0,1,14,-19.770665,120.646235,,,32,-19.779743,120.65443,,

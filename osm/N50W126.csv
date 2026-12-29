@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CA-0784,2968,90,soft,0,1,15,51.960069,-124.890453,,,33,51.954404,-124.880966,,
+CAG3,3046,50,soft,0,1,18,51.629897,-124.142003,,,36,51.622065,-124.146748,,

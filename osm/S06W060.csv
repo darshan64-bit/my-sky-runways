@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SJ2G,2427,59,soft,0,1,18,-5.696237,-58.029281,,,36,-5.702626,-58.027361,,
+SS4P,3414,59,soft,0,1,04,-5.916622,-59.95497,,,22,-5.907928,-59.951437,,
+SWBR,3877,75,hard,0,1,12,-4.405912,-59.607926,,,30,-4.406551,-59.597299,,

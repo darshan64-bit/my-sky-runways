@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AGGE,5350,,,0,1,05,-6.995294,155.880126,3,,23,-6.986167,155.891697,6,
+AGGO,3446,,,0,1,04,-7.418811,155.563369,35,,22,-7.411806,155.569775,35,
+AYVO,2016,98,soft,0,1,04,-6.657149,155.430043,,,22,-6.6539,155.434543,,

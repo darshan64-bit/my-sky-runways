@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VNJL,2198,82,hard,0,1,09,29.274353,82.189934,,,27,29.274514,82.196831,,
+VNJS,2501,,hard,0,1,06,28.778367,83.719676,,,24,28.782301,83.726083,,
+VNRK,1956,,hard,0,1,03,28.625025,82.192625,,,21,28.629593,82.19584,,

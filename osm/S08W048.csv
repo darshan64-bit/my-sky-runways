@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-0093,3792,75,hard,0,1,09,-6.335899,-47.477179,,,27,-6.331785,-47.46758,,
+SBCI,5874,148,hard,0,1,11,-7.321124,-47.466806,,,29,-7.319857,-47.450641,,

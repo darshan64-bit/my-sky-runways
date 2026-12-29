@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RU-0380,13094,198,hard,1,1,12L,48.319569,46.182164,,,30R,48.298519,46.225885,,
+RU-0380,8187,164,hard,1,1,12R,48.313658,46.188237,,,30L,48.300493,46.215567,,

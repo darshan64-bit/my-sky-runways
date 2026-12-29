@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+2MT1,2510,65,soft,0,1,15,48.486342,-113.961533,,,33,48.479511,-113.960085,,
+49S,3894,110,soft,0,1,14,48.853241,-113.432167,,,32,48.84323,-113.426438,,
+CEP6,2900,75,hard,0,1,06,49.292842,-112.196021,,,24,49.293825,-112.183941,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YORG,2518,98,soft,0,1,04,-33.377371,149.12272,3112,,22,-33.373124,149.129238,3087,
+YPKH,2378,,soft,0,1,18,-32.727372,148.211067,,,36,-32.733906,148.210962,,
+YRYL,3097,100,soft,0,1,09,-32.770553,149.990385,,,27,-32.771647,150.000385,,

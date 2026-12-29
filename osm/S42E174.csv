@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NZMT,2376,98,soft,0,1,11,-41.2106,175.483707,,,29,-41.214605,175.490538,,
+NZOH,1809,89,soft,0,1,09L,-40.201102,175.374622,,,27R,-40.202691,175.380766,,
+NZPM,6123,148,,0,1,07,-40.319894,175.603573,121,,25,-40.319855,175.625561,151,

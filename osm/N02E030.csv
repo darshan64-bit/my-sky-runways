@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FZJF,3388,,soft,0,1,07,3.858827,30.251449,,,25,3.861782,30.260267,,
+HUAR,5682,,hard,0,1,18,3.057099,30.910996,,,36,3.041573,30.912676,,
+HUGG,5042,,soft,0,1,05,2.198262,31.548851,,,23,2.207092,31.559499,,
+HUPA,5719,98,soft,0,1,07,2.322716,31.490365,,,25,2.33002,31.504243,,

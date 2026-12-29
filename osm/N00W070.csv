@@ -1,0 +1,5 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SWPC,3968,98,soft,0,1,13,0.268519,-69.799313,,,31,0.263198,-69.789828,,
+SWQE,3286,98,hard,0,1,18,1.092414,-69.838565,,,36,1.083438,-69.837574,,
+SWSQ,3933,98,hard,0,1,10,1.700027,-69.395114,,,28,1.700516,-69.384351,,
+SWUK,2942,98,hard,0,1,18,1.20454,-69.212079,,,36,1.196462,-69.211723,,

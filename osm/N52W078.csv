@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CEL8,3745,100,soft,0,1,09,52.717287,-76.088492,750,,27,52.720248,-76.072282,751,
+CYAD,4868,150,soft,0,1,10,53.571455,-76.207618,775,,28,53.572124,-76.1852,747,

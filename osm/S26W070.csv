@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCGU,4141,59,soft,0,1,13,-24.119627,-69.850771,,,31,-24.12683,-69.841154,,
+SCLE,7819,98,soft,0,1,10,-24.290923,-69.142944,,,28,-24.296774,-69.120343,,

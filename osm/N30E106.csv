@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CN-0062,8646,148,hard,1,1,07,31.733788,106.629975,,,25,31.741964,106.65611,,
+ZUDA,8836,,,1,1,02,31.037218,107.431355,,,20,31.060053,107.440972,,
+ZUDX,6480,,,0,1,02,31.121796,107.426147,,,20,31.138723,107.43259,,

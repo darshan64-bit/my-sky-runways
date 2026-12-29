@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBMD,5891,98,hard,0,1,08,-0.893678,-52.609383,,,26,-0.885989,-52.595188,,
+SNIN,3844,98,soft,0,1,08,-1.784574,-53.495194,,,26,-1.7836,-53.484709,,
+SNMZ,4289,92,hard,0,1,05,-1.746306,-52.239438,,,23,-1.736605,-52.232762,,

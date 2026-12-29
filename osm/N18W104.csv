@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MX-0121,2574,,soft,0,1,10,19.445829,-103.67471,,,28,19.442855,-103.667929,,
+MX-0122,4229,,soft,0,1,10,19.450827,-103.689408,,,28,19.445971,-103.67825,,

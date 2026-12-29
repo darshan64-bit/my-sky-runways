@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MDBC,3420,,,0,1,09,18.479138,-68.917672,312,,27,18.478953,-68.907801,312,
+MDCY,9834,148,hard,1,1,07,19.263358,-69.749634,12,,25,19.275784,-69.724304,12,
+MDLR,9679,148,hard,1,1,11,18.454111,-68.925194,240,,29,18.450841,-68.897469,217,

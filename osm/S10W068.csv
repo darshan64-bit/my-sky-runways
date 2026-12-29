@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-0252,1815,59,soft,0,1,04,-9.571335,-67.306589,,,22,-9.566984,-67.304121,,
+SWNK,5233,98,hard,0,1,18,-8.827521,-67.313086,,,36,-8.84185,-67.311856,,

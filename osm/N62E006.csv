@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENKB,7824,148,hard,1,1,07,63.10909,7.806733,179,197,25,63.115939,7.851639,196,263
+NO-0018,1951,39,soft,0,1,08,62.834262,6.82207,,,26,62.834935,6.833681,,

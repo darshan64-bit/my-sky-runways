@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AGGS,2993,,,0,1,10,-8.577347,157.871694,11,,28,-8.579552,157.879678,10,
+AGKU,1800,66,soft,0,1,13,-8.024501,156.946394,,,31,-8.028355,156.949514,,
+AGRM,2553,,,0,1,14,-8.165636,157.639535,,,32,-8.170224,157.644878,,

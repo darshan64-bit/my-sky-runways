@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+2TX0,3770,60,soft,0,1,17,35.06852,-101.852446,,,35,35.058158,-101.852478,,
+6TX4,3132,50,soft,0,1,18,34.346497,-101.541271,,,36,34.33807,-101.543381,,

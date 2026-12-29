@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LFMF,2577,,,0,1,10L,43.610811,6.692487,741,,28R,43.609475,6.702057,741,
+LFMF,2718,,,0,1,10R,43.609482,6.692165,741,,28L,43.608115,6.702272,741,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+TGPZ,2614,,hard,0,1,09,12.475928,-61.476413,5,,27,12.47664,-61.46912,5,
+TVSA,9023,148,hard,1,1,04,13.148472,-61.153227,136,,22,13.171643,-61.144185,52,985
+TVSU,2490,98,hard,0,1,08,12.598761,-61.414959,,,26,12.601655,-61.408629,,

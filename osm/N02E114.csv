@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ID-0032,1542,98,soft,0,1,06,3.713967,115.848839,,,24,3.715828,115.852641,,
+ID-0093,1246,49,soft,0,1,18,2.932264,115.851312,,,36,2.928846,115.851098,,
+WBGZ,2188,,,0,1,11,3.735665,115.475547,,,29,3.733752,115.481238,,

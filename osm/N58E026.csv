@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EE-9281,2495,82,soft,0,1,09,59.364261,26.353926,,,27,59.363653,26.367278,,
+EEJI,2020,98,soft,0,1,05,59.324556,27.388677,,,23,59.327651,27.397678,,
+EELM,1489,79,soft,0,1,06,58.289926,26.764399,,,24,58.291573,26.771497,,

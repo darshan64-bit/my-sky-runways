@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+1CL2,2079,50,soft,0,1,03,34.940227,-118.172623,,,21,34.94432,-118.167779,,
+5CL8,2075,100,soft,0,1,16,35.178794,-118.922871,,,34,35.173092,-118.922885,,
+CL25,2443,40,soft,0,1,11,34.937241,-119.455135,,,29,34.93371,-119.448197,,

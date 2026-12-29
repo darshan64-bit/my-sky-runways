@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UHNB,4748,92,hard,1,1,03,52.375594,140.447026,,,21,52.388225,140.45237,,
+UHNN,6073,131,hard,1,1,11,53.154851,140.637354,,,29,53.153481,140.66499,,

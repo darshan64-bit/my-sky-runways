@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OAIX,11818,151,hard,1,1,03R,34.931709,69.256144,4888,,21L,34.959884,69.275784,4895,
+OAIX,9666,85,hard,1,1,03L,34.934724,69.257047,4860,,21R,34.957773,69.273104,4860,

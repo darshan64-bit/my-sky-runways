@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YAHD,4052,167,soft,0,1,13,-23.378546,117.020417,,,31,-23.383327,117.031335,,
+YSOL,6529,148,,0,1,09,-22.256793,117.840774,,,27,-22.256701,117.860088,,

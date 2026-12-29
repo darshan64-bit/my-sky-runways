@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+TUPA,2673,,,0,1,09,18.726625,-64.332516,30,,27,18.72866,-64.325091,30,
+TUPW,3040,98,soft,0,1,03,18.442429,-64.429065,,,21,18.450493,-64.42677,,

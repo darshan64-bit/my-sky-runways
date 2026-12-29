@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YKCA,4884,,soft,0,1,12,-24.25647,131.483923,,,30,-24.264947,131.495299,,
+YKCS,4981,,soft,0,1,10,-24.418941,131.812537,,,28,-24.423234,131.826761,,
+YMUP,3262,,soft,0,1,09,-25.861223,131.645351,,,27,-25.858862,131.654926,,

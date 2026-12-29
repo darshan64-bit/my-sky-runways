@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OPPC,3986,,,0,1,16,33.907938,70.069403,5788,,34,33.897502,70.073406,5629,

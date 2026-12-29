@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YMUL,2920,59,soft,0,1,09,-32.509538,115.830135,56,,27,-32.509538,115.839616,56,
+YSEN,1966,,soft,0,1,09,-32.397638,115.868596,,,27,-32.3975,115.87497,,
+YSEN,2938,,soft,0,1,05,-32.397729,115.867917,,,23,-32.39206,115.8747,,

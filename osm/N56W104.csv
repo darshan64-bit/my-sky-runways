@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CKA9,2258,90,soft,0,1,03,56.334132,-103.297188,,,21,56.338847,-103.289936,,
+CKN8,2127,50,soft,0,1,06,57.742424,-103.948517,,,24,57.743704,-103.937871,,
+CKW6,1770,50,soft,0,1,04,56.872267,-103.594502,,,22,56.875314,-103.58759,,

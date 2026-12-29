@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FZCI,2122,,soft,0,1,12,-5.457542,20.459651,,,30,-5.460321,20.464783,,
+FZVS,4095,,soft,0,1,07,-4.331618,20.584407,,,25,-4.328422,20.595188,,

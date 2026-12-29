@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DNFD,3143,60,hard,0,1,02,5.350946,5.347725,,,20,5.35921,5.35024,,
+DNSU,6803,98,hard,0,1,06,5.592486,5.811424,,,24,5.603931,5.826225,,

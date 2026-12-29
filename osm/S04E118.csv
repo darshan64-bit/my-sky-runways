@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WAFB,6594,,hard,1,1,04,-3.191302,119.913321,,,22,-3.177298,119.924798,,
+WAFJ,6415,30,hard,0,1,05,-2.594745,119.018732,,,23,-2.584172,119.032802,,

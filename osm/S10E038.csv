@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HTKI,5907,,soft,0,1,17,-8.90238,39.506917,,,35,-8.918312,39.510058,,
+HTLI,4411,,soft,0,1,10,-9.849469,39.751185,,,28,-9.851496,39.763271,,
+HTLI,5713,,soft,0,1,16,-9.84226,39.754895,,,34,-9.856439,39.761713,,

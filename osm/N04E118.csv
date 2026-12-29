@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RPMN,6117,98,hard,0,1,02,5.040685,119.740883,1,,20,5.056645,119.746165,16,
+WBKM,2398,,soft,0,1,11,5.4035,118.654375,,,29,5.40165,118.660704,,
+WBKS,8195,148,hard,1,1,08,5.899202,118.046893,40,,26,5.90285,118.069154,20,

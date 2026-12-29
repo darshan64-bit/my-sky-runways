@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CD32,3071,50,soft,0,1,04,37.907013,-107.355091,,,22,37.911201,-107.345836,,
+E32,3383,75,soft,0,1,07,36.289834,-107.06533,,,25,36.290751,-107.053893,,

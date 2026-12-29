@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+KG-0001,5740,115,hard,0,1,01,40.937163,72.974914,,,19,40.952433,72.980143,,
+KG-0018,5463,115,hard,0,1,11,40.274115,72.040601,,,29,40.26787,72.058431,,

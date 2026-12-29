@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+09TX,1098,120,soft,0,1,14,30.740202,-102.026333,,,32,30.737481,-102.024817,,
+09TX,2390,120,soft,0,1,10,30.740017,-102.028093,,,28,30.737812,-102.020922,,

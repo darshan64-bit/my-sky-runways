@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GUKR,5122,,hard,0,1,07,10.655196,-14.537573,,,25,10.661369,-14.524746,,
+GUOK,4792,,soft,0,1,02,10.959653,-14.282175,,,20,10.972696,-14.280323,,

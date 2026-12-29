@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YNOV,6567,99,hard,1,1,06,-31.85024,123.183003,962,,24,-31.841471,123.201505,932,
+YSCD,6498,98,,0,1,06,-30.178337,122.313359,,,24,-30.170026,122.331577,,

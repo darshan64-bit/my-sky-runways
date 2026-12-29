@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CEZ3,2853,75,hard,1,1,10,53.429499,-113.12146,,,28,53.425638,-113.110049,,
+CMF2,2047,60,soft,1,1,07,53.18452,-113.744422,,,25,53.18446,-113.735069,,
+CMN6,2284,75,soft,0,1,16,53.839847,-113.563514,,,34,53.833572,-113.563168,,

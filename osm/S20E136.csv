@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YALX,3518,,soft,0,1,15,-19.057716,136.710605,,,33,-19.065872,136.716078,,
+YMTA,3089,,soft,0,1,18,-18.800614,137.080628,,,36,-18.809066,137.081461,,

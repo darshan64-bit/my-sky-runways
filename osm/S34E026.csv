@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FAPA,3481,98,soft,0,1,07,-33.558565,26.880243,,,25,-33.551898,26.888446,,
+ZA-0231,3335,45,soft,0,1,12,-33.456819,26.045923,695,,30,-33.457162,26.056861,695,

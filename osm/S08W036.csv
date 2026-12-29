@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBJP,8225,148,hard,0,1,16,-7.140533,-34.958637,,,34,-7.156599,-34.94267,,
+SBKG,5475,138,hard,0,1,15,-7.265465,-35.901977,,,33,-7.27412,-35.889614,,
+SIPE,6099,98,hard,0,1,05,-7.663294,-34.859839,,,23,-7.64799,-34.852966,,

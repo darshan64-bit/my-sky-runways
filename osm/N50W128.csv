@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CAT5,2361,36,hard,0,1,06,50.571592,-127.03009,,,24,50.572566,-127.020026,,
+CAT5,3473,75,soft,0,1,11,50.579349,-127.037464,,,29,50.572981,-127.026308,,
+CYAL,2943,75,hard,0,1,09,50.583762,-126.921631,,,27,50.580846,-126.909795,,

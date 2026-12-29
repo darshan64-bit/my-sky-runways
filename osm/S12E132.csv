@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCKI,4704,,soft,0,1,13,-11.157737,132.4779,51,,31,-11.167001,132.487057,51,
+YGBI,4589,,soft,0,1,10,-11.649245,133.368727,63,,28,-11.651385,133.38137,63,

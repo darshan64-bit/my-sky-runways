@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+2UT3,2915,50,soft,0,1,16,41.496199,-112.591475,,,34,41.488189,-112.591202,,
+UT10,5034,100,soft,0,1,17,40.366409,-112.017316,,,35,40.352633,-112.01901,,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AU-0377,4114,97,soft,0,1,10,-32.290648,140.400847,,,28,-32.293497,140.413743,,
+YQON,3909,,soft,0,1,09,-33.085617,140.323149,,,27,-33.087793,140.335659,,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LY-0004,4933,,,0,1,12,26.035204,12.918196,,,30,26.032486,12.932922,,
+LY-0005,4630,,,0,1,07,27.545477,12.814233,,,25,27.552097,12.826443,,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AGBT,2206,49,soft,0,1,17,-8.559138,158.119484,,,35,-8.565179,158.118968,,
+AGOK,1996,121,soft,0,1,07,-8.738958,158.199798,,,25,-8.737889,158.205222,,

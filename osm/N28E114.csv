@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZSCN,11563,148,hard,1,1,03,28.850254,115.895538,121,,21,28.879463,115.909785,141,
+ZSJJ,9370,165,hard,1,1,04,29.46685,115.79224,,,22,29.487064,115.8105,,

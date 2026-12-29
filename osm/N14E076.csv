@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOJV,5087,100,hard,1,1,13,15.179614,76.629223,1626,426,31,15.169826,76.63953,1668,1161
+VOKP,5847,,,0,1,10,15.360317,76.211833,,,28,15.358572,76.228339,,

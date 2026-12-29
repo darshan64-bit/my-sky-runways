@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LTDB,11400,197,hard,1,1,03L,36.879526,35.059252,26,,21R,36.906253,35.079622,35,
+LTDB,11461,197,hard,1,1,03R,36.878361,35.061211,26,,21L,36.905261,35.081627,35,

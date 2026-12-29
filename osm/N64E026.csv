@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EFRU,4096,75,hard,0,1,15,65.976973,26.360678,,,33,65.96646,26.370529,,
+EFVL,2608,49,soft,0,1,09,64.501898,26.749394,,,27,64.501727,26.765975,,

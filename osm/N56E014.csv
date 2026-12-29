@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ESMC,3179,98,soft,0,1,01,57.665706,14.9405,,656,19,57.674268,14.943727,,328
+ESMU,1976,98,soft,0,1,03,56.570161,14.166914,,,21,56.575073,14.171096,,

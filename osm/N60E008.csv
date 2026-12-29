@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENDO,2469,82,soft,0,1,09,60.833679,9.907614,,,27,60.833731,9.921484,,
+NO-0020,1703,26,soft,0,1,15,61.501089,9.794601,,,33,61.49727,9.800247,,

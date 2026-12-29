@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SDRM,1450,56,soft,0,1,13,3.927655,-64.186474,,,31,3.925771,-64.182966,,
+SDRP,1307,52,soft,0,1,07,3.710514,-64.164426,,,25,3.712688,-64.161573,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CAQ4,4754,75,soft,0,1,15,51.961781,-122.140611,,,33,51.948749,-122.139087,,
+CAW3,3255,60,hard,0,1,03,51.793289,-123.587136,,,21,51.797933,-123.57482,,
+CBL9,3800,45,soft,0,1,18,51.5154,-123.802872,,,36,51.505771,-123.809352,,

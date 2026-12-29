@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBLL,3501,,soft,0,1,05,-28.056381,147.473469,,,23,-28.050857,147.482362,,
+YWMG,3502,,soft,0,1,18,-29.230763,146.922569,,,36,-29.24035,146.921607,,

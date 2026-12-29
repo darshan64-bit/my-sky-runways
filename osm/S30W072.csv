@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCFF,2408,66,soft,0,1,12,-28.52453,-71.066405,,,30,-28.528063,-71.060061,,
+SCHU,2451,59,soft,0,1,04,-28.101839,-71.147912,,,22,-28.096416,-71.1434,,
+SCTQ,2747,59,soft,0,1,13,-29.256918,-70.091043,,,31,-29.261765,-70.084432,,

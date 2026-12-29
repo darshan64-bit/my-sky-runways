@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYD,2088,,soft,0,1,01,27.289246,-112.885237,,,19,27.294701,-112.883244,,
+MX-SGM,4954,,hard,0,1,17,27.303824,-112.938198,,,35,27.290232,-112.939068,,

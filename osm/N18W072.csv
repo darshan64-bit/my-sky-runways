@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MDAN,2853,,,0,1,12,19.132234,-70.22398,197,,30,19.129983,-70.21606,197,
+MDCZ,6178,75,,0,1,08,18.907007,-70.728504,3953,,26,18.908351,-70.71068,3953,
+MDES,2366,33,soft,0,1,11,19.584952,-70.960562,,,29,19.583495,-70.953862,,

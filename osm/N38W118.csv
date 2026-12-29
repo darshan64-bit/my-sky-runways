@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NV35,4939,100,soft,0,1,17,39.546624,-117.74758,,,35,39.533057,-117.748203,,
+NV83,6448,60,hard,0,1,17,38.703654,-117.146657,,,35,38.685934,-117.146906,,

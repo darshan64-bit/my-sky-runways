@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WPAT,2364,95,soft,0,1,01,-8.246285,125.60601,20,50,19,-8.239831,125.606752,20,
+WPMN,2755,65,soft,0,1,11,-8.970504,125.211273,700,,29,-8.973694,125.218198,700,
+WPOC,7202,148,hard,1,1,09,-9.198876,124.328149,14,,27,-9.197786,124.348096,14,

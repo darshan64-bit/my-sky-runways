@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YPNW,4463,,soft,0,1,11,-21.626585,116.313446,,,29,-21.630966,116.325723,,
+YROE,5052,,soft,0,1,09,-20.758251,117.155124,,,27,-20.75796,117.169914,,

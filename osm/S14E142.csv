@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBTV,3049,,soft,0,1,07,-12.659591,142.671097,,,25,-12.657878,142.679472,,
+YKRV,3377,,soft,0,1,18,-13.738947,142.131039,,,36,-13.748229,142.131026,,
+YMOT,4059,,soft,0,1,14,-12.4394,142.634565,,,32,-12.448015,142.641797,,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AGAF,1585,131,soft,0,1,06,-9.191823,160.947146,,,24,-9.190376,160.951294,,
+AGGA,3113,,,0,1,18,-8.698329,160.682342,28,,36,-8.706797,160.681106,29,

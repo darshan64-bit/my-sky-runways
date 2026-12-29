@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VNBP,3924,98,hard,0,1,15,27.681707,84.425377,,,33,27.6723,84.431311,,
+VNMG,3598,,soft,0,1,08,27.576012,84.223755,,,26,27.578889,84.234389,,

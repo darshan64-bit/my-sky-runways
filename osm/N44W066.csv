@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CCS5,1956,260,soft,0,1,07,45.98492,-65.306387,,,25,45.988116,-65.300189,,
+CCS5,2646,235,soft,0,1,11,45.986771,-65.307452,,,29,45.986216,-65.297054,,
+CCY3,2994,60,soft,0,1,04,45.68253,-65.543937,,,22,45.690268,-65.539941,,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SNOX,5178,98,hard,0,1,17,-1.707406,-55.838787,,,35,-1.720695,-55.833711,,
+SNTI,4923,98,hard,0,1,09,-1.868943,-55.521212,,,27,-1.867104,-55.507849,,

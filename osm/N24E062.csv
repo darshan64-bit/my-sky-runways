@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OPGW,6450,75,hard,0,1,06,25.228369,62.318825,96,,24,25.236433,62.33621,96,
+OPTU,8959,148,hard,1,1,08R,25.982736,63.015576,,,26L,25.98571,63.042667,,

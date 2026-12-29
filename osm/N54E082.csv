@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UNCC,2546,115,hard,0,1,02,55.092417,82.906799,564,,20,55.098734,82.912045,564,
+UNNE,10286,246,hard,1,1,01,55.077681,82.997108,,,19,55.104913,83.010314,,

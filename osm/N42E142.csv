@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+JP-0473,2612,65,hard,0,1,05,43.872536,142.508458,,,23,43.878017,142.514864,,
+JP-0474,2027,60,hard,0,1,13,43.532668,142.560726,,,31,43.529792,142.567281,,

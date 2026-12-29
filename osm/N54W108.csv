@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CJF3,3848,75,hard,0,1,15,55.49463,-107.934208,1394,,33,55.484826,-107.927234,1393,
+CKB2,3063,75,soft,0,1,14,55.902903,-107.722501,,,32,55.895296,-107.716091,,
+CZPO,2967,65,soft,0,1,16,55.53193,-106.583349,1267,,34,55.523874,-106.581135,1268,

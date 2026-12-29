@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ESFS,1961,66,soft,0,1,17,57.067599,16.861407,,,35,57.062247,16.862593,,
+ESMZ,1962,75,hard,0,1,15,57.331044,17.04823,,,33,57.326158,17.052446,,

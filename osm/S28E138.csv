@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCWI,4564,,soft,0,1,17,-27.705755,138.326627,,,35,-27.718129,138.328946,,
+YPDI,3362,,soft,0,1,15,-26.119186,139.402083,,,33,-26.127695,139.406079,,

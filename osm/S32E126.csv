@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YMAD,3871,,soft,0,1,09,-31.887906,127.019334,,,27,-31.887735,127.031815,,
+YORA,1972,,soft,0,1,13,-31.689661,126.58861,,,31,-31.693564,126.593014,,
+YORA,3153,,soft,0,1,04,-31.694393,126.587706,,,20,-31.687656,126.594088,,

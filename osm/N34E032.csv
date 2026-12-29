@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CY-0007,509,13,hard,0,1,12,35.016578,33.310166,,,30,35.01586,33.311625,,
+CY-0066,3928,,hard,0,1,12,35.171553,33.214329,,,30,35.166107,33.225689,,
+LCEN,10228,148,,0,1,11R,35.15469,33.496936,,,29L,35.144254,33.52874,,

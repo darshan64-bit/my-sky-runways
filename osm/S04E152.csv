@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYKY,3925,,,0,1,12,-3.040084,152.625392,195,,30,-3.047523,152.633185,143,
+AYNX,3607,,,0,1,12,-3.665978,152.434386,,,30,-3.672748,152.441615,,
+BOV,2079,,,0,1,15,-3.380602,153.279819,,,33,-3.385732,153.28233,,

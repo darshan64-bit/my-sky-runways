@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YLBD,3932,,soft,0,1,10,-16.513789,122.918281,,,28,-16.516718,122.929091,,
+YOAP,4049,,soft,0,1,06,-16.447798,123.063027,,,24,-16.442958,123.073435,,

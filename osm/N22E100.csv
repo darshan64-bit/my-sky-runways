@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZPLC,7649,,,0,1,16,23.748569,100.019558,,,34,23.729572,100.029355,,
+ZPSM,8191,,,0,1,18,22.804876,100.958192,,,36,22.782455,100.960374,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCVS,3051,,soft,0,1,17,-30.481244,115.083943,,,35,-30.489195,115.087022,,
+YGSD,4338,66,soft,0,1,09,-31.523738,115.933769,,,27,-31.523953,115.947701,,
+YJNB,4366,,soft,0,1,02,-30.308277,115.053158,,,20,-30.297003,115.057899,,

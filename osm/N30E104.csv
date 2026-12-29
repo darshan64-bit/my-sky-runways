@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CN-0515,7201,147,hard,0,1,01,30.384425,105.421077,,,19,30.403746,105.426033,,
+ZUGH,7196,148,hard,1,1,13,30.95433,104.32031,,,31,30.942646,104.338846,,
+ZUMY,7868,,,0,1,14,31.438475,104.732116,,,32,31.421392,104.747597,,

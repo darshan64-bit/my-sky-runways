@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CEE8,2932,75,hard,0,1,13,53.112749,-111.867835,,,31,53.105783,-111.861115,,
+CEK6,2906,75,hard,0,1,12,52.798357,-111.765536,,,30,52.793025,-111.75574,,
+CEL6,2845,75,hard,0,1,12,53.713053,-111.792155,,,30,53.706735,-111.784398,,

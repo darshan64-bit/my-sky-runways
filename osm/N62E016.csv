@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ESNB,2684,82,hard,0,1,14,63.173983,16.981129,,,32,63.168091,16.990922,,
+ESUH,2624,75,soft,0,1,10,62.633806,17.975132,,,28,62.631693,17.990075,,

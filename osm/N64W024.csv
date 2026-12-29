@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BIRF,2682,98,hard,0,1,12,64.911256,-23.817844,,,30,64.910178,-23.800713,,
+BIRF,3902,98,hard,0,1,06,64.906674,-23.827043,,,24,64.914991,-23.811133,,
+BIST,3633,,,0,1,07,65.055664,-22.774878,42,,25,65.061616,-22.755936,42,

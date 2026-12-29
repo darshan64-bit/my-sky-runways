@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EDXH,1368,66,hard,0,1,03,54.18461,7.914265,,,21,54.187968,7.917142,,
+EDXH,1549,98,hard,0,1,15,54.18658,7.912701,,,33,54.183116,7.916914,,
+EDXH,872,39,hard,0,1,06,54.18571,7.913351,,,24,54.187111,7.916663,,

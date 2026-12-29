@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VNPL,2229,,hard,0,1,02,27.515195,86.58385,,,20,27.520856,86.586484,,
+VNTR,4180,,,0,1,16,27.320247,87.191606,1700,,34,27.309846,87.197077,1700,

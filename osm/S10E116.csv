@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WADL,10835,197,hard,1,1,13,-8.749392,116.265527,307,,31,-8.76814,116.288849,343,
+WADS,5871,98,hard,0,1,14,-8.481493,117.406072,16,,32,-8.493931,117.416428,16,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HKLU,6578,105,hard,0,1,15,-2.246377,40.910133,20,,33,-2.262524,40.918241,20,
+HKML,3649,,,0,1,08,-3.231376,40.091949,73,,26,-3.229173,40.101712,62,
+HKML,4561,,,0,1,17,-3.21689,40.099221,62,,35,-3.229173,40.101712,62,

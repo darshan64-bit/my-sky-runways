@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GUGO,5206,,soft,0,1,11,9.244339,-9.306253,,,29,9.240646,-9.292301,,
+GUMA,4775,,soft,0,1,07,8.478255,-9.532024,,,25,8.484628,-9.520467,,

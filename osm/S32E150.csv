@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YWCH,2769,,soft,0,1,13,-31.003167,151.551941,,,31,-31.009087,151.5575,,
+YWCH,5030,,soft,0,1,06,-31.012922,151.540465,,,24,-31.007364,151.555179,,

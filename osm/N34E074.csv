@@ -1,0 +1,2 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OPSD,11490,101,hard,1,1,14L,35.352158,75.531334,7305,,32R,35.325666,75.552325,7315,

@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OSLK,10329,148,hard,1,1,17R,35.416542,35.947228,,,35L,35.388206,35.949321,,
+Z19O,5642,,hard,0,1,05,34.274549,35.67583,,,23,34.288304,35.684457,,

@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SJUB,3787,82,hard,0,1,18,-15.178234,-60.219826,,,36,-15.188629,-60.219263,,
+SWQU,3354,66,soft,0,1,01,-14.603579,-60.121523,,,19,-14.59442,-60.122587,,
+SWSF,3874,59,hard,0,1,18,-15.218854,-60.218546,,,36,-15.228836,-60.214723,,

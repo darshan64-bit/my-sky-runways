@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYKA,5648,,,0,1,14,-8.500429,151.075904,9,,32,-8.512218,151.086074,19,
+AYSL,3247,,soft,0,1,18,-9.96045,151.162663,,,36,-9.969321,151.161667,,

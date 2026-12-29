@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MH-MAV,3692,150,soft,0,1,04,8.702188,171.227612,,,22,8.709226,171.234981,,
+MH-WTE,4198,75,soft,0,1,13,9.462757,170.234523,,,31,9.454291,170.242441,,

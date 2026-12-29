@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+KM96,1556,60,soft,0,1,18,47.908607,-91.883823,,,36,47.904333,-91.883604,,
+WS19,2038,90,soft,0,1,18,46.896323,-90.820874,,350,36,46.890723,-90.821025,,300

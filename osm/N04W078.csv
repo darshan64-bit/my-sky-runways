@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SKCD,3739,72,hard,0,1,09,5.07189,-76.681816,,,27,5.072109,-76.67154,,
+SKNQ,3771,,hard,0,1,05,5.706889,-77.265315,,,23,5.71425,-77.25801,,

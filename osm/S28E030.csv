@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FAPF,4572,,,0,1,15,-26.992735,30.835291,4401,,33,-27.001417,30.845447,4383,
+FAPL,2295,59,hard,0,1,16,-27.359316,31.603097,,,34,-27.363896,31.607964,,
+FDSK,11512,197,hard,1,1,02,-26.374768,31.717247,,,20,-26.343129,31.717038,,

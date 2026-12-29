@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FAWA,3978,75,hard,0,1,03,-24.913952,28.308146,3640,,21,-24.903341,28.311041,3640,
+ZA-0219,3098,26,hard,0,1,09,-25.904109,28.542867,,,27,-25.901465,28.551832,,

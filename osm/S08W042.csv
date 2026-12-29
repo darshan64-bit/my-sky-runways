@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-2178,4347,92,hard,0,1,15,-7.872219,-40.095845,,,33,-7.880444,-40.087129,,
+SNAB,4102,85,hard,0,1,13,-7.584606,-40.540675,,,31,-7.588249,-40.529951,,
+SNCS,3850,98,hard,0,1,11,-7.051747,-40.363585,,,29,-7.051696,-40.352965,,

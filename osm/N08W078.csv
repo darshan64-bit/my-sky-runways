@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MPOA,2259,33,hard,0,1,17,8.671834,-77.418297,,,35,8.665888,-77.416492,,
+UTU,1451,450,hard,0,1,16,9.130033,-77.934472,,,34,9.126341,-77.932948,,

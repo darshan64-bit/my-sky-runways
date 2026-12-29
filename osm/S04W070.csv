@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SDCG,3915,75,hard,0,1,04,-3.473497,-68.924477,,,22,-3.464979,-68.917917,,
+SKRA,3530,,hard,0,1,07,-2.897611,-69.754148,,,25,-2.893928,-69.745196,,
+SWII,4955,97,hard,0,1,01,-2.947086,-69.694719,,,19,-2.9335,-69.693775,,

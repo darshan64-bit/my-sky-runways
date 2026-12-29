@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBIA,4368,71,soft,0,1,10,-29.812897,150.527603,,,28,-29.817113,150.540509,,
+YINO,3289,,soft,0,1,09,-29.773391,151.160357,,,27,-29.774085,151.170701,,
+YTFD,4038,,soft,0,1,07,-28.992194,151.923697,,,25,-28.990893,151.93625,,

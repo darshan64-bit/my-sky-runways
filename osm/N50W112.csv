@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CED3,2096,75,soft,0,1,04,51.332006,-110.495532,,,22,51.33466,-110.487378,,
+CYBP,2743,75,hard,0,1,12,50.636934,-111.931078,,,30,50.631234,-111.923332,,
+CYEA,3028,75,hard,0,1,11,50.936048,-110.018712,2176,,29,50.931023,-110.008228,2211,

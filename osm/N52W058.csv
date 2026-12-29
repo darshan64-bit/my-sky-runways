@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CCH4,2539,,,0,1,09,52.76459,-56.117918,172,,27,52.766907,-56.107082,209,
+CCP4,2603,75,soft,0,1,12,52.528573,-56.291021,335,,30,52.5276,-56.279412,335,

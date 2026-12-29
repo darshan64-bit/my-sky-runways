@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LFEQ,2539,83,hard,0,1,11,47.481896,-3.103781,37,332,29,47.479404,-3.094173,30,263
+LFER,2730,,hard,0,1,04,47.696041,-2.041813,206,,22,47.701398,-2.034035,223,
+LFFO,2074,66,soft,0,1,10,46.891124,-2.092868,10,,28,46.890284,-2.08465,10,

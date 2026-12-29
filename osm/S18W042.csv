@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SNAR,4585,98,hard,0,1,07,-16.169707,-40.688923,,,25,-16.161417,-40.67908,,
+SNNU,3907,75,hard,0,1,11,-17.823857,-40.335077,,,29,-17.822565,-40.323921,,
+SNTO,3838,75,hard,0,1,11,-17.891936,-41.519051,,,29,-17.892551,-41.508027,,

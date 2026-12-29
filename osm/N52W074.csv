@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CFX5,5202,98,soft,0,1,06,52.725102,-72.228318,1552,,24,52.736216,-72.213525,1558,
+CYAH,5263,150,soft,0,1,09,53.752616,-73.686849,993,,27,53.756931,-73.663586,1002,

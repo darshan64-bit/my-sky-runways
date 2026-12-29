@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBCP,5006,148,hard,1,1,07,-21.703087,-41.307043,57,,25,-21.693651,-41.296308,52,
+SDUN,3911,92,hard,0,1,07,-21.223203,-41.879926,,,25,-21.215327,-41.87211,,
+SNKI,4151,98,hard,1,1,06,-20.838822,-41.189249,,,24,-20.829753,-41.181873,,

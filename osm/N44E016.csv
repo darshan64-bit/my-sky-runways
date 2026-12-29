@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HR-0004,1921,33,hard,0,1,05,45.785516,16.960501,,,23,45.788345,16.96687,,
+LDZE,2064,125,soft,0,1,04,45.821189,16.497197,,,22,45.825207,16.502921,,

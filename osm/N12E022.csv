@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HSGN,5335,,,0,1,04,13.473183,22.463248,2590,,22,13.484238,22.473115,2611,
+HSGN,6180,,,0,1,11,13.487621,22.458635,2621,,29,13.482661,22.475277,2618,
+HSSG,10170,148,hard,0,1,04,13.467189,22.527873,2637,,22,13.487992,22.546999,2626,

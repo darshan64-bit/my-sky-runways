@@ -1,0 +1,3 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCAN,3261,,soft,0,1,01,-12.359692,132.943944,,,19,-12.350931,132.945875,,
+YNAB,5373,,soft,0,1,10,-12.304133,133.3042,,,28,-12.307291,133.31891,,

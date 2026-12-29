@@ -1,0 +1,4 @@
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+06CO,4557,75,soft,0,1,17,37.392469,-103.691906,,,35,37.379961,-103.691126,,
+4CO3,3229,100,soft,0,1,17,37.397846,-102.283026,,,35,37.388973,-102.282859,,
+53CO,2669,50,soft,0,1,18,37.556842,-102.395676,,,36,37.550008,-102.392329,,
