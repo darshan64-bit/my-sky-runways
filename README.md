@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/darshan64-bit/my-sky-runways/main/runways/N48E
 | `length_ft`, `width_ft` | Length between the two ends, and width, in feet |
 | `surface` | `hard`, `soft` (grass, gravel, earth), `water`, or empty when it is not known |
 | `lights` | 1 if the runway has lights, 0 if not or not known |
+| `fits` | 1 if the two ends are as far apart as the source says the runway is long. If it is 0, one of the two is out of date |
 | `a_name`, `b_name` | What is painted at this end, like `08L` |
 | `a_lat`, `a_lon`, `b_lat`, `b_lon` | The place of this end |
 | `a_height_ft`, `b_height_ft` | Height above the sea |
@@ -30,8 +31,8 @@ https://raw.githubusercontent.com/darshan64-bit/my-sky-runways/main/runways/N48E
 ## Where it comes from
 
 The data is from [OurAirports](https://ourairports.com/data/). Every Monday, GitHub runs [update.py](update.py). It
-takes the newest version and keeps only open runways with two exact ends that fit the length of the runway. Many
-small airfields have no exact ends there, so they are missing here.
+takes the newest version and keeps only open runways with two exact ends. Many small airfields have no exact ends
+there, so they are missing here.
 
 Is something wrong or missing? Please correct it at OurAirports. The correction then arrives here by itself.
 

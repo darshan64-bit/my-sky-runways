@@ -18,7 +18,7 @@ from pathlib import Path
 SOURCE = "https://davidmegginson.github.io/ourairports-data/runways.csv"
 FOLDER = Path(__file__).resolve().parent / "runways"
 ENDS = ("name", "lat", "lon", "height_ft", "shift_ft")
-HEADER = ",".join(["airport", "length_ft", "width_ft", "surface", "lights", *("a_" + one for one in ENDS), *("b_" + one for one in ENDS)])
+HEADER = ",".join(["airport", "length_ft", "width_ft", "surface", "lights", "fits", *("a_" + one for one in ENDS), *("b_" + one for one in ENDS)])
 FIELD = 2           # degrees
 
 AIRPORT = re.compile(r"[A-Z0-9-]{2,10}")
@@ -77,6 +77,16 @@ def metres(a, b):
     return math.hypot(east, (b[1] - a[1]) * 110_900)
 
 
+def fits(real, length):
+    """Whether two ends so far apart can belong to a runway of this length, given in feet."""
+    return abs(real - length * .3048) <= 60 + real * .12
+
+
+def beyond(a, b, share):
+    """A place on the line from b to a, this share of it further out than a."""
+    return [a[1] + (a[1] - b[1]) * share, a[2] + (a[2] - b[2]) * share]
+
+
 def field(lat, lon):
     """The name of the file: the south-west corner of the field, like N48E010."""
     south, west = (math.floor(min(value, top) / FIELD) * FIELD for value, top in ((lat, 89.9), (lon, 179.9)))
@@ -85,7 +95,7 @@ def field(lat, lon):
 
 def build(text):
     """The new files as name -> text, and how many runways are in them and were left out."""
-    fields, total, left = {}, 0, {"closed": 0, "no exact ends": 0, "ends do not fit the length": 0}
+    fields, total, left = {}, 0, {"closed": 0, "no exact ends": 0, "impossible ends": 0}
     for row in csv.DictReader(io.StringIO(text)):
         airport = (row["airport_ident"] or "").strip().upper()
         if row["closed"] == "1" or not AIRPORT.fullmatch(airport):
@@ -96,13 +106,17 @@ def build(text):
             left["no exact ends"] += 1
             continue
         real, length, width = metres(a, b), number(row["length_ft"], 200, 25_000), number(row["width_ft"], 10, 1000)
-        # A wrong place is worse than none: the ends must be as far apart as the runway is long.
-        if not 60 < real < 8000 or length and abs(real - length * .3048) > 60 + real * .12:
-            left["ends do not fit the length"] += 1
+        if not 60 < real < 8000:
+            left["impossible ends"] += 1
             continue
         if any(one[4] and one[4] * .3048 > real * .5 for one in (a, b)):
             a[4] = b[4] = None
-        values = [airport, round(real / .3048), width, surface(row["surface"]), int(row["lighted"] == "1")]
+        # For some airports the places are those of the landing zones, not of the ends. Then the length only fits together with both shifts.
+        shifts = [(one[4] or 0) * .3048 for one in (a, b)]
+        if length and not fits(real, length) and sum(shifts) and fits(real + sum(shifts), length):
+            a[1:3], b[1:3] = beyond(a, b, shifts[0] / real), beyond(b, a, shifts[1] / real)
+            real = metres(a, b)
+        values = [airport, round(real / .3048), width, surface(row["surface"]), int(row["lighted"] == "1"), int(not length or fits(real, length))]
         for name, lat, lon, height, shift in (a, b):
             values += [name, f"{lat:.6f}".rstrip("0").rstrip("."), f"{lon:.6f}".rstrip("0").rstrip("."), height, shift]
         line = ",".join("" if value is None else f"{value:.0f}" if isinstance(value, float) else str(value) for value in values)
