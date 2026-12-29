@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NWWC,1800,66,hard,0,09,-19.719801,163.658005,264,110,27,-19.7213,163.662994,305,100
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NWWC,1800,66,hard,0,1,09,-19.719801,163.658005,264,110,27,-19.7213,163.662994,305,100

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SDS5,3288,59,,0,17,-10.565139,-52.251714,,,35,-10.572983,-52.247167,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SDS5,3288,59,,0,1,17,-10.565139,-52.251714,,,35,-10.572983,-52.247167,,

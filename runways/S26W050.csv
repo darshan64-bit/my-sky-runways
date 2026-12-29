@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SBBI,4232,98,hard,1,18,-25.400101,-49.234231,3057,,36,-25.410872,-49.229393,3057,
-SBCT,5899,148,hard,0,11,-25.528292,-49.180164,,,29,-25.528784,-49.162273,,
-SBCT,7279,148,hard,1,15,-25.522095,-49.182907,2987,,33,-25.536139,-49.167179,2987,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBBI,4232,98,hard,1,1,18,-25.400101,-49.234231,3057,,36,-25.410872,-49.229393,3057,
+SBCT,5899,148,hard,0,1,11,-25.528292,-49.180164,,,29,-25.528784,-49.162273,,
+SBCT,7279,148,hard,1,1,15,-25.522095,-49.182907,2987,,33,-25.536139,-49.167179,2987,

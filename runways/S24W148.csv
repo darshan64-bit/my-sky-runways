@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NTAV,4556,100,hard,1,06,-23.8871,-147.667999,7,,24,-23.883301,-147.654999,7,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NTAV,4556,100,hard,1,1,06,-23.8871,-147.667999,7,,24,-23.883301,-147.654999,7,

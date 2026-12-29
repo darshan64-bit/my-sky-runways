@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-BR-1550,4931,75,,0,18,-18.192108,-53.215475,,,36,-18.205075,-53.211347,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BR-1550,4931,75,,0,1,18,-18.192108,-53.215475,,,36,-18.205075,-53.211347,,

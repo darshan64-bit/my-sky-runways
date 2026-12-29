@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-BGSS,2600,98,hard,1,13,66.952202,-53.738098,33,,31,66.950401,-53.720501,17,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BGSS,2600,98,hard,1,1,13,66.952202,-53.738098,33,,31,66.950401,-53.720501,17,

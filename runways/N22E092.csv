@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VEAZ,3744,70,hard,0,01,23.741501,92.802002,,,19,23.751699,92.803497,,
-VELP,8244,148,hard,1,17,23.851801,92.617897,1374,,35,23.829399,92.621597,1395,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VEAZ,3744,70,hard,0,1,01,23.741501,92.802002,,,19,23.751699,92.803497,,
+VELP,8244,148,hard,1,1,17,23.851801,92.617897,1374,,35,23.829399,92.621597,1395,

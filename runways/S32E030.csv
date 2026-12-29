@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FAMG,4413,100,hard,1,05,-30.863001,30.3403,,,23,-30.851801,30.345699,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FAMG,4413,100,hard,1,1,05,-30.863001,30.3403,,,23,-30.851801,30.345699,,

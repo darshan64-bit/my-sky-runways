@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FNMA,7241,98,hard,0,13,-9.51962,16.304001,,,31,-9.53055,16.320801,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FNMA,7241,98,hard,0,1,13,-9.51962,16.304001,,,31,-9.53055,16.320801,,

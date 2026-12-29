@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YCAJ,5898,,,0,10,-18.692158,125.884745,,,28,-18.695909,125.901331,,
-YFTZ,4282,98,hard,1,01,-18.189199,125.557999,363,,19,-18.177949,125.561623,363,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCAJ,5898,,,0,1,10,-18.692158,125.884745,,,28,-18.695909,125.901331,,
+YFTZ,4282,98,hard,1,1,01,-18.189199,125.557999,363,,19,-18.177949,125.561623,363,

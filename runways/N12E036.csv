@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-HAGN,9093,145,hard,1,17,12.5322,37.431801,6516,,35,12.5076,37.436298,6366,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HAGN,9093,145,hard,1,1,17,12.5322,37.431801,6516,,35,12.5076,37.436298,6366,

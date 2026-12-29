@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YMQA,2867,,,0,08,-22.807536,137.247904,,,26,-22.806862,137.256388,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YMQA,2867,,,0,1,08,-22.807536,137.247904,,,26,-22.806862,137.256388,,

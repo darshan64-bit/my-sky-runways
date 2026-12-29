@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EICK,4286,148,hard,1,07,51.841599,-8.496,471,,25,51.847,-8.47912,502,
-EICK,6977,148,hard,1,16,51.8503,-8.49644,477,,34,51.832298,-8.48579,460,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EICK,4286,148,hard,1,1,07,51.841599,-8.496,471,,25,51.847,-8.47912,502,
+EICK,6977,148,hard,1,1,16,51.8503,-8.49644,477,,34,51.832298,-8.48579,460,

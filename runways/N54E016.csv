@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EPCE,8014,170,hard,0,07,54.413639,17.745302,489,,25,54.418701,17.782,504,
-EPDA,1949,164,,0,04,54.402746,16.35,,,22,54.406688,16.356208,,
-PL-0264,7183,197,hard,1,09,54.478298,17.090599,217,650,27,54.479401,17.124399,210,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EPCE,8014,170,hard,0,1,07,54.413639,17.745302,489,,25,54.418701,17.782,504,
+EPDA,1949,164,,0,1,04,54.402746,16.35,,,22,54.406688,16.356208,,
+PL-0264,7183,197,hard,1,1,09,54.478298,17.090599,217,650,27,54.479401,17.124399,210,

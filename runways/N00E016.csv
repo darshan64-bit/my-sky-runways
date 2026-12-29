@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FCOU,6754,98,hard,1,01,1.60706,16.035601,1158,,19,1.62504,16.040199,1155,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FCOU,6754,98,hard,1,1,01,1.60706,16.035601,1158,,19,1.62504,16.040199,1155,

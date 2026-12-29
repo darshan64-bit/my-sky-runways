@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYBB,5365,100,soft,1,05,68.53104,-89.820371,56,,23,68.540782,-89.790236,25,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYBB,5365,100,soft,1,1,05,68.53104,-89.820371,56,,23,68.540782,-89.790236,25,

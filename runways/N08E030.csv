@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-HSSM,6564,125,hard,0,04,9.5525,31.645901,1288,,22,9.56544,31.6586,1291,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HSSM,6564,125,hard,0,1,04,9.5525,31.645901,1288,,22,9.56544,31.6586,1291,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UUBP,7837,138,hard,1,16,53.2248,34.173801,663,,34,53.203499,34.1791,643,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UUBP,7837,138,hard,1,1,16,53.2248,34.173801,663,,34,53.203499,34.1791,643,

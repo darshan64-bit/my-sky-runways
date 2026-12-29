@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZMKD,9342,160,hard,1,16,47.965599,91.619904,4761,,34,47.941898,91.634598,4914,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZMKD,9342,160,hard,1,1,16,47.965599,91.619904,4761,,34,47.941898,91.634598,4914,

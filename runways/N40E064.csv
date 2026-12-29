@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UTSA,13108,148,hard,1,07,40.113426,65.148331,1129,,25,40.121262,65.194138,1129,
-UTSN,6083,135,hard,0,18,41.622299,64.233704,,,36,41.605598,64.232697,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UTSA,13108,148,hard,1,1,07,40.113426,65.148331,1129,,25,40.121262,65.194138,1129,
+UTSN,6083,135,hard,0,1,18,41.622299,64.233704,,,36,41.605598,64.232697,,

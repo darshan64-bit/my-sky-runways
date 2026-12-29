@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DAOF,9821,148,hard,1,08L,27.6984,-8.18221,,,26R,27.705099,-8.15279,,
-DAOF,9842,148,hard,1,08R,27.695601,-8.18143,,,26L,27.7024,-8.15197,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DAOF,9821,148,hard,1,1,08L,27.6984,-8.18221,,,26R,27.705099,-8.15279,,
+DAOF,9842,148,hard,1,1,08R,27.695601,-8.18143,,,26L,27.7024,-8.15197,,

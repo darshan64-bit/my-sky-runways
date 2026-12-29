@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VYMM,5274,150,hard,1,04,16.438801,97.656403,150,,22,16.450701,97.665001,115,
-VYPA,4512,102,hard,0,03,16.888399,97.671204,,,21,16.899,97.677902,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VYMM,5274,150,hard,1,1,04,16.438801,97.656403,150,,22,16.450701,97.665001,115,
+VYPA,4512,102,hard,0,1,03,16.888399,97.671204,,,21,16.899,97.677902,,
+VYYY,8074,200,hard,1,0,03,16.898001,96.1269,109,,21,16.916599,96.139503,65,275

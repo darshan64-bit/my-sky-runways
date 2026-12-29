@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZULS,13107,148,hard,1,10R,29.297764,90.891685,11712,,28L,29.29837,90.932831,11704,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZULS,13107,148,hard,1,1,10R,29.297764,90.891685,11712,,28L,29.29837,90.932831,11704,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DNIL,10179,197,hard,1,05,8.43097,4.48331,1119,,23,8.44926,4.50463,1097,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DNIL,10179,197,hard,1,1,05,8.43097,4.48331,1119,,23,8.44926,4.50463,1097,

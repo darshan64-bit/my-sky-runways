@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SCEC,4324,100,hard,0,02,-29.1502,-70.890503,,,20,-29.139299,-70.885101,,
-SCLL,4600,98,hard,1,10,-28.595501,-70.7631,,,28,-28.5973,-70.748901,,
-SCSE,6335,148,hard,1,12,-29.912399,-71.208504,436,,30,-29.92,-71.190498,481,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCEC,4324,100,hard,0,1,02,-29.1502,-70.890503,,,20,-29.139299,-70.885101,,
+SCLL,4600,98,hard,1,1,10,-28.595501,-70.7631,,,28,-28.5973,-70.748901,,
+SCSE,6335,148,hard,1,1,12,-29.912399,-71.208504,436,,30,-29.92,-71.190498,481,

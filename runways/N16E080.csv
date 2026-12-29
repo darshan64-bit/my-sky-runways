@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VORY,10388,148,hard,0,05,17.097309,81.801277,146,,23,17.114416,81.825104,146,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOBZ,5748,148,hard,1,0,08,16.5289,80.788803,77,984,26,16.532,80.804901,70,
+VORY,10388,148,hard,0,1,05,17.097309,81.801277,146,,23,17.114416,81.825104,146,

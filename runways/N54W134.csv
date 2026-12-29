@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CZMT,4919,100,hard,1,13,54.032784,-132.131141,7,,31,54.021336,-132.11894,25,250
-PAKW,4984,100,hard,1,02,55.573926,-133.083622,39,,20,55.584544,-133.068373,80,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CZMT,4919,100,hard,1,1,13,54.032784,-132.131141,7,,31,54.021336,-132.11894,25,250
+PAKW,4984,100,hard,1,1,02,55.573926,-133.083622,39,,20,55.584544,-133.068373,80,

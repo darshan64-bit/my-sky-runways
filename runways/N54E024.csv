@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EYKA,10638,148,hard,1,08,54.9627,24.0595,236,1116,26,54.965153,24.110056,256,788
-EYPP,6568,131,hard,1,13,55.736099,24.4506,190,,31,55.722801,24.4722,190,
-EYVI,8207,164,hard,1,01,54.623699,25.2785,595,,19,54.6446,25.2931,649,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EYKA,10638,148,hard,1,1,08,54.9627,24.0595,236,1116,26,54.965153,24.110056,256,788
+EYPP,6568,131,hard,1,1,13,55.736099,24.4506,190,,31,55.722801,24.4722,190,
+EYVI,8207,164,hard,1,1,01,54.623699,25.2785,595,,19,54.6446,25.2931,649,

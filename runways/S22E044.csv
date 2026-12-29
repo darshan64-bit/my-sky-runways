@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FMMV,4402,115,hard,0,14,-20.281099,44.311699,20,,32,-20.2878,44.322399,23,
-FMMV,4904,98,hard,1,10,-20.284901,44.3148,13,,28,-20.2843,44.329102,20,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FMMV,4402,115,hard,0,1,14,-20.281099,44.311699,20,,32,-20.2878,44.322399,23,
+FMMV,4904,98,hard,1,1,10,-20.284901,44.3148,13,,28,-20.2843,44.329102,20,

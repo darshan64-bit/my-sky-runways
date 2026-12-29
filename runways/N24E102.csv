@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZPPP,13098,148,hard,1,03,25.102249,102.917015,6891,,21,25.130482,102.941589,6884,
-ZPPP,14749,197,hard,1,04,25.089687,102.930748,6885,,22,25.121489,102.958405,6879,1644
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZPPP,13098,148,hard,1,1,03,25.102249,102.917015,6891,,21,25.130482,102.941589,6884,
+ZPPP,14749,197,hard,1,1,04,25.089687,102.930748,6885,,22,25.121489,102.958405,6879,1644

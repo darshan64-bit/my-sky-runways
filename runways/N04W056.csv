@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SMJP,11416,148,hard,1,11,5.45274,-55.203499,56,,29,5.45292,-55.1721,57,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SMJP,11416,148,hard,1,1,11,5.45274,-55.203499,56,,29,5.45292,-55.1721,57,

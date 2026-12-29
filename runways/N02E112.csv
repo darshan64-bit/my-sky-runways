@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WBGB,8999,147,hard,1,17,3.13595,113.017998,34,,35,3.11173,113.023003,74,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WBGB,8999,147,hard,1,1,17,3.13595,113.017998,34,,35,3.11173,113.023003,74,

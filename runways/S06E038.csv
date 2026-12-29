@@ -1,5 +1,5 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-HKMO,11007,151,hard,1,03,-4.03952,39.591702,190,,21,-4.01309,39.6064,199,
-HKMO,4486,118,hard,0,15,-4.02983,39.5914,177,,33,-4.04054,39.5975,184,
-HTPE,5016,98,hard,1,02,-5.26365,39.8088,74,,20,-5.25088,39.813999,80,
-HTTG,4171,102,hard,1,06,-5.09507,39.066101,128,,24,-5.08964,39.076199,102,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HKMO,11007,151,hard,1,1,03,-4.03952,39.591702,190,,21,-4.01309,39.6064,199,
+HKMO,4486,118,hard,0,1,15,-4.02983,39.5914,177,,33,-4.04054,39.5975,184,
+HTPE,5016,98,hard,1,1,02,-5.26365,39.8088,74,,20,-5.25088,39.813999,80,
+HTTG,4171,102,hard,1,1,06,-5.09507,39.066101,128,,24,-5.08964,39.076199,102,

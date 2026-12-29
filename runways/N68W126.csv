@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYPC,3972,100,soft,1,02T,69.356003,-124.064003,13,,20T,69.366203,-124.053001,17,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYPC,3972,100,soft,1,1,02T,69.356003,-124.064003,13,,20T,69.366203,-124.053001,17,

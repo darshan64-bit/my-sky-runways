@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OPQT,11971,110,hard,1,13R,30.2626,66.923798,,,31L,30.2388,66.949997,,
-OPQT,11997,150,hard,1,13L,30.264099,66.925598,5194,,31R,30.2402,66.951797,5267,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OPQT,11971,110,hard,1,1,13R,30.2626,66.923798,,,31L,30.2388,66.949997,,
+OPQT,11997,150,hard,1,1,13L,30.264099,66.925598,5194,,31R,30.2402,66.951797,5267,

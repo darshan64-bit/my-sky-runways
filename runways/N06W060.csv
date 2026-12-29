@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SYCJ,4972,148,hard,1,11,6.49859,-58.262402,74,,29,6.49859,-58.248699,81,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SYCJ,4972,148,hard,1,1,11,6.49859,-58.262402,74,,29,6.49859,-58.248699,81,
+SYCJ,7456,148,hard,1,0,06,6.4919,-58.260799,96,,24,6.50642,-58.2463,71,

@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VI76,4025,150,soft,0,08,25.9995,78.255699,,,26,26.000601,78.267899,,
-VIAH,4878,75,hard,0,11,27.863823,78.138077,601,,29,27.859241,78.152275,601,
-VIGR,8980,150,hard,1,06L,26.2873,78.215797,,,24R,26.2994,78.2397,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VI76,4025,150,soft,0,1,08,25.9995,78.255699,,,26,26.000601,78.267899,,
+VIAH,4878,75,hard,0,1,11,27.863823,78.138077,601,,29,27.859241,78.152275,601,
+VIGR,8980,150,hard,1,1,06L,26.2873,78.215797,,,24R,26.2994,78.2397,,

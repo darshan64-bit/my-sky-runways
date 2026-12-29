@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EFMA,6185,197,hard,1,03,60.114399,19.891399,4,,21,60.130001,19.9049,17,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EFMA,6185,197,hard,1,1,03,60.114399,19.891399,4,,21,60.130001,19.9049,17,
+ESKA,2830,82,hard,0,0,05,60.127434,18.091719,,170,23,60.132315,18.103836,,420

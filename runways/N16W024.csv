@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-GVAC,10742,148,hard,1,01,16.721548,-22.948846,176,,19,16.751071,-22.949051,170,872
-GVBA,6933,148,hard,0,03,16.128199,-22.891418,69,,21,16.146455,-22.885759,69,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GVAC,10742,148,hard,1,1,01,16.721548,-22.948846,176,,19,16.751071,-22.949051,170,872
+GVBA,6933,148,hard,0,1,03,16.128199,-22.891418,69,,21,16.146455,-22.885759,69,

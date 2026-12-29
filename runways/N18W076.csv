@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-MUCU,13114,148,hard,1,10,19.969601,-75.854698,197,985,28,19.969999,-75.816498,246,980
-MUCU,4257,148,hard,0,19,19.9807,-75.835503,187,,01,19.969,-75.835403,217,
-MUGM,8003,200,hard,1,10,19.9067,-75.218697,56,,28,19.9062,-75.195396,43,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MUCU,13114,148,hard,1,1,10,19.969601,-75.854698,197,985,28,19.969999,-75.816498,246,980
+MUCU,4257,148,hard,0,1,19,19.9807,-75.835503,187,,01,19.969,-75.835403,217,
+MUGM,8003,200,hard,1,1,10,19.9067,-75.218697,56,,28,19.9062,-75.195396,43,

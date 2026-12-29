@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OATN,6457,90,hard,0,12,32.613888,65.864441,4382,,30,32.599998,65.877502,4477,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OATN,6457,90,hard,0,1,12,32.613888,65.864441,4382,,30,32.599998,65.877502,4477,

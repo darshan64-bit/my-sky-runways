@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-LICJ,10699,197,hard,1,07,38.174301,13.0865,33,404,25,38.185799,13.1208,50,679
-LICJ,6805,148,hard,1,02,38.1661,13.0856,42,10,20,38.183201,13.0952,22,10
-LICP,4020,148,hard,0,17,38.116001,13.3127,278,935,35,38.105,13.314,340,738
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LICJ,10699,197,hard,1,1,07,38.174301,13.0865,33,404,25,38.185799,13.1208,50,679
+LICJ,6805,148,hard,1,1,02,38.1661,13.0856,42,10,20,38.183201,13.0952,22,10
+LICP,4020,148,hard,0,1,17,38.116001,13.3127,278,935,35,38.105,13.314,340,738

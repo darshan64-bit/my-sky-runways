@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YCDV,4583,,,0,10,-25.109921,146.826678,,,28,-25.114131,146.839741,,
-YCGL,3508,,,0,12,-24.682355,147.152852,,,30,-24.688256,147.161212,,
-YMUS,3632,,,0,11,-24.408535,147.241241,,,29,-24.412999,147.251008,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCDV,4583,,,0,1,10,-25.109921,146.826678,,,28,-25.114131,146.839741,,
+YCGL,3508,,,0,1,12,-24.682355,147.152852,,,30,-24.688256,147.161212,,
+YMUS,3632,,,0,1,11,-24.408535,147.241241,,,29,-24.412999,147.251008,,

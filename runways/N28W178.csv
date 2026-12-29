@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PMDY,7808,200,hard,1,06,28.197574,-177.392583,13,,24,28.2054,-177.369995,7,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PMDY,7808,200,hard,1,1,06,28.197574,-177.392583,13,,24,28.2054,-177.369995,7,

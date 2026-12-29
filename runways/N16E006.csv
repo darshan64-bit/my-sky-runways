@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DRZA,9860,98,hard,1,07,16.960899,7.98706,1657,,25,16.971001,8.01325,1660,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DRZA,9860,98,hard,1,1,07,16.960899,7.98706,1657,,25,16.971001,8.01325,1660,

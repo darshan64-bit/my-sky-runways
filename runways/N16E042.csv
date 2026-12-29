@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OEGN,10029,148,hard,1,15,16.913,42.578602,16,,33,16.889099,42.592899,20,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OEGN,10029,148,hard,1,1,15,16.913,42.578602,16,,33,16.889099,42.592899,20,

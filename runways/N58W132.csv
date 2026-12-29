@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYDL,6005,90,hard,1,02,58.417194,-130.043901,2600,,20,58.427426,-130.019265,2600,400
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYDL,6005,90,hard,1,1,02,58.417194,-130.043901,2600,,20,58.427426,-130.019265,2600,400

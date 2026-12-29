@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YDWF,3931,,,0,09,-15.746804,131.912528,,,27,-15.746691,131.923711,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YDWF,3931,,,0,1,09,-15.746804,131.912528,,,27,-15.746691,131.923711,,

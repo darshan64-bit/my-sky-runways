@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZWTN,10395,164,hard,1,11,37.043499,79.848198,4613,,29,37.033501,79.881599,4672,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZWTN,10395,164,hard,1,1,11,37.043499,79.848198,4613,,29,37.033501,79.881599,4672,

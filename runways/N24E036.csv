@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OEUM,8058,197,soft,0,14,25.2943,37.1913,78,,32,25.2775,37.2072,102,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OEUM,8058,197,soft,0,1,14,25.2943,37.1913,78,,32,25.2775,37.2072,102,

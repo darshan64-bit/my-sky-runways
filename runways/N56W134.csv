@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAFE,4002,100,hard,0,11,56.964901,-133.917999,150,,29,56.957853,-133.902572,172,1000
-PAPG,6419,150,hard,1,05,56.798584,-132.961303,105,,23,56.804401,-132.931,101,
-PAWG,6020,150,hard,1,10,56.488599,-132.382499,27,,28,56.48,-132.356995,44,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAFE,4002,100,hard,0,1,11,56.964901,-133.917999,150,,29,56.957853,-133.902572,172,1000
+PAPG,6419,150,hard,1,1,05,56.798584,-132.961303,105,,23,56.804401,-132.931,101,
+PAWG,6020,150,hard,1,1,10,56.488599,-132.382499,27,,28,56.48,-132.356995,44,

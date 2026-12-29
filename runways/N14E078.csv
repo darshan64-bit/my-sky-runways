@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VOKU,6553,98,hard,0,10,15.717823,78.159119,1105,,28,15.715044,78.177536,1105,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOCP,3509,148,hard,0,0,11,14.5115,78.768097,,,29,14.5084,78.777496,,
+VOKU,6553,98,hard,0,1,10,15.717823,78.159119,1105,,28,15.715044,78.177536,1105,

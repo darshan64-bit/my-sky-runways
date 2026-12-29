@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SS6C,3934,49,,0,12,-8.080767,-44.959836,,,30,-8.081533,-44.948983,,
-SSIA,4931,66,,0,12,-8.427564,-45.315231,,,30,-8.428572,-45.301619,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SS6C,3934,49,,0,1,12,-8.080767,-44.959836,,,30,-8.081533,-44.948983,,
+SSIA,4931,66,,0,1,12,-8.427564,-45.315231,,,30,-8.428572,-45.301619,,

@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-LTCI,9000,148,hard,1,03,38.458401,43.322701,5412,,21,38.478001,43.3419,5474,
-LTCO,9830,148,hard,1,16,39.671532,43.020187,5419,,34,39.645485,43.029469,5462,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LTCI,9000,148,hard,1,1,03,38.458401,43.322701,5412,,21,38.478001,43.3419,5474,
+LTCO,9830,148,hard,1,1,16,39.671532,43.020187,5419,,34,39.645485,43.029469,5462,

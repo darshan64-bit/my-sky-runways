@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-HSDZ,8197,148,hard,1,17,11.797,34.334702,1582,,35,11.7748,34.3386,1580,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HASO,6370,148,hard,0,0,11,10.0222,34.578201,5100,,29,10.0149,34.594299,5100,
+HSDZ,8197,148,hard,1,1,17,11.797,34.334702,1582,,35,11.7748,34.3386,1580,

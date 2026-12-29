@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VOAT,4251,98,hard,0,04,10.8189,72.1726,,,22,10.8284,72.179497,,625
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOAT,4251,98,hard,0,1,04,10.8189,72.1726,,,22,10.8284,72.179497,,625

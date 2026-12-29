@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CN-0317,1947,131,hard,0,,31.5381,119.4988,,,,31.5374,119.505,,
-ZSNJ,11745,148,hard,1,06,31.7334,118.846001,43,,24,31.750601,118.877998,38,
-ZSNJ,11803,197,hard,1,07,31.713511,118.848114,43,,25,31.730711,118.880325,39,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CN-0317,1947,131,hard,0,1,,31.5381,119.4988,,,,31.5374,119.505,,
+ZSNJ,11745,148,hard,1,1,06,31.7334,118.846001,43,,24,31.750601,118.877998,38,
+ZSNJ,11803,197,hard,1,1,07,31.713511,118.848114,43,,25,31.730711,118.880325,39,

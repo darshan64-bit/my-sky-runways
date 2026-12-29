@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VAAU,9309,148,hard,1,09,19.8629,75.38195,1917,,27,19.863159,75.40905,1886,
-VASD,8149,148,hard,0,09,19.688496,74.365168,1938,,27,19.689142,74.388857,1910,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VAAU,9309,148,hard,1,1,09,19.8629,75.38195,1917,,27,19.863159,75.40905,1886,
+VASD,8149,148,hard,0,1,09,19.688496,74.365168,1938,,27,19.689142,74.388857,1910,

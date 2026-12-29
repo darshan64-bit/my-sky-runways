@@ -1,5 +1,5 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UKON,5913,250,soft,0,05L,47.055401,31.9137,,,23R,47.065601,31.932199,,
-UKON,8410,144,hard,1,05,47.050598,31.9067,151,,23,47.065201,31.932899,184,
-UKOO,1791,197,soft,0,07,46.426998,30.667299,,,25,46.4282,30.6742,,
-UKOO,9152,148,hard,1,16,46.438801,30.671301,172,,34,46.4147,30.6817,165,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UKON,5913,250,soft,0,1,05L,47.055401,31.9137,,,23R,47.065601,31.932199,,
+UKON,8410,144,hard,1,1,05,47.050598,31.9067,151,,23,47.065201,31.932899,184,
+UKOO,1791,197,soft,0,1,07,46.426998,30.667299,,,25,46.4282,30.6742,,
+UKOO,9152,148,hard,1,1,16,46.438801,30.671301,172,,34,46.4147,30.6817,165,

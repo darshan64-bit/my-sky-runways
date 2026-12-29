@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SAZH,2318,75,soft,0,04,-38.390301,-60.327999,,,22,-38.3857,-60.322399,,
-SAZH,2939,75,soft,0,14,-38.3801,-60.330502,,,32,-38.3857,-60.323101,,
-SAZH,3944,98,hard,0,18,-38.3815,-60.3302,,,36,-38.3923,-60.328999,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SAZH,2318,75,soft,0,1,04,-38.390301,-60.327999,,,22,-38.3857,-60.322399,,
+SAZH,2939,75,soft,0,1,14,-38.3801,-60.330502,,,32,-38.3857,-60.323101,,
+SAZH,3944,98,hard,0,1,18,-38.3815,-60.3302,,,36,-38.3923,-60.328999,,

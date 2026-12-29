@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EYSA,10746,105,hard,0,14R,55.904202,23.378,439,,32L,55.8797,23.407301,433,
-EYSA,11446,148,hard,1,14L,55.906898,23.3794,443,,32R,55.880798,23.410601,437,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EYSA,10746,105,hard,0,1,14R,55.904202,23.378,439,,32L,55.8797,23.407301,433,
+EYSA,11446,148,hard,1,1,14L,55.906898,23.3794,443,,32R,55.880798,23.410601,437,

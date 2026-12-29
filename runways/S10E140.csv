@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WAKK,6013,98,hard,1,16,-8.51242,140.416,10,,34,-8.52818,140.421005,10,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WAKK,6013,98,hard,1,1,16,-8.51242,140.416,10,,34,-8.52818,140.421005,10,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YDAR,1642,,,0,05,-42.573019,148.068328,,,23,-42.570732,148.07359,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YDAR,1642,,,0,1,05,-42.573019,148.068328,,,23,-42.570732,148.07359,,

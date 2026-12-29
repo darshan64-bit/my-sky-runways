@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FMSR,4265,98,hard,0,04,-21.759001,43.372501,10,,22,-21.748699,43.378502,16,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FMSR,4265,98,hard,0,1,04,-21.759001,43.372501,10,,22,-21.748699,43.378502,16,

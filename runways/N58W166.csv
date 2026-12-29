@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAKI,3185,60,soft,0,17,59.935986,-164.027654,10,,35,59.927244,-164.02857,8,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAKI,3185,60,soft,0,1,17,59.935986,-164.027654,10,,35,59.927244,-164.02857,8,

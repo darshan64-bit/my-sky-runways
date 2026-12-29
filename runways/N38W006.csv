@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-LEPZ,3359,59,hard,0,14,38.9156,-4.19512,,,32,38.908798,-4.18713,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LECT,6039,98,hard,1,0,14,39.0179,-4.363,,217,32,39.0093,-4.3812,,217
+LEPZ,3359,59,hard,0,1,14,38.9156,-4.19512,,,32,38.908798,-4.18713,,

@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FACG,2460,164,,0,07,-34.260833,19.414444,,,25,-34.256111,19.420278,,
-FACG,2675,115,,0,13,-34.258611,19.413056,,,31,-34.261111,19.421389,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FACG,2460,164,,0,1,07,-34.260833,19.414444,,,25,-34.256111,19.420278,,
+FACG,2675,115,,0,1,13,-34.258611,19.413056,,,31,-34.261111,19.421389,,

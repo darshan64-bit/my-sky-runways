@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PTSA,5732,150,hard,1,05,5.35247,162.951996,10,,23,5.36138,162.964996,11,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PTSA,5732,150,hard,1,1,05,5.35247,162.951996,10,,23,5.36138,162.964996,11,

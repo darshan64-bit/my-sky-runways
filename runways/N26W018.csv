@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-GCHI,4107,98,hard,1,16,27.819799,-17.889999,71,,34,27.809799,-17.8841,103,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GCHI,4107,98,hard,1,1,16,27.819799,-17.889999,71,,34,27.809799,-17.8841,103,

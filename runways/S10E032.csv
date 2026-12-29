@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FWKA,4206,59,hard,0,14,-9.94931,33.889099,1760,,32,-9.95783,33.896999,1760,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FWKA,4206,59,hard,0,1,14,-9.94931,33.889099,1760,,32,-9.95783,33.896999,1760,

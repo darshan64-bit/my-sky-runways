@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ENAS,3019,132,hard,0,12,78.929497,11.8553,,,30,78.925598,11.8933,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENAS,3019,132,hard,0,1,12,78.929497,11.8553,,,30,78.925598,11.8933,,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYPX,6273,148,soft,1,01,60.043713,-77.283745,53,,19,60.060513,-77.291466,74,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYPX,6273,148,soft,1,1,01,60.043713,-77.283745,53,,19,60.060513,-77.291466,74,

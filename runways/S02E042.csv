@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-HCMK,12164,147,hard,0,04,-0.389583,42.447899,,,22,-0.365119,42.4706,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HCMK,12164,147,hard,0,1,04,-0.389583,42.447899,,,22,-0.365119,42.4706,,

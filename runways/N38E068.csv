@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-TJ-0011,3727,59,hard,0,03,38.36057,69.98325,4799,,21,38.36906,69.99053,4894,144
-TJ-UT45,8265,162,hard,0,08,38.510899,68.658096,,,26,38.513699,68.686798,,
-UTDD,10169,147,hard,1,09,38.543499,68.806801,2575,,27,38.543499,68.8424,2543,1335
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+TJ-0011,3727,59,hard,0,1,03,38.36057,69.98325,4799,,21,38.36906,69.99053,4894,144
+TJ-UT45,8265,162,hard,0,1,08,38.510899,68.658096,,,26,38.513699,68.686798,,
+UTDD,10169,147,hard,1,1,09,38.543499,68.806801,2575,,27,38.543499,68.8424,2543,1335

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FZQM,5738,98,hard,0,11,-10.7644,25.4979,4918,,29,-10.7674,25.513599,4918,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FZQM,5738,98,hard,0,1,11,-10.7644,25.4979,4918,,29,-10.7674,25.513599,4918,

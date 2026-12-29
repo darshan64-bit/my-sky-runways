@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OE55,6906,99,hard,1,03,21.219101,55.2616,,,21,21.2348,55.272999,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OE55,6906,99,hard,1,1,03,21.219101,55.2616,,,21,21.2348,55.272999,,

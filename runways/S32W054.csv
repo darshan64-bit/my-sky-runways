@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SBPK,5900,138,hard,1,07,-31.72186,-52.334675,58,460,25,-31.71172,-52.319855,56,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBPK,5900,138,hard,1,1,07,-31.72186,-52.334675,58,460,25,-31.71172,-52.319855,56,

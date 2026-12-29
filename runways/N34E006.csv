@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DABT,9845,148,hard,1,05,35.744301,6.29502,2664,,23,35.759899,6.32216,2700,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DABT,9845,148,hard,1,1,05,35.744301,6.29502,2664,,23,35.759899,6.32216,2700,

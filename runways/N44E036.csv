@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UKFK,5424,115,hard,0,07,45.370701,36.3927,170,,25,45.375099,36.412899,162,
-URKA,8207,138,hard,1,04,44.993698,37.3367,137,,22,45.010502,37.357899,174,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UKFK,5424,115,hard,0,1,07,45.370701,36.3927,170,,25,45.375099,36.412899,162,
+URKA,8207,138,hard,1,1,04,44.993698,37.3367,137,,22,45.010502,37.357899,174,

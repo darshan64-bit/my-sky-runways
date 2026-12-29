@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VVCA,10015,148,hard,0,14,15.415658,108.695755,10,,32,15.396328,108.716003,10,
-VVPK,7871,148,hard,0,09,14.004662,108.003563,2434,,27,14.004303,108.025772,2434,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VVCA,10015,148,hard,0,1,14,15.415658,108.695755,10,,32,15.396328,108.716003,10,
+VVPK,7871,148,hard,0,1,09,14.004662,108.003563,2434,,27,14.004303,108.025772,2434,

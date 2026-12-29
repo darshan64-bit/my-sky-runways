@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OERB,7733,105,hard,1,15,22.712099,39.064602,,,33,22.693199,39.0751,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OERB,7733,105,hard,1,1,15,22.712099,39.064602,,,33,22.693199,39.0751,,

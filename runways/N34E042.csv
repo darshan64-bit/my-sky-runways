@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ORQW,11486,197,hard,0,15,35.780201,43.113098,747,,33,35.752201,43.131001,746,
-ORSH,10221,150,hard,0,14R,34.679298,43.525902,450,,32L,34.657001,43.5466,432,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ORQW,11486,197,hard,0,1,15,35.780201,43.113098,747,,33,35.752201,43.131001,746,
+ORSH,10221,150,hard,0,1,14R,34.679298,43.525902,450,,32L,34.657001,43.5466,432,

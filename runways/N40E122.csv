@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZYTX,10485,148,hard,1,06,41.630402,123.469002,171,,24,41.6493,123.498001,197,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZYTX,10485,148,hard,1,1,06,41.630402,123.469002,171,,24,41.6493,123.498001,197,

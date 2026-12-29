@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FGSL,9629,151,hard,1,04,3.74541,8.69991,75,,22,3.76513,8.71753,41,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FGSL,9629,151,hard,1,1,04,3.74541,8.69991,75,,22,3.76513,8.71753,41,

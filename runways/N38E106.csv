@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZLIC,11799,148,hard,1,03,38.307076,106.382065,3718,,21,38.335304,106.402336,3718,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZLIC,11799,148,hard,1,1,03,38.307076,106.382065,3718,,21,38.335304,106.402336,3718,

@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FSIA,9825,151,hard,1,13,-4.66663,55.510799,10,1000,31,-4.68213,55.532902,10,1000
-FSPP,4615,104,hard,1,15,-4.31385,55.688202,10,676,33,-4.32474,55.694698,10,256
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FSIA,9825,151,hard,1,1,13,-4.66663,55.510799,10,1000,31,-4.68213,55.532902,10,1000
+FSPP,4615,104,hard,1,1,15,-4.31385,55.688202,10,676,33,-4.32474,55.694698,10,256

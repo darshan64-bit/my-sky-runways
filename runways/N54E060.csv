@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-USCC,10454,197,hard,1,09,55.3092,61.478901,759,,27,55.302502,61.527802,737,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+USCC,10454,197,hard,1,1,09,55.3092,61.478901,759,,27,55.302502,61.527802,737,

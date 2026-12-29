@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZUXC,11830,164,hard,1,18,28.005301,102.183998,5112,,36,27.972799,102.184998,5069,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZUXC,11830,164,hard,1,1,18,28.005301,102.183998,5112,,36,27.972799,102.184998,5069,

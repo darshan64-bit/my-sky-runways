@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYBE,4016,100,hard,1,06,59.560001,-108.491997,1024,,24,59.562801,-108.471001,1021,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYBE,4016,100,hard,1,1,06,59.560001,-108.491997,1024,,24,59.562801,-108.471001,1021,

@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UKCM,4630,280,soft,0,11,47.077499,37.4533,242,,29,47.0728,37.4706,227,
-UKCM,8424,164,hard,1,02,47.0653,37.443501,236,,20,47.086899,37.4557,246,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UKCM,4630,280,soft,0,1,11,47.077499,37.4533,242,,29,47.0728,37.4706,227,
+UKCM,8424,164,hard,1,1,02,47.0653,37.443501,236,,20,47.086899,37.4557,246,

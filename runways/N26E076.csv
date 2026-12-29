@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VIAG,5968,148,hard,1,12,27.1612,77.952599,548,950,30,27.153999,77.969101,551,
-VIAG,8998,148,hard,1,05,27.149401,77.9515,549,,23,27.166599,77.971397,550,1000
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VIAG,5968,148,hard,1,1,12,27.1612,77.952599,548,950,30,27.153999,77.969101,551,
+VIAG,8998,148,hard,1,1,05,27.149401,77.9515,549,,23,27.166599,77.971397,550,1000

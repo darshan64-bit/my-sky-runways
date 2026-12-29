@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYSU,7991,200,hard,1,05,46.4314,-63.8428,48,,23,46.4492,-63.8242,33,
-CYYG,6965,150,hard,1,03,46.279701,-63.127499,155,,21,46.298599,-63.1231,160,
-CYYG,7021,150,hard,1,10,46.2939,-63.129002,158,,28,46.297608,-63.101697,159,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYSU,7991,200,hard,1,1,05,46.4314,-63.8428,48,,23,46.4492,-63.8242,33,
+CYYG,6965,150,hard,1,1,03,46.279701,-63.127499,155,,21,46.298599,-63.1231,160,
+CYYG,7021,150,hard,1,1,10,46.2939,-63.129002,158,,28,46.297608,-63.101697,159,

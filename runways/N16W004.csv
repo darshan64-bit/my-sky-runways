@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-GATB,6915,98,hard,1,07,16.7269,-3.01675,863,,25,16.733999,-2.99841,860,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GATB,6915,98,hard,1,1,07,16.7269,-3.01675,863,,25,16.733999,-2.99841,860,

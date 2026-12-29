@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WIMB,4458,98,hard,0,09,1.16662,97.698601,,,27,1.16614,97.7108,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIMB,4458,98,hard,0,1,09,1.16662,97.698601,,,27,1.16614,97.7108,,

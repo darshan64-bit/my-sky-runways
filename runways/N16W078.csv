@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-MKJP,8920,150,hard,1,12,17.9403,-76.7995,8,,30,17.931101,-76.775703,17,
-MKTP,4276,110,hard,1,14,17.992399,-76.8284,13,800,32,17.984699,-76.819099,16,700
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MKJP,8920,150,hard,1,1,12,17.9403,-76.7995,8,,30,17.931101,-76.775703,17,
+MKTP,4276,110,hard,1,1,14,17.992399,-76.8284,13,800,32,17.984699,-76.819099,16,700

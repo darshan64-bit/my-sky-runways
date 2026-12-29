@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YCNY,5655,98,hard,1,14,-18.753799,138.705002,411,,32,-18.7661,138.714996,416,1115
-YGON,3839,,,0,08,-19.77261,139.398617,,,26,-19.772634,139.409786,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YCNY,5655,98,hard,1,1,14,-18.753799,138.705002,411,,32,-18.7661,138.714996,416,1115
+YGON,3839,,,0,1,08,-19.77261,139.398617,,,26,-19.772634,139.409786,,

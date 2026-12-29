@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YYND,4937,60,hard,0,12,-22.24938,131.776415,,,30,-22.257727,131.78793,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YYND,4937,60,hard,0,1,12,-22.24938,131.776415,,,30,-22.257727,131.78793,,

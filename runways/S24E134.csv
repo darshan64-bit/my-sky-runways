@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YABL,3713,,,0,13,-23.348022,134.728806,,,31,-23.355698,134.736103,,
-YUTS,4027,,,0,12,-22.229295,134.575457,,,30,-22.236345,134.584641,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YABL,3713,,,0,1,13,-23.348022,134.728806,,,31,-23.355698,134.736103,,
+YUTS,4027,,,0,1,12,-22.229295,134.575457,,,30,-22.236345,134.584641,,

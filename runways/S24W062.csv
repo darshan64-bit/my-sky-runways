@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SGME,11506,131,hard,1,01,-22.060801,-60.620998,549,,19,-22.0292,-60.622299,552,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SGME,11506,131,hard,1,1,01,-22.060801,-60.620998,549,,19,-22.0292,-60.622299,552,

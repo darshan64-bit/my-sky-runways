@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-MMBT,8877,148,hard,1,07,15.773,-96.275002,464,,25,15.7776,-96.250198,464,
-MMPS,7596,148,hard,1,09,15.8774,-97.099899,294,,27,15.8764,-97.0783,294,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MMBT,8877,148,hard,1,1,07,15.773,-96.275002,464,,25,15.7776,-96.250198,464,
+MMPS,7596,148,hard,1,1,09,15.8774,-97.099899,294,,27,15.8764,-97.0783,294,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YALP,3935,79,hard,0,15,-20.979833,137.830884,,,33,-20.990053,137.834656,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YALP,3935,79,hard,0,1,15,-20.979833,137.830884,,,33,-20.990053,137.834656,,

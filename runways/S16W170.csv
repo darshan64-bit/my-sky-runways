@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NSAS,2025,60,hard,0,08,-14.184,-169.673004,9,,26,-14.184699,-169.667329,9,
-NSFQ,3204,75,hard,1,12,-14.213059,-169.426809,,,30,-14.219166,-169.42029,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NSAS,2025,60,hard,0,1,08,-14.184,-169.673004,9,,26,-14.184699,-169.667329,9,
+NSFQ,3204,75,hard,1,1,12,-14.213059,-169.426809,,,30,-14.219166,-169.42029,,

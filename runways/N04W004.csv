@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DIAP,9862,164,hard,1,03,5.24885,-3.93145,21,,21,5.27392,-3.92114,11,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DIAP,9862,164,hard,1,1,03,5.24885,-3.93145,21,,21,5.27392,-3.92114,11,

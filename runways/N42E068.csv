@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UAIT,10811,148,hard,1,05,43.302776,68.533607,951,,23,43.319519,68.567215,951,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UAII,11028,144,hard,1,0,10,42.369233,69.456186,1319,,28,42.360699,69.495399,1385,
+UAIT,10811,148,hard,1,1,05,43.302776,68.533607,951,,23,43.319519,68.567215,951,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YAMT,4518,,,0,14,-26.092319,131.198897,,,32,-26.10255,131.206704,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YAMT,4518,,,0,1,14,-26.092319,131.198897,,,32,-26.10255,131.206704,,

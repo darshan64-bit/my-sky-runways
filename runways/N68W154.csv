@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAUM,5449,100,soft,0,06,69.370201,-152.156006,264,,24,69.372101,-152.113998,265,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAUM,5449,100,soft,0,1,06,69.370201,-152.156006,264,,24,69.372101,-152.113998,265,

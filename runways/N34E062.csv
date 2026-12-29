@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-TM-UT58,8268,148,hard,0,02,35.652199,62.549999,,,20,35.6735,62.5597,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OAHR,8214,150,hard,0,0,18,34.221199,62.23,3206,,36,34.198799,62.226601,3133,
+TM-UT58,8268,148,hard,0,1,02,35.652199,62.549999,,,20,35.6735,62.5597,,

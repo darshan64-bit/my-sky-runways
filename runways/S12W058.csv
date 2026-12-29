@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SS2A,4606,59,,0,02,-11.660336,-56.143542,,,20,-11.647717,-56.142522,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SS2A,4606,59,,0,1,02,-11.660336,-56.143542,,,20,-11.647717,-56.142522,,

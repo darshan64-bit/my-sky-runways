@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-US-9351,3805,100,soft,0,06,28.387199,-178.302994,,,24,28.3911,-178.292007,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+US-9351,3805,100,soft,0,1,06,28.387199,-178.302994,,,24,28.3911,-178.292007,,

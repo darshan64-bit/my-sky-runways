@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UNBG,7492,138,hard,0,02,51.959953,85.829376,,,20,51.978573,85.84359,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UNBG,7492,138,hard,0,1,02,51.959953,85.829376,,,20,51.978573,85.84359,,

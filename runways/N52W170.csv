@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAKO,3520,135,soft,0,08,52.941601,-168.856995,46,,26,52.941502,-168.841003,75,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAKO,3520,135,soft,0,1,08,52.941601,-168.856995,46,,26,52.941502,-168.841003,75,

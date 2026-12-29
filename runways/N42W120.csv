@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-KBNO,4591,60,hard,1,03,43.587465,-118.959718,4145,600,21,43.595986,-118.946916,4143,
-KBNO,5057,75,hard,1,12,43.597,-118.963997,4147,,30,43.587168,-118.950485,4144,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+KBNO,4591,60,hard,1,1,03,43.587465,-118.959718,4145,600,21,43.595986,-118.946916,4143,
+KBNO,5057,75,hard,1,1,12,43.597,-118.963997,4147,,30,43.587168,-118.950485,4144,
+OR10,4918,75,hard,0,0,18,42.656101,-118.988998,,,36,42.643101,-118.994003,,

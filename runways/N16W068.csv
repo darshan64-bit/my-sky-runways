@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PR27,3927,150,hard,0,10,17.9634,-66.396896,31,,28,17.9631,-66.385597,23,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PR27,3927,150,hard,0,1,10,17.9634,-66.396896,31,,28,17.9631,-66.385597,23,

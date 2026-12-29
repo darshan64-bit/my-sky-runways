@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYGV,4485,100,hard,1,08,50.279202,-63.619999,109,,26,50.284698,-63.602798,124,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYGV,4485,100,hard,1,1,08,50.279202,-63.619999,109,,26,50.284698,-63.602798,124,

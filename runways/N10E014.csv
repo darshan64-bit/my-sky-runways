@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FKKL,6879,148,hard,1,13,10.4574,14.25,1390,,31,10.4454,14.2648,1368,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FKKL,6879,148,hard,1,1,13,10.4574,14.25,1390,,31,10.4454,14.2648,1368,

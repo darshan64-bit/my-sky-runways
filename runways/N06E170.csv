@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PKMJ,7914,150,hard,1,07,7.062378,171.261428,6,,25,7.067578,171.282629,6,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PKMJ,7914,150,hard,1,1,07,7.062378,171.261428,6,,25,7.067578,171.282629,6,

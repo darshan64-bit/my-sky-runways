@@ -1,3 +1,5 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WBKD,4791,98,hard,1,11,5.03496,118.318001,45,,29,5.02954,118.330002,45,
-WBKW,8651,155,hard,1,06,4.30696,118.112,57,,24,4.31978,118.132004,40,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RPMN,5043,98,hard,0,0,02,5.04036,119.740997,1,,20,5.05363,119.745003,16,
+WBKD,4791,98,hard,1,1,11,5.03496,118.318001,45,,29,5.02954,118.330002,45,
+WBKS,6996,148,hard,1,0,08,5.89932,118.050003,40,,26,5.90247,118.069,20,
+WBKW,8651,155,hard,1,1,06,4.30696,118.112,57,,24,4.31978,118.132004,40,

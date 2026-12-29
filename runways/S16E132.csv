@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YPTN,9078,150,hard,1,14,-14.5122,132.369003,428,,32,-14.5309,132.386002,443,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YPTN,9078,150,hard,1,1,14,-14.5122,132.369003,428,,32,-14.5309,132.386002,443,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OEHL,12214,148,hard,1,18,27.4547,41.6875,3299,,36,27.4212,41.685101,3331,1164
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OEHL,12214,148,hard,1,1,18,27.4547,41.6875,3299,,36,27.4212,41.685101,3331,1164

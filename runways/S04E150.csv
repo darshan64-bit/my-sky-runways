@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-AYKV,5429,98,hard,1,12,-2.57498,150.802002,13,,30,-2.58381,150.813995,7,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYKV,5429,98,hard,1,1,12,-2.57498,150.802002,13,,30,-2.58381,150.813995,7,

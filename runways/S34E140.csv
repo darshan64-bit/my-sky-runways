@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YBHI,3298,98,soft,1,14,-32.003801,141.466538,914,,32,-32.011002,141.473007,910,
-YBHI,8233,98,hard,1,05,-32.008999,141.460999,907,,23,-31.9963,141.483002,958,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBHI,3298,98,soft,1,1,14,-32.003801,141.466538,914,,32,-32.011002,141.473007,910,
+YBHI,8233,98,hard,1,1,05,-32.008999,141.460999,907,,23,-31.9963,141.483002,958,

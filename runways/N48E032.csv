@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UKDR,8120,138,hard,1,18,48.054401,33.2117,406,,36,48.0322,33.208302,376,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UKDR,8120,138,hard,1,1,18,48.054401,33.2117,406,,36,48.0322,33.208302,376,

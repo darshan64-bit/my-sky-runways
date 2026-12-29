@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SA40,5261,98,hard,1,18,-31.595699,-68.546097,,,36,-31.610001,-68.548599,,
-SANU,8077,148,hard,1,18,-31.5604,-68.418297,1959,,36,-31.5826,-68.418098,1958,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SA40,5261,98,hard,1,1,18,-31.595699,-68.546097,,,36,-31.610001,-68.548599,,
+SANU,8077,148,hard,1,1,18,-31.5604,-68.418297,1959,,36,-31.5826,-68.418098,1958,

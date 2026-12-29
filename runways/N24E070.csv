@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VIUT,9001,150,hard,1,02,25.801399,71.477501,,,20,25.8246,71.487,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VIUT,9001,150,hard,1,1,02,25.801399,71.477501,,,20,25.8246,71.487,,

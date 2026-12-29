@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NZFX,9937,200,soft,0,15,-77.969894,166.770309,35,,33,-77.944,166.728867,35,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NZFX,9937,200,soft,0,1,15,-77.969894,166.770309,35,,33,-77.944,166.728867,35,

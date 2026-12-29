@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PFYU,4982,100,soft,0,04,66.569024,-145.261248,431,,22,66.575789,-145.231415,433,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PFYU,4982,100,soft,0,1,04,66.569024,-145.261248,431,,22,66.575789,-145.231415,433,

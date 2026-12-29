@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NTGP,3068,49,hard,0,10,-14.8078,-138.817001,4,,28,-14.8111,-138.809006,4,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NTGP,3068,49,hard,0,1,10,-14.8078,-138.817001,4,,28,-14.8111,-138.809006,4,

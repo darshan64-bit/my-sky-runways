@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ENCN,6662,148,hard,1,03,58.196701,8.07541,41,394,21,58.2117,8.09527,52,623
-ENSN,4564,105,hard,1,01,59.178799,9.56524,425,189,19,59.1912,9.56891,463,189
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENCN,6662,148,hard,1,1,03,58.196701,8.07541,41,394,21,58.2117,8.09527,52,623
+ENNO,6642,148,hard,1,1,12,59.572945,9.193142,61,2072,30,59.561901,9.22173,58,
+ENSN,4564,105,hard,1,1,01,59.178799,9.56524,425,189,19,59.1912,9.56891,463,189

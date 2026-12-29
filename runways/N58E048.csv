@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-USKK,2237,65,soft,0,06,58.499962,49.328017,,,24,58.50188,49.339154,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+USKK,2237,65,soft,0,1,06,58.499962,49.328017,,,24,58.50188,49.339154,,
+USKK,8856,150,hard,0,0,03,58.495305,49.329688,,500,21,58.511625,49.364122,,500

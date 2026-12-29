@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WAPP,8236,148,hard,1,04,-3.71825,128.080994,31,,22,-3.70227,128.097,33,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WAPP,8236,148,hard,1,1,04,-3.71825,128.080994,31,,22,-3.70227,128.097,33,

@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-RPMZ,8360,144,hard,1,09,6.92321,122.047997,23,,27,6.92163,122.070999,33,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RPMP,5608,147,hard,0,0,02,7.81975,123.456001,,,20,7.83464,123.459999,,
+RPMZ,8360,144,hard,1,1,09,6.92321,122.047997,23,,27,6.92163,122.070999,33,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VYPN,4396,100,hard,0,06,16.812599,94.7743,,,24,16.8179,94.785599,,300
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VYPN,4396,100,hard,0,1,06,16.812599,94.7743,,,24,16.8179,94.785599,,300

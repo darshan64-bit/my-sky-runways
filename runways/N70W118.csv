@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYHI,4339,100,soft,1,06T,70.7603,-117.821999,105,,24T,70.7658,-117.790001,110,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYHI,4339,100,soft,1,1,06T,70.7603,-117.821999,105,,24T,70.7658,-117.790001,110,

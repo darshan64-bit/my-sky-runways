@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NVSS,6396,98,hard,1,12,-15.4994,167.212997,184,,30,-15.5106,167.227005,113,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NVSS,6396,98,hard,1,1,12,-15.4994,167.212997,184,,30,-15.5106,167.227005,113,

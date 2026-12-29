@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UWKS,4929,270,soft,0,06R,56.0867,47.3363,557,,24L,56.0909,47.359299,521,
-UWKS,8209,161,hard,1,06,56.0868,47.328098,560,,24,56.0938,47.366402,522,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UWKS,4929,270,soft,0,1,06R,56.0867,47.3363,557,,24L,56.0909,47.359299,521,
+UWKS,8209,161,hard,1,1,06,56.0868,47.328098,560,,24,56.0938,47.366402,522,

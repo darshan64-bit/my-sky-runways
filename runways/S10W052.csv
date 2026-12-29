@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SIDJ,2960,59,,0,17,-8.944931,-50.515447,,,35,-8.952186,-50.511736,,
-SJYH,4606,66,,0,01,-8.786811,-50.967428,,,19,-8.774506,-50.970428,,
-SS4T,3125,82,,0,03,-9.735392,-51.713942,,,21,-9.726967,-51.712256,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SIDJ,2960,59,,0,1,17,-8.944931,-50.515447,,,35,-8.952186,-50.511736,,
+SJYH,4606,66,,0,1,01,-8.786811,-50.967428,,,19,-8.774506,-50.970428,,
+SS4T,3125,82,,0,1,03,-9.735392,-51.713942,,,21,-9.726967,-51.712256,,

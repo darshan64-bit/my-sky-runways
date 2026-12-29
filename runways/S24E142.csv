@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YWTN,4610,98,hard,1,14,-22.35707,143.082605,638,,32,-22.367931,143.089634,617,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YWTN,2182,59,soft,0,0,05,-22.363899,143.076996,628,,23,-22.361044,143.082677,632,
+YWTN,4610,98,hard,1,1,14,-22.35707,143.082605,638,,32,-22.367931,143.089634,617,

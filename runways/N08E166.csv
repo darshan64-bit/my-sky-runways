@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PKRO,4556,104,hard,1,04,9.39277,167.466003,14,,22,9.401009,167.475525,9,
-PKWA,6617,198,hard,1,06,8.7174,167.723007,9,,24,8.722844,167.740495,9,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PKRO,4556,104,hard,1,1,04,9.39277,167.466003,14,,22,9.401009,167.475525,9,
+PKWA,6617,198,hard,1,1,06,8.7174,167.723007,9,,24,8.722844,167.740495,9,

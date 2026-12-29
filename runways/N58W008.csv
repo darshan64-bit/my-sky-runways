@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EGPO,3259,75,hard,1,06,58.212101,-6.33581,26,,24,58.216499,-6.32105,21,
-EGPO,7168,151,hard,1,18,58.225399,-6.33294,16,394,36,58.205799,-6.3292,15,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EGPO,3259,75,hard,1,1,06,58.212101,-6.33581,26,,24,58.216499,-6.32105,21,
+EGPO,7168,151,hard,1,1,18,58.225399,-6.33294,16,394,36,58.205799,-6.3292,15,

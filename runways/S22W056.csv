@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SBCG,8538,148,hard,0,06,-20.478664,-54.682335,1818,,24,-20.461281,-54.665573,1818,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBCG,8538,148,hard,0,1,06,-20.478664,-54.682335,1818,,24,-20.461281,-54.665573,1818,

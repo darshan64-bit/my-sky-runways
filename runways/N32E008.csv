@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DTTZ,10532,148,hard,1,09,33.939602,8.08368,264,,27,33.939602,8.11844,287,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DTTG,9866,82,hard,0,0,06,33.727619,9.904712,,,24,33.739742,9.933769,,
+DTTZ,10532,148,hard,1,1,09,33.939602,8.08368,264,,27,33.939602,8.11844,287,

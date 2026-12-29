@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-UEEE,11102,197,hard,1,05R,62.081902,129.757004,322,,23L,62.1063,129.796005,315,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+UEEE,11102,197,hard,1,1,05R,62.081902,129.757004,322,,23L,62.1063,129.796005,315,

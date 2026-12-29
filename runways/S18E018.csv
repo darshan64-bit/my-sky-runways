@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FYRU,11004,98,hard,0,08,-17.961201,19.704399,3627,,26,-17.951799,19.734501,3581,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FYRU,11004,98,hard,0,1,08,-17.961201,19.704399,3627,,26,-17.951799,19.734501,3581,

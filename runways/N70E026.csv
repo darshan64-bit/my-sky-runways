@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ENMH,2840,98,hard,1,17,71.033501,27.8272,30,,35,71.025703,27.8262,39,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ENMH,2840,98,hard,1,1,17,71.033501,27.8272,30,,35,71.025703,27.8262,39,

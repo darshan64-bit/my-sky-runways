@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CZFM,3915,100,soft,1,12,67.411209,-134.868118,111,,30,67.402596,-134.851395,110,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CZFM,3915,100,soft,1,1,12,67.411209,-134.868118,111,,30,67.402596,-134.851395,110,

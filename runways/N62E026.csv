@@ -1,5 +1,5 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EFII,2253,59,hard,0,17,63.633892,27.124046,,,35,63.627701,27.1243,,19
-EFKU,9163,197,hard,1,15,63.018101,27.7876,306,,33,62.9949,27.809099,316,
-EFLL,968,49,soft,0,04,63.398998,27.478701,,,22,63.401001,27.482599,,
-EFVR,6512,148,hard,1,14,62.180302,27.854099,286,,32,62.166302,27.877899,255,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EFII,2253,59,hard,0,1,17,63.633892,27.124046,,,35,63.627701,27.1243,,19
+EFKU,9163,197,hard,1,1,15,63.018101,27.7876,306,,33,62.9949,27.809099,316,
+EFLL,968,49,soft,0,1,04,63.398998,27.478701,,,22,63.401001,27.482599,,
+EFVR,6512,148,hard,1,1,14,62.180302,27.854099,286,,32,62.166302,27.877899,255,

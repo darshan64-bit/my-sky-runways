@@ -1,4 +1,5 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OPGD,11997,148,hard,1,07,25.290842,62.481789,58,394,25,25.302589,62.515736,64,394
-OPPI,8956,151,hard,1,06,25.283701,63.332901,12,,24,25.2966,63.355999,12,
-OPTU,5955,98,hard,1,08L,25.985399,63.021198,483,,26R,25.9874,63.0392,498,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OPGD,11997,148,hard,1,1,07,25.290842,62.481789,58,394,25,25.302589,62.515736,64,394
+OPGW,4986,75,hard,0,0,06,25.2302,62.3228,96,,24,25.2365,62.336201,96,
+OPPI,8956,151,hard,1,1,06,25.283701,63.332901,12,,24,25.2966,63.355999,12,
+OPTU,5955,98,hard,1,1,08L,25.985399,63.021198,483,,26R,25.9874,63.0392,498,

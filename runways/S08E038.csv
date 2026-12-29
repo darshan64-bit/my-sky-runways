@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-HTDA,3293,98,hard,0,14,-6.87359,39.197899,182,,32,-6.88001,39.2043,169,
-HTDA,9847,151,hard,1,05,-6.88286,39.1978,173,,23,-6.86372,39.216999,161,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+HTDA,3293,98,hard,0,1,14,-6.87359,39.197899,182,,32,-6.88001,39.2043,169,
+HTDA,9847,151,hard,1,1,05,-6.88286,39.1978,173,,23,-6.86372,39.216999,161,
+HTZA,8077,148,hard,1,0,18,-6.21098,39.223801,54,,36,-6.23307,39.226002,51,

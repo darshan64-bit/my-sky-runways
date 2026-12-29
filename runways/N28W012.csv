@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-GMAT,6572,98,hard,1,03,28.440201,-11.1661,653,,21,28.4562,-11.1566,653,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+GMAT,6572,98,hard,1,1,03,28.440201,-11.1661,653,,21,28.4562,-11.1566,653,

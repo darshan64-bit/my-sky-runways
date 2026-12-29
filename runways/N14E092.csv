@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VYCI,4435,101,hard,0,01,14.1355,93.367401,,,19,14.1475,93.369598,,177
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VYCI,4435,101,hard,0,1,01,14.1355,93.367401,,,19,14.1475,93.369598,,177

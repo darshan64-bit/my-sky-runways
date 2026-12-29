@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-DNKN,10834,197,hard,1,06,12.0416,8.50665,1561,,24,12.056,8.5332,1506,
-DNKN,8035,148,hard,1,05,12.0389,8.52187,1533,492,23,12.0546,8.53769,1501,
-DRZR,6009,98,hard,1,05,13.774,8.97698,1473,,23,13.7839,8.99054,1510,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+DNKN,10834,197,hard,1,1,06,12.0416,8.50665,1561,,24,12.056,8.5332,1506,
+DNKN,8035,148,hard,1,1,05,12.0389,8.52187,1533,492,23,12.0546,8.53769,1501,
+DRZR,6009,98,hard,1,1,05,13.774,8.97698,1473,,23,13.7839,8.99054,1510,

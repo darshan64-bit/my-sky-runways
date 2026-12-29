@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SDSS,2957,59,,0,05,-19.257789,-55.785664,,,23,-19.251058,-55.780858,,
-SJ1C,1969,66,,0,12,-19.038142,-55.740058,,,30,-19.038858,-55.734406,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SDSS,2957,59,,0,1,05,-19.257789,-55.785664,,,23,-19.251058,-55.780858,,
+SJ1C,1969,66,,0,1,12,-19.038142,-55.740058,,,30,-19.038858,-55.734406,,

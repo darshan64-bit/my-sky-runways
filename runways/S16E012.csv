@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FNMO,8203,148,hard,1,08,-15.2658,12.1361,210,,26,-15.2567,12.1574,210,
-FNUB,10320,148,hard,1,10,-14.925116,13.561948,5851,,28,-14.924222,13.591178,5774,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FNMO,8203,148,hard,1,1,08,-15.2658,12.1361,210,,26,-15.2567,12.1574,210,
+FNUB,10320,148,hard,1,1,10,-14.925116,13.561948,5851,,28,-14.924222,13.591178,5774,

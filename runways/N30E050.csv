@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OIAH,6088,148,hard,0,12,30.3423,50.82,2394,,30,30.3328,50.835899,2394,
-OISY,8515,148,hard,1,13,30.708401,51.535099,5841,,31,30.6926,51.555099,5939,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OIAH,6088,148,hard,0,1,12,30.3423,50.82,2394,,30,30.3328,50.835899,2394,
+OISY,8515,148,hard,1,1,13,30.708401,51.535099,5841,,31,30.6926,51.555099,5939,

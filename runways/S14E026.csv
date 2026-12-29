@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FLKE,4709,75,hard,1,11,-12.5712,27.887899,4636,,29,-12.5744,27.9007,4636,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FLKE,4709,75,hard,1,1,11,-12.5712,27.887899,4636,,29,-12.5744,27.9007,4636,

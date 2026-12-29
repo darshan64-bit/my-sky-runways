@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-BGUQ,2940,98,soft,0,15,70.736198,-52.706799,272,,33,70.732201,-52.6856,260,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BGUQ,2940,98,soft,0,1,15,70.736198,-52.706799,272,,33,70.732201,-52.6856,260,

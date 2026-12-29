@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NCRG,7830,150,hard,1,08,-21.2027,-159.817001,21,400,26,-21.2027,-159.794006,14,340
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NCRG,7830,150,hard,1,1,08,-21.2027,-159.817001,21,400,26,-21.2027,-159.794006,14,340

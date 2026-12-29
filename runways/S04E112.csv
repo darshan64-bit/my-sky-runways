@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WAOS,6021,98,hard,0,13,-2.49351,112.969002,,,31,-2.50487,112.981003,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WAGG,6938,148,hard,1,0,16,-2.21626,113.939003,85,,34,-2.23399,113.945999,82,
+WAOS,6021,98,hard,0,1,13,-2.49351,112.969002,,,31,-2.50487,112.981003,,

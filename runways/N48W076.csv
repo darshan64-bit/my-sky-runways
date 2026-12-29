@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-CYMT,6484,150,hard,1,04,49.764,-74.5345,1262,,22,49.779701,-74.5215,1270,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+CYMT,6484,150,hard,1,1,04,49.764,-74.5345,1262,,22,49.779701,-74.5215,1270,

@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-LTAW,8852,148,hard,0,06,40.320816,36.375313,1850,,24,40.32906,36.405224,1850,
-LTFH,9772,148,hard,1,13,41.263699,36.554199,10,,31,41.245201,36.580002,17,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+LTAW,6302,98,hard,0,0,04,40.301384,36.358212,1828,,22,40.31271,36.375332,1828,
+LTAW,8852,148,hard,0,1,06,40.320816,36.375313,1850,,24,40.32906,36.405224,1850,
+LTFH,9772,148,hard,1,1,13,41.263699,36.554199,10,,31,41.245201,36.580002,17,

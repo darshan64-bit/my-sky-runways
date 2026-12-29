@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YTEF,6541,98,hard,1,12,-21.710501,122.222,969,,30,-21.719874,122.238449,945,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YTEF,6541,98,hard,1,1,12,-21.710501,122.222,969,,30,-21.719874,122.238449,945,

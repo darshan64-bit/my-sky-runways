@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-EGEO,4130,98,hard,1,01,56.458099,-5.400869,23,400,19,56.469395,-5.398857,23,670
-EGPE,2299,59,hard,0,11,57.544601,-4.05987,31,,29,57.5425,-4.04881,25,
-EGPE,6168,148,hard,1,05,57.536999,-4.05951,30,217,23,57.548,-4.03557,21,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+EGEO,4130,98,hard,1,1,01,56.458099,-5.400869,23,400,19,56.469395,-5.398857,23,670
+EGPE,2299,59,hard,0,1,11,57.544601,-4.05987,31,,29,57.5425,-4.04881,25,
+EGPE,6168,148,hard,1,1,05,57.536999,-4.05951,30,217,23,57.548,-4.03557,21,

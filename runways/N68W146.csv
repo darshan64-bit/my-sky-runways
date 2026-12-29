@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PARC,4455,75,soft,1,02,68.110298,-145.591003,2077,,20,68.119003,-145.567993,2092,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PARC,4455,75,soft,1,1,02,68.110298,-145.591003,2077,,20,68.119003,-145.567993,2092,

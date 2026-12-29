@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ZMCK,11706,148,hard,1,11,47.651001,106.796997,4485,,29,47.642799,106.843002,4482,
-ZMUB,10217,197,hard,1,14,47.853001,106.752998,4147,,32,47.832199,106.780998,4363,
-ZMUB,6521,131,soft,0,15,47.8508,106.75,4123,,33,47.835999,106.764999,4267,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ZMCK,11706,148,hard,1,1,11,47.651001,106.796997,4485,,29,47.642799,106.843002,4482,
+ZMUB,10217,197,hard,1,1,14,47.853001,106.752998,4147,,32,47.832199,106.780998,4363,
+ZMUB,6521,131,soft,0,1,15,47.8508,106.75,4123,,33,47.835999,106.764999,4267,

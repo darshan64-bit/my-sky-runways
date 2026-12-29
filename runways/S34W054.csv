@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SJRG,5605,98,hard,0,06,-32.088514,-52.172668,19,666,24,-32.077201,-52.160375,18,666
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SJRG,5605,98,hard,0,1,06,-32.088514,-52.172668,19,666,24,-32.077201,-52.160375,18,666

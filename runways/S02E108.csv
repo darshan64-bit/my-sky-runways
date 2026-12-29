@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WIOK,4566,95,hard,0,17,-1.81038,109.962997,,,35,-1.82289,109.963997,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WIOK,4566,95,hard,0,1,17,-1.81038,109.962997,,,35,-1.82289,109.963997,,
+WIOO,7430,148,hard,1,0,15,-0.141319,109.400002,5,,33,-0.160097,109.407997,8,

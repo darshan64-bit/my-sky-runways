@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAIW,3974,75,soft,0,18,65.627998,-168.093002,18,,36,65.617203,-168.097,17,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAIW,3974,75,soft,0,1,18,65.627998,-168.093002,18,,36,65.617203,-168.097,17,

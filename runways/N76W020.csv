@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-BGDH,2218,82,soft,0,10T,76.7713,-18.6743,,,28T,76.7702,-18.6482,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BGDH,2218,82,soft,0,1,10T,76.7713,-18.6743,,,28T,76.7702,-18.6482,,

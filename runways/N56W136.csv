@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PASI,7177,150,hard,1,11,57.053866,-135.373734,19,200,29,57.039803,-135.348404,21,180
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PASI,7177,150,hard,1,1,11,57.053866,-135.373734,19,200,29,57.039803,-135.348404,21,180

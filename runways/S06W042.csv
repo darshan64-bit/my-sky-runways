@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SWBE,4920,98,,0,10,-4.043253,-40.900575,,,28,-4.042411,-40.887097,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SWBE,4920,98,,0,1,10,-4.043253,-40.900575,,,28,-4.042411,-40.887097,,

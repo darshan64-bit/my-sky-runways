@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-AYMD,5269,105,hard,1,07,-5.20893,145.781998,20,205,25,-5.20524,145.796005,7,
-AYMH,3647,59,hard,0,08,-5.82708,144.292999,5363,197,26,-5.82615,144.302994,5363,197
-AYMH,7209,98,hard,1,12,-5.82376,144.291,5363,,30,-5.83398,144.307999,5363,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+AYMD,5269,105,hard,1,1,07,-5.20893,145.781998,20,205,25,-5.20524,145.796005,7,
+AYMH,3647,59,hard,0,1,08,-5.82708,144.292999,5363,197,26,-5.82615,144.302994,5363,197
+AYMH,7209,98,hard,1,1,12,-5.82376,144.291,5363,,30,-5.83398,144.307999,5363,

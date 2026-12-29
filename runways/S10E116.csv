@@ -1,2 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-ID-0319,6861,131,hard,1,09,-8.56067,116.084999,52,,27,-8.56075,116.103996,48,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+ID-0319,6861,131,hard,1,1,09,-8.56067,116.084999,52,,27,-8.56075,116.103996,48,
+WADL,8920,197,hard,1,0,13,-8.74933,116.265999,307,,31,-8.765,116.285004,343,
+WADS,4681,98,hard,0,0,14,-8.48398,117.407997,16,,32,-8.4941,117.416,16,

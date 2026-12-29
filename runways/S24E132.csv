@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YBAS,3731,60,hard,1,17,-23.797256,133.886536,1789,,35,-23.807501,133.886993,1778,
-YBAS,7988,148,hard,1,12,-23.801023,133.893361,1786,,30,-23.812099,133.914001,1763,
-YBSP,2528,,,0,02,-23.523481,133.852908,,,20,-23.517402,133.856561,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBAS,3731,60,hard,1,1,17,-23.797256,133.886536,1789,,35,-23.807501,133.886993,1778,
+YBAS,7988,148,hard,1,1,12,-23.801023,133.893361,1786,,30,-23.812099,133.914001,1763,
+YBSP,2528,,,0,1,02,-23.523481,133.852908,,,20,-23.517402,133.856561,,

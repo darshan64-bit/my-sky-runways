@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SK-467,4051,,hard,0,17,4.3807,-76.0754,,,35,4.3699,-76.0727,,
-SKUI,4604,98,hard,1,13,5.69415,-76.6465,175,,31,5.68737,-76.635803,204,280
-SKUL,3504,100,hard,1,01,4.08364,-76.236099,,212,19,4.09308,-76.2342,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SK-467,4051,,hard,0,1,17,4.3807,-76.0754,,,35,4.3699,-76.0727,,
+SKUI,4604,98,hard,1,1,13,5.69415,-76.6465,175,,31,5.68737,-76.635803,204,280
+SKUL,3504,100,hard,1,1,01,4.08364,-76.236099,,212,19,4.09308,-76.2342,,

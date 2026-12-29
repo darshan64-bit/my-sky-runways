@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SBPJ,8208,148,hard,1,14,-10.2853,-48.366512,747,,32,-10.297791,-48.347492,747,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBPJ,8208,148,hard,1,1,14,-10.2853,-48.366512,747,,32,-10.297791,-48.347492,747,

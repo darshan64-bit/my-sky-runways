@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-WAJG,2528,70,hard,0,07,-4.443407,140.880188,396,,25,-4.44196,140.886978,387,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+WAJG,2528,70,hard,0,1,07,-4.443407,140.880188,396,,25,-4.44196,140.886978,387,

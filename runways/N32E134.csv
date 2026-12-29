@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-RJBD,6559,148,hard,1,15,33.669317,135.357736,298,,33,33.655308,135.371317,274,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+RJBD,6559,148,hard,1,1,15,33.669317,135.357736,298,,33,33.655308,135.371317,274,

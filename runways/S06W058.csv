@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SBIH,5569,98,hard,1,06,-4.24803,-56.0051,110,,24,-4.23588,-55.9958,110,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBIH,5569,98,hard,1,1,06,-4.24803,-56.0051,110,,24,-4.23588,-55.9958,110,

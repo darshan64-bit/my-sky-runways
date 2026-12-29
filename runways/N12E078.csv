@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VOAR,13477,155,hard,1,06,13.0616,79.675003,256,1230,24,13.0808,79.707397,277,660
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOAR,13477,155,hard,1,1,06,13.0616,79.675003,256,1230,24,13.0808,79.707397,277,660
+VOTP,7499,148,hard,1,0,08,13.631,79.532799,350,,26,13.634,79.553703,332,

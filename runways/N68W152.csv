@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAKP,4768,100,soft,0,02,68.128502,-151.753998,2048,,20,68.138702,-151.731995,2102,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAKP,4768,100,soft,0,1,02,68.128502,-151.753998,2048,,20,68.138702,-151.731995,2102,

@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-URMO,9809,148,hard,1,09,43.207802,44.5886,1634,,27,43.2024,44.624699,1673,
-URMS,9854,151,hard,0,09,43.324902,44.993698,,,27,43.322201,45.030602,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+URMO,9809,148,hard,1,1,09,43.207802,44.5886,1634,,27,43.2024,44.624699,1673,
+URMS,9854,151,hard,0,1,09,43.324902,44.993698,,,27,43.322201,45.030602,,
+XRMU,4865,148,hard,0,0,08,43.296872,45.769793,,,26,43.298411,45.787975,,

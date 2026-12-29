@@ -1,3 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-NZ-0106,1882,113,,0,16,-45.440337,167.775064,,,34,-45.445028,167.778163,,
-NZMO,3172,98,,0,14,-45.529514,167.644479,,,32,-45.537807,167.648297,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+NZ-0106,1882,113,,0,1,16,-45.440337,167.775064,,,34,-45.445028,167.778163,,
+NZMO,3172,98,,0,1,14,-45.529514,167.644479,,,32,-45.537807,167.648297,,
+NZMO,5230,98,hard,0,0,08,-45.5317,167.643005,687,,26,-45.534465,167.663064,684,

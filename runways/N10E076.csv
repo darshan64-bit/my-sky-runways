@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-VOCB,8505,150,hard,1,05,11.0219,77.034897,1323,,23,11.0382,77.051903,1275,
-VOCI,11153,148,hard,1,09,10.1514,76.386398,28,,27,10.1526,76.417397,30,
-VOSX,8265,148,hard,1,05,11.0061,77.151001,,,23,11.021,77.168404,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+VOCB,8505,150,hard,1,1,05,11.0219,77.034897,1323,,23,11.0382,77.051903,1275,
+VOCI,11153,148,hard,1,1,09,10.1514,76.386398,28,,27,10.1526,76.417397,30,
+VOSX,8265,148,hard,1,1,05,11.0061,77.151001,,,23,11.021,77.168404,,

@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-OIMN,10560,148,hard,0,07,37.488098,57.2911,3499,1957,25,37.497898,57.325401,3453,
-OIMS,10416,148,hard,0,09,36.1693,57.577599,2975,,27,36.166901,57.612801,2998,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+OIMN,10560,148,hard,0,1,07,37.488098,57.2911,3499,1957,25,37.497898,57.325401,3453,
+OIMS,10416,148,hard,0,1,09,36.1693,57.577599,2975,,27,36.166901,57.612801,2998,

@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SAVJ,6846,98,hard,0,07,-41.322498,-69.587196,,,25,-41.319302,-69.562599,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SAVJ,6846,98,hard,0,1,07,-41.322498,-69.587196,,,25,-41.319302,-69.562599,,

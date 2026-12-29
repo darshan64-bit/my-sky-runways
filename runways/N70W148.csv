@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-PAAD,4985,150,soft,1,05,70.13374,-146.30899,56,,23,70.13826,-146.27107,48,
-PABP,5082,75,soft,1,04,70.133881,-147.048006,,,22,70.141053,-147.012864,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+PAAD,4985,150,soft,1,1,05,70.13374,-146.30899,56,,23,70.13826,-146.27107,48,
+PABP,5082,75,soft,1,1,04,70.133881,-147.048006,,,22,70.141053,-147.012864,,

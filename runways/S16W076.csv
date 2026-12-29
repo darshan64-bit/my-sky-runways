@@ -1,2 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SPZA,3352,65,hard,1,07,-14.8558,-74.965897,1805,,25,-14.8521,-74.957199,1800,90
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SPJN,2631,148,,0,0,15,-15.349503,-75.138908,144,,33,-15.356036,-75.135704,144,
+SPZA,3352,65,hard,1,1,07,-14.8558,-74.965897,1805,,25,-14.8521,-74.957199,1800,90

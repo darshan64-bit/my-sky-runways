@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SBAR,7190,148,hard,0,12,-10.983686,-37.080349,22,,30,-10.984366,-37.060307,22,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SBAR,7190,148,hard,0,1,12,-10.983686,-37.080349,22,,30,-10.984366,-37.060307,22,

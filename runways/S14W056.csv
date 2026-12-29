@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SJG2,2653,59,,0,06,-13.225328,-54.601722,,,24,-13.220114,-54.596506,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SJG2,2653,59,,0,1,06,-13.225328,-54.601722,,,24,-13.220114,-54.596506,,

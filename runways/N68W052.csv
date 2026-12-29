@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-BGJN,2760,98,hard,0,07,69.240143,-51.063374,95,,25,69.246284,-51.05085,82,
-BGJN,7185,148,hard,0,06,69.248566,-51.050884,98,,24,69.264542,-51.018238,138,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+BGJN,2760,98,hard,0,1,07,69.240143,-51.063374,95,,25,69.246284,-51.05085,82,
+BGJN,7185,148,hard,0,1,06,69.248566,-51.050884,98,,24,69.264542,-51.018238,138,

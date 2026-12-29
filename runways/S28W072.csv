@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SCAT,7191,148,hard,1,17,-27.2514,-70.780098,620,,35,-27.271099,-70.778297,670,
-SCCL,3983,75,hard,0,11,-27.0763,-70.801102,,,29,-27.0798,-70.789497,,
-SCRA,3963,98,hard,0,09,-26.3318,-70.613297,,,27,-26.3333,-70.601303,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SCAT,7191,148,hard,1,1,17,-27.2514,-70.780098,620,,35,-27.271099,-70.778297,670,
+SCCL,3983,75,hard,0,1,11,-27.0763,-70.801102,,,29,-27.0798,-70.789497,,
+SCRA,3963,98,hard,0,1,09,-26.3318,-70.613297,,,27,-26.3333,-70.601303,,

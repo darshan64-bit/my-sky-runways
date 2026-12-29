@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-SEMO,4730,75,hard,0,08,-2.06751,-76.982201,,,26,-2.06627,-76.969299,,
-SENF,2095,49,soft,0,15,-2.520048,-76.991976,880,,33,-2.525092,-76.989207,938,
-SPAS,6755,131,hard,1,12,-2.79163,-76.474701,728,,30,-2.80063,-76.458504,728,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+SEMO,4730,75,hard,0,1,08,-2.06751,-76.982201,,,26,-2.06627,-76.969299,,
+SENF,2095,49,soft,0,1,15,-2.520048,-76.991976,880,,33,-2.525092,-76.989207,938,
+SPAS,6755,131,hard,1,1,12,-2.79163,-76.474701,728,,30,-2.80063,-76.458504,728,

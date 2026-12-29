@@ -1,2 +1,2 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-FNHU,8731,148,hard,0,11,-12.8067,15.7485,5587,,29,-12.8111,15.7726,5561,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+FNHU,8731,148,hard,0,1,11,-12.8067,15.7485,5587,,29,-12.8111,15.7726,5561,

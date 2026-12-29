@@ -1,4 +1,4 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YMIR,1289,79,soft,0,06,-17.328566,141.880615,,,24,-17.326849,141.88385,,
-YMIR,3802,236,soft,0,11,-17.32674,141.881104,,,29,-17.331238,141.890945,,
-YNTN,5505,98,hard,1,14,-17.680829,141.067496,28,,32,-17.693457,141.07621,72,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YMIR,1289,79,soft,0,1,06,-17.328566,141.880615,,,24,-17.326849,141.88385,,
+YMIR,3802,236,soft,0,1,11,-17.32674,141.881104,,,29,-17.331238,141.890945,,
+YNTN,5505,98,hard,1,1,14,-17.680829,141.067496,28,,32,-17.693457,141.07621,72,

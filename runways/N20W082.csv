@@ -1,3 +1,3 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-MUCL,9893,148,hard,1,12,21.6224,-81.559097,7,,30,21.6105,-81.532898,10,
-MUTD,5918,98,hard,1,06,21.7836,-80.004204,59,,24,21.793301,-79.990196,98,984
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+MUCL,9893,148,hard,1,1,12,21.6224,-81.559097,7,,30,21.6105,-81.532898,10,
+MUTD,5918,98,hard,1,1,06,21.7836,-80.004204,59,,24,21.793301,-79.990196,98,984

@@ -1,4 +1,5 @@
-airport,length_ft,width_ft,surface,lights,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
-YBRK,8629,148,hard,1,15,-23.368716,150.470337,33,,33,-23.390699,150.479996,27,
-YGLA,6095,98,hard,1,10,-23.866899,151.216995,62,,28,-23.872687,151.23412,26,645
-YWIS,5882,98,hard,0,14,-22.46668,150.174707,,,32,-22.4809,150.182999,,
+airport,length_ft,width_ft,surface,lights,fits,a_name,a_lat,a_lon,a_height_ft,a_shift_ft,b_name,b_lat,b_lon,b_height_ft,b_shift_ft
+YBRK,5249,98,hard,1,1,04,-23.382439,150.46541,31,,22,-23.373643,150.477819,32,1315
+YBRK,8629,148,hard,1,1,15,-23.368716,150.470337,33,,33,-23.390699,150.479996,27,
+YGLA,6095,98,hard,1,1,10,-23.866899,151.216995,62,,28,-23.872687,151.23412,26,645
+YWIS,5882,98,hard,0,1,14,-22.46668,150.174707,,,32,-22.4809,150.182999,,
